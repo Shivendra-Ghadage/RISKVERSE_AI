@@ -1,0 +1,64 @@
+
+# Python Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Original Private Datasets
+02_Data/01_Original/credit_risk/*
+!02_Data/01_Original/credit_risk/.gitkeep
+
+02_Data/01_Original/customer_analytics/*
+!02_Data/01_Original/customer_analytics/.gitkeep
+
+02_Data/01_Original/fraud_analytics/*
+!02_Data/01_Original/fraud_analytics/.gitkeep
+
+# Intermediate and Processed Data
+02_Data/02_Raw/*
+!02_Data/02_Raw/.gitkeep
+
+02_Data/03_Interim/*
+!02_Data/03_Interim/.gitkeep
+
+02_Data/04_Processed/*
+!02_Data/04_Processed/.gitkeep
+
+# Machine Learning Models
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Logs
+*.log
+
+# IDE Settings
+.vscode/
+.idea/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
