@@ -1,0 +1,10 @@
+﻿Program,Feature,TotalRecords,ValidRecords,MissingRecords,InvalidRecords,ZeroRecords,NegativeRecords,PositiveRecords,OverallSampleSize,YearlySampleLimit,ExtremeValuesRetainedPerSide,SamplingMethod,SamplingSeed
+504,GrossApproval,230665,230665,0,0,0,0,230665,50000,10000,100,Reservoir sampling,20261222
+504,JobsSupported,230665,230665,0,0,11014,0,219651,50000,10000,100,Reservoir sampling,20261222
+504,TermInMonths,230665,230665,0,0,0,0,230665,50000,10000,100,Reservoir sampling,20261222
+504,ThirdPartyDollars,230665,220739,9926,0,18087,0,202652,50000,10000,100,Reservoir sampling,20261222
+7A,GrossApproval,1976761,1976761,0,0,2,1,1976758,50000,10000,100,Reservoir sampling,20261222
+7A,InitialInterestRate,1976761,986020,990741,0,97,0,985923,50000,10000,100,Reservoir sampling,20261222
+7A,JobsSupported,1976761,1976698,63,0,588142,0,1388556,50000,10000,100,Reservoir sampling,20261222
+7A,SBAGuaranteedApproval,1976761,1976761,0,0,3,1,1976757,50000,10000,100,Reservoir sampling,20261222
+7A,TermInMonths,1976761,1976761,0,0,1369,0,1975392,50000,10000,100,Reservoir sampling,20261222

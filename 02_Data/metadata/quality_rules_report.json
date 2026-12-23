@@ -1,0 +1,109 @@
+[
+    {
+        "dataset_name": "504_FY1991_2009",
+        "file_name": "FOIA_504_FY1991_FY2009_asof_260930.csv",
+        "program": "504",
+        "total_rows": 111066,
+        "status": "PASS_WITH_WARNINGS",
+        "total_issue_count": 10,
+        "structural_issue_count": 0,
+        "issue_counts": {
+            "DISBURSEMENT_BEFORE_APPROVAL": 3,
+            "PIF_WITHOUT_PAID_DATE": 1,
+            "TERM_OVER_360_MONTHS": 6
+        }
+    },
+    {
+        "dataset_name": "504_FY2010_PRESENT",
+        "file_name": "FOIA_504_FY2010_Present_asof_260930.csv",
+        "program": "504",
+        "total_rows": 119599,
+        "status": "PASS_WITH_WARNINGS",
+        "total_issue_count": 1,
+        "structural_issue_count": 0,
+        "issue_counts": {
+            "PIF_WITHOUT_PAID_DATE": 1
+        }
+    },
+    {
+        "dataset_name": "7A_FY1991_1999",
+        "file_name": "FOIA_7a_FY1991_FY1999_asof_260930.csv",
+        "program": "7A",
+        "total_rows": 337033,
+        "status": "PASS_WITH_WARNINGS",
+        "total_issue_count": 827,
+        "structural_issue_count": 0,
+        "issue_counts": {
+            "CHGOFF_WITHOUT_CHARGEOFF_DATE": 38,
+            "DISBURSEMENT_BEFORE_APPROVAL": 507,
+            "EVENT_DATE_AFTER_SNAPSHOT": 1,
+            "EVENT_DATE_AFTER_SNAPSHOT::ChargeOffDate": 1,
+            "NON_POSITIVE_AMOUNT": 6,
+            "NON_POSITIVE_AMOUNT::GrossApproval": 3,
+            "NON_POSITIVE_AMOUNT::SBAGuaranteedApproval": 3,
+            "TERM_OVER_360_MONTHS": 64,
+            "ZERO_LOAN_TERM": 211
+        }
+    },
+    {
+        "dataset_name": "7A_FY2000_2009",
+        "file_name": "FOIA_7a_FY2000_FY2009_asof_260930.csv",
+        "program": "7A",
+        "total_rows": 690333,
+        "status": "PASS_WITH_WARNINGS",
+        "total_issue_count": 946,
+        "structural_issue_count": 0,
+        "issue_counts": {
+            "CHGOFF_WITHOUT_CHARGEOFF_DATE": 5,
+            "DISBURSEMENT_BEFORE_APPROVAL": 13,
+            "EVENT_DATE_AFTER_SNAPSHOT": 1,
+            "EVENT_DATE_AFTER_SNAPSHOT::FirstDisbursementDate": 1,
+            "INTEREST_RATE_OVER_25": 2,
+            "PAID_DATE_BEFORE_APPROVAL": 2,
+            "TERM_OVER_360_MONTHS": 12,
+            "ZERO_INTEREST_RATE": 2,
+            "ZERO_LOAN_TERM": 909
+        }
+    },
+    {
+        "dataset_name": "7A_FY2010_2019",
+        "file_name": "FOIA_7a_FY2010_FY2019_asof_260930.csv",
+        "program": "7A",
+        "total_rows": 545751,
+        "status": "PASS_WITH_WARNINGS",
+        "total_issue_count": 690,
+        "structural_issue_count": 0,
+        "issue_counts": {
+            "CHGOFF_WITHOUT_CHARGEOFF_DATE": 10,
+            "DISBURSEMENT_BEFORE_APPROVAL": 424,
+            "EVENT_DATE_AFTER_SNAPSHOT": 2,
+            "EVENT_DATE_AFTER_SNAPSHOT::ChargeOffDate": 2,
+            "PAID_DATE_BEFORE_APPROVAL": 2,
+            "TERM_OVER_360_MONTHS": 13,
+            "ZERO_INTEREST_RATE": 8,
+            "ZERO_LOAN_TERM": 231
+        }
+    },
+    {
+        "dataset_name": "7A_FY2020_PRESENT",
+        "file_name": "FOIA_7a_FY2020_Present_asof_260930.csv",
+        "program": "7A",
+        "total_rows": 403644,
+        "status": "PASS_WITH_WARNINGS",
+        "total_issue_count": 187,
+        "structural_issue_count": 0,
+        "issue_counts": {
+            "CHGOFF_WITHOUT_CHARGEOFF_DATE": 11,
+            "DISBURSEMENT_BEFORE_APPROVAL": 44,
+            "EVENT_DATE_AFTER_SNAPSHOT": 23,
+            "EVENT_DATE_AFTER_SNAPSHOT::ChargeOffDate": 18,
+            "EVENT_DATE_AFTER_SNAPSHOT::FirstDisbursementDate": 5,
+            "NON_POSITIVE_AMOUNT": 1,
+            "NON_POSITIVE_AMOUNT::SBAGuaranteedApproval": 1,
+            "PAID_DATE_BEFORE_APPROVAL": 2,
+            "TERM_OVER_360_MONTHS": 1,
+            "ZERO_INTEREST_RATE": 87,
+            "ZERO_LOAN_TERM": 18
+        }
+    }
+]

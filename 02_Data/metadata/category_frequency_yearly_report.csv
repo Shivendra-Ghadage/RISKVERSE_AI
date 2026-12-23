@@ -1,0 +1,1491 @@
+﻿Program,ApprovalFY,Feature,OriginalCategory,RecordCount,YearFeatureTotal,FrequencyPct
+504,1991,BusinessAge,"Existing, 5 or more years",2,1464,0.136612
+504,1991,BusinessAge,Less than 4 years old but at least 3,1234,1464,84.289617
+504,1991,BusinessAge,"New, Less than 1 Year old",228,1464,15.57377
+504,1991,BusinessType,<MISSING>,30,1464,2.04918
+504,1991,BusinessType,CORPORATION,1108,1464,75.68306
+504,1991,BusinessType,INDIVIDUAL,213,1464,14.54918
+504,1991,BusinessType,PARTNERSHIP,113,1464,7.718579
+504,1991,CollateralInd,<MISSING>,1464,1464,100.0
+504,1991,ProcessingMethod,504 Basic,1464,1464,100.0
+504,1992,BusinessAge,"Existing, 5 or more years",6,1992,0.301205
+504,1992,BusinessAge,Less than 4 years old but at least 3,1652,1992,82.931727
+504,1992,BusinessAge,"New, Less than 1 Year old",334,1992,16.767068
+504,1992,BusinessType,<MISSING>,42,1992,2.108434
+504,1992,BusinessType,CORPORATION,1543,1992,77.459839
+504,1992,BusinessType,INDIVIDUAL,263,1992,13.202811
+504,1992,BusinessType,PARTNERSHIP,144,1992,7.228916
+504,1992,CollateralInd,N,1960,1992,98.393574
+504,1992,CollateralInd,Y,32,1992,1.606426
+504,1992,ProcessingMethod,504 Basic,1992,1992,100.0
+504,1993,BusinessAge,"Existing, 5 or more years",9,2477,0.363343
+504,1993,BusinessAge,Less than 4 years old but at least 3,2074,2477,83.730319
+504,1993,BusinessAge,"New, Less than 1 Year old",394,2477,15.906338
+504,1993,BusinessType,<MISSING>,32,2477,1.291885
+504,1993,BusinessType,CORPORATION,1960,2477,79.127977
+504,1993,BusinessType,INDIVIDUAL,314,2477,12.676625
+504,1993,BusinessType,PARTNERSHIP,171,2477,6.903512
+504,1993,CollateralInd,N,2457,2477,99.192572
+504,1993,CollateralInd,Y,20,2477,0.807428
+504,1993,ProcessingMethod,504 Basic,2477,2477,100.0
+504,1994,BusinessAge,"Existing, 5 or more years",2,3771,0.053036
+504,1994,BusinessAge,Less than 4 years old but at least 3,3156,3771,83.691329
+504,1994,BusinessAge,"New, Less than 1 Year old",613,3771,16.255635
+504,1994,BusinessType,<MISSING>,83,3771,2.201008
+504,1994,BusinessType,CORPORATION,2899,3771,76.87616
+504,1994,BusinessType,INDIVIDUAL,524,3771,13.895518
+504,1994,BusinessType,PARTNERSHIP,265,3771,7.027314
+504,1994,CollateralInd,N,3755,3771,99.575709
+504,1994,CollateralInd,Y,16,3771,0.424291
+504,1994,ProcessingMethod,504 Basic,3771,3771,100.0
+504,1995,BusinessAge,"Existing, 5 or more years",9,4423,0.203482
+504,1995,BusinessAge,Less than 4 years old but at least 3,3592,4423,81.211847
+504,1995,BusinessAge,"New, Less than 1 Year old",822,4423,18.584671
+504,1995,BusinessType,<MISSING>,62,4423,1.401764
+504,1995,BusinessType,CORPORATION,3534,4423,79.90052
+504,1995,BusinessType,INDIVIDUAL,555,4423,12.548044
+504,1995,BusinessType,PARTNERSHIP,272,4423,6.149672
+504,1995,CollateralInd,N,4410,4423,99.706082
+504,1995,CollateralInd,Y,13,4423,0.293918
+504,1995,ProcessingMethod,504 Basic,4423,4423,100.0
+504,1996,BusinessAge,"Existing, 5 or more years",18,6853,0.262659
+504,1996,BusinessAge,Less than 4 years old but at least 3,5458,6853,79.643952
+504,1996,BusinessAge,"New, Less than 1 Year old",1377,6853,20.09339
+504,1996,BusinessType,<MISSING>,95,6853,1.386254
+504,1996,BusinessType,CORPORATION,5516,6853,80.490296
+504,1996,BusinessType,INDIVIDUAL,884,6853,12.89946
+504,1996,BusinessType,PARTNERSHIP,358,6853,5.223989
+504,1996,CollateralInd,N,6828,6853,99.635196
+504,1996,CollateralInd,Y,25,6853,0.364804
+504,1996,ProcessingMethod,504 Basic,6853,6853,100.0
+504,1997,BusinessAge,"Existing, 5 or more years",17,4120,0.412621
+504,1997,BusinessAge,Less than 4 years old but at least 3,3246,4120,78.786408
+504,1997,BusinessAge,"New, Less than 1 Year old",857,4120,20.800971
+504,1997,BusinessType,<MISSING>,50,4120,1.213592
+504,1997,BusinessType,CORPORATION,3280,4120,79.61165
+504,1997,BusinessType,INDIVIDUAL,613,4120,14.878641
+504,1997,BusinessType,PARTNERSHIP,177,4120,4.296117
+504,1997,CollateralInd,N,4106,4120,99.660194
+504,1997,CollateralInd,Y,14,4120,0.339806
+504,1997,ProcessingMethod,504 Basic,4072,4120,98.834951
+504,1997,ProcessingMethod,Premier Certified Lenders Program,48,4120,1.165049
+504,1998,BusinessAge,"Existing, 5 or more years",13,4918,0.264335
+504,1998,BusinessAge,Less than 4 years old but at least 3,4009,4918,81.516877
+504,1998,BusinessAge,"New, Less than 1 Year old",896,4918,18.218788
+504,1998,BusinessType,<MISSING>,26,4918,0.52867
+504,1998,BusinessType,CORPORATION,3983,4918,80.988207
+504,1998,BusinessType,INDIVIDUAL,702,4918,14.274095
+504,1998,BusinessType,PARTNERSHIP,207,4918,4.209028
+504,1998,CollateralInd,N,4913,4918,99.898333
+504,1998,CollateralInd,Y,5,4918,0.101667
+504,1998,ProcessingMethod,504 Basic,4627,4918,94.082961
+504,1998,ProcessingMethod,Premier Certified Lenders Program,291,4918,5.917039
+504,1999,BusinessAge,<MISSING>,1,5281,0.018936
+504,1999,BusinessAge,"Existing, 5 or more years",31,5281,0.58701
+504,1999,BusinessAge,Less than 4 years old but at least 3,4275,5281,80.950578
+504,1999,BusinessAge,"New, Less than 1 Year old",974,5281,18.443477
+504,1999,BusinessType,<MISSING>,48,5281,0.908919
+504,1999,BusinessType,CORPORATION,4319,5281,81.783753
+504,1999,BusinessType,INDIVIDUAL,711,5281,13.463359
+504,1999,BusinessType,PARTNERSHIP,203,5281,3.843969
+504,1999,CollateralInd,N,5277,5281,99.924257
+504,1999,CollateralInd,Y,4,5281,0.075743
+504,1999,ProcessingMethod,504 Basic,2837,5281,53.720886
+504,1999,ProcessingMethod,Accredited Lenders Program,2285,5281,43.26832
+504,1999,ProcessingMethod,Premier Certified Lenders Program,159,5281,3.010793
+504,2000,BusinessAge,"Existing, 5 or more years",19,4561,0.416575
+504,2000,BusinessAge,Less than 4 years old but at least 3,3646,4561,79.93861
+504,2000,BusinessAge,"New, Less than 1 Year old",895,4561,19.62289
+504,2000,BusinessAge,"Startup, Loan Funds will Open Business",1,4561,0.021925
+504,2000,BusinessType,<MISSING>,33,4561,0.723526
+504,2000,BusinessType,CORPORATION,3712,4561,81.385661
+504,2000,BusinessType,INDIVIDUAL,629,4561,13.790835
+504,2000,BusinessType,PARTNERSHIP,187,4561,4.099978
+504,2000,CollateralInd,N,4549,4561,99.7369
+504,2000,CollateralInd,Y,12,4561,0.2631
+504,2000,ProcessingMethod,504 Basic,2259,4561,49.528612
+504,2000,ProcessingMethod,Accredited Lenders Program,1767,4561,38.741504
+504,2000,ProcessingMethod,Premier Certified Lenders Program,535,4561,11.729884
+504,2001,BusinessAge,<MISSING>,1,5209,0.019198
+504,2001,BusinessAge,"Existing, 5 or more years",21,5209,0.403148
+504,2001,BusinessAge,Less than 4 years old but at least 3,4216,5209,80.93684
+504,2001,BusinessAge,"New, Less than 1 Year old",971,5209,18.640814
+504,2001,BusinessType,<MISSING>,4,5209,0.07679
+504,2001,BusinessType,CORPORATION,4277,5209,82.10789
+504,2001,BusinessType,INDIVIDUAL,721,5209,13.841428
+504,2001,BusinessType,PARTNERSHIP,207,5209,3.973891
+504,2001,CollateralInd,N,5206,5209,99.942407
+504,2001,CollateralInd,Y,3,5209,0.057593
+504,2001,ProcessingMethod,504 Basic,2589,5209,49.702438
+504,2001,ProcessingMethod,Accredited Lenders Program,1888,5209,36.244961
+504,2001,ProcessingMethod,Premier Certified Lenders Program,732,5209,14.052601
+504,2002,BusinessAge,<MISSING>,1,5479,0.018252
+504,2002,BusinessAge,"Existing, 5 or more years",40,5479,0.73006
+504,2002,BusinessAge,Less than 4 years old but at least 3,4433,5479,80.908925
+504,2002,BusinessAge,"New, Less than 1 Year old",1004,5479,18.324512
+504,2002,BusinessAge,"Startup, Loan Funds will Open Business",1,5479,0.018252
+504,2002,BusinessType,<MISSING>,11,5479,0.200767
+504,2002,BusinessType,CORPORATION,4562,5479,83.263369
+504,2002,BusinessType,INDIVIDUAL,713,5479,13.013324
+504,2002,BusinessType,PARTNERSHIP,193,5479,3.522541
+504,2002,CollateralInd,N,5477,5479,99.963497
+504,2002,CollateralInd,Y,2,5479,0.036503
+504,2002,ProcessingMethod,504 Basic,2769,5479,50.538419
+504,2002,ProcessingMethod,Accredited Lenders Program,1932,5479,35.261909
+504,2002,ProcessingMethod,Premier Certified Lenders Program,778,5479,14.199671
+504,2003,BusinessAge,<MISSING>,1,6862,0.014573
+504,2003,BusinessAge,"Existing, 5 or more years",67,6862,0.976392
+504,2003,BusinessAge,Less than 4 years old but at least 3,5471,6862,79.728942
+504,2003,BusinessAge,"New, Less than 1 Year old",1323,6862,19.280093
+504,2003,BusinessType,<MISSING>,29,6862,0.422617
+504,2003,BusinessType,CORPORATION,5817,6862,84.771204
+504,2003,BusinessType,INDIVIDUAL,796,6862,11.600117
+504,2003,BusinessType,PARTNERSHIP,220,6862,3.206062
+504,2003,CollateralInd,N,6860,6862,99.970854
+504,2003,CollateralInd,Y,2,6862,0.029146
+504,2003,ProcessingMethod,504 Basic,3654,6862,53.249781
+504,2003,ProcessingMethod,Accredited Lenders Program,2519,6862,36.709414
+504,2003,ProcessingMethod,Premier Certified Lenders Program,689,6862,10.040804
+504,2004,BusinessAge,"Existing, 5 or more years",46,8358,0.550371
+504,2004,BusinessAge,Less than 3 years old but at least 2,1,8358,0.011965
+504,2004,BusinessAge,Less than 4 years old but at least 3,6849,8358,81.945441
+504,2004,BusinessAge,"New, Less than 1 Year old",1460,8358,17.468294
+504,2004,BusinessAge,"Startup, Loan Funds will Open Business",2,8358,0.023929
+504,2004,BusinessType,<MISSING>,35,8358,0.41876
+504,2004,BusinessType,CORPORATION,7136,8358,85.379277
+504,2004,BusinessType,INDIVIDUAL,935,8358,11.186887
+504,2004,BusinessType,PARTNERSHIP,252,8358,3.015075
+504,2004,CollateralInd,N,8353,8358,99.940177
+504,2004,CollateralInd,Y,5,8358,0.059823
+504,2004,ProcessingMethod,504 Basic,4188,8358,50.107681
+504,2004,ProcessingMethod,Accredited Lenders Program,3243,8358,38.801149
+504,2004,ProcessingMethod,Premier Certified Lenders Program,927,8358,11.09117
+504,2005,BusinessAge,<MISSING>,1,9193,0.010878
+504,2005,BusinessAge,Less than 4 years old but at least 3,7887,9193,85.793539
+504,2005,BusinessAge,"New, Less than 1 Year old",1304,9193,14.184706
+504,2005,BusinessAge,"Startup, Loan Funds will Open Business",1,9193,0.010878
+504,2005,BusinessType,<MISSING>,4,9193,0.043511
+504,2005,BusinessType,CORPORATION,7982,9193,86.826934
+504,2005,BusinessType,INDIVIDUAL,940,9193,10.225171
+504,2005,BusinessType,PARTNERSHIP,267,9193,2.904384
+504,2005,CollateralInd,N,9162,9193,99.662787
+504,2005,CollateralInd,Y,31,9193,0.337213
+504,2005,ProcessingMethod,504 Basic,3836,9193,41.727401
+504,2005,ProcessingMethod,Accredited Lenders Program,4227,9193,45.980637
+504,2005,ProcessingMethod,Premier Certified Lenders Program,1130,9193,12.291961
+504,2006,BusinessAge,<MISSING>,1,9944,0.010056
+504,2006,BusinessAge,Less than 4 years old but at least 3,8427,9944,84.74457
+504,2006,BusinessAge,"New, Less than 1 Year old",1516,9944,15.245374
+504,2006,BusinessType,<MISSING>,12,9944,0.120676
+504,2006,BusinessType,CORPORATION,8623,9944,86.715607
+504,2006,BusinessType,INDIVIDUAL,1036,9944,10.418343
+504,2006,BusinessType,PARTNERSHIP,273,9944,2.745374
+504,2006,CollateralInd,N,9503,9944,95.565165
+504,2006,CollateralInd,Y,441,9944,4.434835
+504,2006,ProcessingMethod,504 Basic,4191,9944,42.146018
+504,2006,ProcessingMethod,Accredited Lenders Program,4290,9944,43.141593
+504,2006,ProcessingMethod,Premier Certified Lenders Program,1463,9944,14.712389
+504,2007,BusinessAge,<MISSING>,2,10669,0.018746
+504,2007,BusinessAge,Less than 4 years old but at least 3,9181,10669,86.053051
+504,2007,BusinessAge,"New, Less than 1 Year old",1485,10669,13.91883
+504,2007,BusinessAge,"Startup, Loan Funds will Open Business",1,10669,0.009373
+504,2007,BusinessType,<MISSING>,10,10669,0.093729
+504,2007,BusinessType,CORPORATION,9296,10669,87.13094
+504,2007,BusinessType,INDIVIDUAL,1130,10669,10.591433
+504,2007,BusinessType,PARTNERSHIP,233,10669,2.183897
+504,2007,CollateralInd,N,9916,10669,92.942169
+504,2007,CollateralInd,Y,753,10669,7.057831
+504,2007,ProcessingMethod,504 Basic,4165,10669,39.038335
+504,2007,ProcessingMethod,Accredited Lenders Program,4464,10669,41.840847
+504,2007,ProcessingMethod,Premier Certified Lenders Program,2040,10669,19.120817
+504,2008,BusinessAge,<MISSING>,5,8883,0.056287
+504,2008,BusinessAge,Less than 4 years old but at least 3,7561,8883,85.11764
+504,2008,BusinessAge,"New, Less than 1 Year old",1316,8883,14.814815
+504,2008,BusinessAge,"Startup, Loan Funds will Open Business",1,8883,0.011257
+504,2008,BusinessType,<MISSING>,21,8883,0.236407
+504,2008,BusinessType,CORPORATION,7845,8883,88.314759
+504,2008,BusinessType,INDIVIDUAL,854,8883,9.613869
+504,2008,BusinessType,PARTNERSHIP,163,8883,1.834966
+504,2008,CollateralInd,N,7386,8883,83.147585
+504,2008,CollateralInd,Y,1497,8883,16.852415
+504,2008,ProcessingMethod,504 Basic,3485,8883,39.232241
+504,2008,ProcessingMethod,Accredited Lenders Program,3748,8883,42.192953
+504,2008,ProcessingMethod,Premier Certified Lenders Program,1650,8883,18.574806
+504,2009,BusinessAge,<MISSING>,11,6609,0.16644
+504,2009,BusinessAge,"Existing, 5 or more years",1,6609,0.015131
+504,2009,BusinessAge,Less than 3 years old but at least 2,1,6609,0.015131
+504,2009,BusinessAge,Less than 4 years old but at least 3,5385,6609,81.4798
+504,2009,BusinessAge,"New, Less than 1 Year old",439,6609,6.642457
+504,2009,BusinessAge,"Startup, Loan Funds will Open Business",2,6609,0.030262
+504,2009,BusinessAge,Unanswered,770,6609,11.650779
+504,2009,BusinessType,<MISSING>,8,6609,0.121047
+504,2009,BusinessType,CORPORATION,5920,6609,89.574822
+504,2009,BusinessType,INDIVIDUAL,594,6609,8.987744
+504,2009,BusinessType,PARTNERSHIP,87,6609,1.316387
+504,2009,CollateralInd,N,1483,6609,22.439098
+504,2009,CollateralInd,Y,5126,6609,77.560902
+504,2009,ProcessingMethod,504 Basic,2083,6609,31.517627
+504,2009,ProcessingMethod,Accredited Lenders Program,4084,6609,61.794523
+504,2009,ProcessingMethod,Premier Certified Lenders Program,442,6609,6.68785
+504,2010,BusinessAge,<MISSING>,11,7833,0.140432
+504,2010,BusinessAge,Less than 4 years old but at least 3,6844,7833,87.373931
+504,2010,BusinessAge,"Startup, Loan Funds will Open Business",1,7833,0.012767
+504,2010,BusinessAge,Unanswered,977,7833,12.472871
+504,2010,BusinessType,<MISSING>,10,7833,0.127665
+504,2010,BusinessType,CORPORATION,6998,7833,89.339972
+504,2010,BusinessType,INDIVIDUAL,687,7833,8.770586
+504,2010,BusinessType,PARTNERSHIP,138,7833,1.761777
+504,2010,CollateralInd,N,305,7833,3.893783
+504,2010,CollateralInd,Y,7528,7833,96.106217
+504,2010,ProcessingMethod,504 Basic,2467,7833,31.494957
+504,2010,ProcessingMethod,Accredited Lenders Program,5237,7833,66.858164
+504,2010,ProcessingMethod,Premier Certified Lenders Program,129,7833,1.646879
+504,2011,BusinessAge,<MISSING>,16,7983,0.200426
+504,2011,BusinessAge,Less than 4 years old but at least 3,7069,7983,88.55067
+504,2011,BusinessAge,"Startup, Loan Funds will Open Business",1,7983,0.012527
+504,2011,BusinessAge,Unanswered,897,7983,11.236377
+504,2011,BusinessType,<MISSING>,4,7983,0.050106
+504,2011,BusinessType,CORPORATION,7188,7983,90.041338
+504,2011,BusinessType,INDIVIDUAL,632,7983,7.916823
+504,2011,BusinessType,PARTNERSHIP,159,7983,1.991732
+504,2011,CollateralInd,N,287,7983,3.59514
+504,2011,CollateralInd,Y,7696,7983,96.40486
+504,2011,ProcessingMethod,504 Basic,2578,7983,32.293624
+504,2011,ProcessingMethod,504 Commercial Real Estate Refinance Program,307,7983,3.845672
+504,2011,ProcessingMethod,Accredited Lenders Program,5061,7983,63.397219
+504,2011,ProcessingMethod,Premier Certified Lenders Program,37,7983,0.463485
+504,2012,BusinessAge,<MISSING>,30,9471,0.316756
+504,2012,BusinessAge,"Existing, 5 or more years",1,9471,0.010559
+504,2012,BusinessAge,Less than 4 years old but at least 3,8519,9471,89.948263
+504,2012,BusinessAge,"Startup, Loan Funds will Open Business",1,9471,0.010559
+504,2012,BusinessAge,Unanswered,920,9471,9.713863
+504,2012,BusinessType,<MISSING>,10,9471,0.105585
+504,2012,BusinessType,CORPORATION,8437,9471,89.082462
+504,2012,BusinessType,INDIVIDUAL,800,9471,8.446838
+504,2012,BusinessType,PARTNERSHIP,224,9471,2.365115
+504,2012,CollateralInd,N,342,9471,3.611023
+504,2012,CollateralInd,Y,9129,9471,96.388977
+504,2012,ProcessingMethod,504 Basic,2218,9471,23.418858
+504,2012,ProcessingMethod,504 Commercial Real Estate Refinance Program,2424,9471,25.593918
+504,2012,ProcessingMethod,Accredited Lenders Program,4806,9471,50.744378
+504,2012,ProcessingMethod,Premier Certified Lenders Program,23,9471,0.242847
+504,2013,BusinessAge,<MISSING>,32,7708,0.415153
+504,2013,BusinessAge,Existing or more than 2 years old,1,7708,0.012974
+504,2013,BusinessAge,"Existing, 5 or more years",1,7708,0.012974
+504,2013,BusinessAge,Less than 4 years old but at least 3,6801,7708,88.233005
+504,2013,BusinessAge,Less than 5 years old but at least 4,1,7708,0.012974
+504,2013,BusinessAge,"Startup, Loan Funds will Open Business",3,7708,0.038921
+504,2013,BusinessAge,Unanswered,869,7708,11.274001
+504,2013,BusinessType,<MISSING>,3,7708,0.038921
+504,2013,BusinessType,CORPORATION,6923,7708,89.815776
+504,2013,BusinessType,INDIVIDUAL,658,7708,8.536585
+504,2013,BusinessType,PARTNERSHIP,124,7708,1.608718
+504,2013,CollateralInd,N,264,7708,3.425013
+504,2013,CollateralInd,Y,7444,7708,96.574987
+504,2013,ProcessingMethod,504 Basic,2474,7708,32.096523
+504,2013,ProcessingMethod,Accredited Lenders Program,5219,7708,67.708874
+504,2013,ProcessingMethod,Premier Certified Lenders Program,15,7708,0.194603
+504,2014,BusinessAge,<MISSING>,20,5885,0.339847
+504,2014,BusinessAge,Existing or more than 2 years old,2,5885,0.033985
+504,2014,BusinessAge,Less than 4 years old but at least 3,4973,5885,84.502974
+504,2014,BusinessAge,"New, Less than 1 Year old",1,5885,0.016992
+504,2014,BusinessAge,"Startup, Loan Funds will Open Business",2,5885,0.033985
+504,2014,BusinessAge,Unanswered,887,5885,15.072218
+504,2014,BusinessType,<MISSING>,4,5885,0.067969
+504,2014,BusinessType,CORPORATION,5302,5885,90.093458
+504,2014,BusinessType,INDIVIDUAL,464,5885,7.884452
+504,2014,BusinessType,PARTNERSHIP,115,5885,1.954121
+504,2014,CollateralInd,N,217,5885,3.687341
+504,2014,CollateralInd,Y,5668,5885,96.312659
+504,2014,ProcessingMethod,504 Basic,1919,5885,32.608326
+504,2014,ProcessingMethod,Accredited Lenders Program,3965,5885,67.374681
+504,2014,ProcessingMethod,Premier Certified Lenders Program,1,5885,0.016992
+504,2015,BusinessAge,<MISSING>,23,5787,0.397443
+504,2015,BusinessAge,Change of Ownership,1,5787,0.01728
+504,2015,BusinessAge,Existing or more than 2 years old,2,5787,0.03456
+504,2015,BusinessAge,"Existing, 5 or more years",1,5787,0.01728
+504,2015,BusinessAge,Less than 3 years old but at least 2,2,5787,0.03456
+504,2015,BusinessAge,Less than 4 years old but at least 3,4924,5787,85.087265
+504,2015,BusinessAge,"New, Less than 1 Year old",1,5787,0.01728
+504,2015,BusinessAge,"Startup, Loan Funds will Open Business",3,5787,0.05184
+504,2015,BusinessAge,Unanswered,830,5787,14.342492
+504,2015,BusinessType,CORPORATION,5169,5787,89.320892
+504,2015,BusinessType,INDIVIDUAL,521,5787,9.002938
+504,2015,BusinessType,PARTNERSHIP,97,5787,1.676171
+504,2015,CollateralInd,N,214,5787,3.697944
+504,2015,CollateralInd,Y,5573,5787,96.302056
+504,2015,ProcessingMethod,504 Basic,1732,5787,29.929152
+504,2015,ProcessingMethod,Accredited Lenders Program,4052,5787,70.019008
+504,2015,ProcessingMethod,Premier Certified Lenders Program,3,5787,0.05184
+504,2016,BusinessAge,<MISSING>,21,5938,0.353654
+504,2016,BusinessAge,Existing or more than 2 years old,10,5938,0.168407
+504,2016,BusinessAge,"Existing, 5 or more years",4,5938,0.067363
+504,2016,BusinessAge,Less than 3 years old but at least 2,2,5938,0.033681
+504,2016,BusinessAge,Less than 4 years old but at least 3,5184,5938,87.302122
+504,2016,BusinessAge,Less than 5 years old but at least 4,1,5938,0.016841
+504,2016,BusinessAge,"New, Less than 1 Year old",1,5938,0.016841
+504,2016,BusinessAge,"Startup, Loan Funds will Open Business",7,5938,0.117885
+504,2016,BusinessAge,Unanswered,708,5938,11.923206
+504,2016,BusinessType,<MISSING>,1,5938,0.016841
+504,2016,BusinessType,CORPORATION,5298,5938,89.22196
+504,2016,BusinessType,INDIVIDUAL,513,5938,8.639272
+504,2016,BusinessType,PARTNERSHIP,126,5938,2.121927
+504,2016,CollateralInd,N,128,5938,2.155608
+504,2016,CollateralInd,Y,5810,5938,97.844392
+504,2016,ProcessingMethod,504 Basic,1905,5938,32.081509
+504,2016,ProcessingMethod,504 Refinancing Program,45,5938,0.757831
+504,2016,ProcessingMethod,Accredited Lenders Program,3972,5938,66.891209
+504,2016,ProcessingMethod,Premier Certified Lenders Program,16,5938,0.269451
+504,2017,BusinessAge,<MISSING>,40,6218,0.643294
+504,2017,BusinessAge,Existing or more than 2 years old,34,6218,0.5468
+504,2017,BusinessAge,"Existing, 5 or more years",1010,6218,16.243165
+504,2017,BusinessAge,Less than 3 years old but at least 2,71,6218,1.141846
+504,2017,BusinessAge,Less than 4 years old but at least 3,4099,6218,65.921518
+504,2017,BusinessAge,Less than 5 years old but at least 4,61,6218,0.981023
+504,2017,BusinessAge,"New, Less than 1 Year old",177,6218,2.846574
+504,2017,BusinessAge,"Startup, Loan Funds will Open Business",99,6218,1.592152
+504,2017,BusinessAge,Unanswered,627,6218,10.083628
+504,2017,BusinessType,<MISSING>,1,6218,0.016082
+504,2017,BusinessType,CORPORATION,5691,6218,91.524606
+504,2017,BusinessType,INDIVIDUAL,371,6218,5.966549
+504,2017,BusinessType,PARTNERSHIP,155,6218,2.492763
+504,2017,CollateralInd,N,74,6218,1.190093
+504,2017,CollateralInd,Y,6144,6218,98.809907
+504,2017,ProcessingMethod,504 Basic,2089,6218,33.596012
+504,2017,ProcessingMethod,504 Refinancing Program,266,6218,4.277903
+504,2017,ProcessingMethod,Accredited Lenders Program,3849,6218,61.900933
+504,2017,ProcessingMethod,Premier Certified Lenders Program,14,6218,0.225153
+504,2018,BusinessAge,<MISSING>,105,5874,1.787538
+504,2018,BusinessAge,Change of Ownership,10,5874,0.170242
+504,2018,BusinessAge,Existing or more than 2 years old,3377,5874,57.490637
+504,2018,BusinessAge,"Existing, 5 or more years",881,5874,14.998298
+504,2018,BusinessAge,Less than 3 years old but at least 2,71,5874,1.208716
+504,2018,BusinessAge,Less than 4 years old but at least 3,80,5874,1.361934
+504,2018,BusinessAge,Less than 5 years old but at least 4,71,5874,1.208716
+504,2018,BusinessAge,New Business or 2 years or less,8,5874,0.136193
+504,2018,BusinessAge,"New, Less than 1 Year old",179,5874,3.047327
+504,2018,BusinessAge,"Startup, Loan Funds will Open Business",604,5874,10.282601
+504,2018,BusinessAge,Unanswered,488,5874,8.307797
+504,2018,BusinessType,CORPORATION,5258,5874,89.513109
+504,2018,BusinessType,INDIVIDUAL,401,5874,6.826694
+504,2018,BusinessType,PARTNERSHIP,215,5874,3.660197
+504,2018,CollateralInd,N,1,5874,0.017024
+504,2018,CollateralInd,Y,5873,5874,99.982976
+504,2018,ProcessingMethod,504 Basic,1488,5874,25.331971
+504,2018,ProcessingMethod,504 Refinancing Program,181,5874,3.081376
+504,2018,ProcessingMethod,Accredited Lenders Program,4177,5874,71.109976
+504,2018,ProcessingMethod,Premier Certified Lenders Program,28,5874,0.476677
+504,2019,BusinessAge,<MISSING>,181,6099,2.9677
+504,2019,BusinessAge,Change of Ownership,55,6099,0.901787
+504,2019,BusinessAge,Existing or more than 2 years old,4804,6099,78.767011
+504,2019,BusinessAge,New Business or 2 years or less,26,6099,0.426299
+504,2019,BusinessAge,"Startup, Loan Funds will Open Business",835,6099,13.690769
+504,2019,BusinessAge,Unanswered,198,6099,3.246434
+504,2019,BusinessType,<MISSING>,2,6099,0.032792
+504,2019,BusinessType,CORPORATION,5495,6099,90.096737
+504,2019,BusinessType,INDIVIDUAL,423,6099,6.935563
+504,2019,BusinessType,PARTNERSHIP,179,6099,2.934907
+504,2019,CollateralInd,N,1,6099,0.016396
+504,2019,CollateralInd,Y,6098,6099,99.983604
+504,2019,ProcessingMethod,504 Basic,1759,6099,28.840794
+504,2019,ProcessingMethod,504 Refinancing Program,166,6099,2.721758
+504,2019,ProcessingMethod,Accredited Lenders Program,4151,6099,68.060338
+504,2019,ProcessingMethod,Premier Certified Lenders Program,23,6099,0.377111
+504,2020,BusinessAge,<MISSING>,59,7119,0.828768
+504,2020,BusinessAge,Change of Ownership,136,7119,1.910381
+504,2020,BusinessAge,Existing or more than 2 years old,5932,7119,83.32631
+504,2020,BusinessAge,New Business or 2 years or less,84,7119,1.179941
+504,2020,BusinessAge,"Startup, Loan Funds will Open Business",900,7119,12.642225
+504,2020,BusinessAge,Unanswered,8,7119,0.112375
+504,2020,BusinessType,<MISSING>,1,7119,0.014047
+504,2020,BusinessType,CORPORATION,6485,7119,91.094255
+504,2020,BusinessType,INDIVIDUAL,436,7119,6.124456
+504,2020,BusinessType,PARTNERSHIP,197,7119,2.767243
+504,2020,CollateralInd,Y,7119,7119,100.0
+504,2020,ProcessingMethod,504 Basic,1787,7119,25.10184
+504,2020,ProcessingMethod,504 Refinancing Program,386,7119,5.42211
+504,2020,ProcessingMethod,Accredited Lenders Program,4931,7119,69.265346
+504,2020,ProcessingMethod,Premier Certified Lenders Program,15,7119,0.210704
+504,2021,BusinessAge,Change of Ownership,166,9676,1.715585
+504,2021,BusinessAge,Existing or more than 2 years old,8416,9676,86.97809
+504,2021,BusinessAge,New Business or 2 years or less,124,9676,1.281521
+504,2021,BusinessAge,"Startup, Loan Funds will Open Business",970,9676,10.024804
+504,2021,BusinessType,CORPORATION,8907,9676,92.052501
+504,2021,BusinessType,INDIVIDUAL,517,9676,5.343117
+504,2021,BusinessType,PARTNERSHIP,252,9676,2.604382
+504,2021,CollateralInd,Y,9676,9676,100.0
+504,2021,ProcessingMethod,504 Basic,2325,9676,24.028524
+504,2021,ProcessingMethod,504 Refinancing Program,693,9676,7.16205
+504,2021,ProcessingMethod,Accredited Lenders Program,6445,9676,66.608103
+504,2021,ProcessingMethod,Premier Certified Lenders Program,213,9676,2.201323
+504,2022,BusinessAge,Change of Ownership,215,9254,2.32332
+504,2022,BusinessAge,Existing or more than 2 years old,7866,9254,85.001081
+504,2022,BusinessAge,New Business or 2 years or less,151,9254,1.631727
+504,2022,BusinessAge,"Startup, Loan Funds will Open Business",1022,9254,11.043873
+504,2022,BusinessType,CORPORATION,8591,9254,92.835531
+504,2022,BusinessType,INDIVIDUAL,425,9254,4.592609
+504,2022,BusinessType,PARTNERSHIP,238,9254,2.571861
+504,2022,CollateralInd,Y,9254,9254,100.0
+504,2022,ProcessingMethod,504 Basic,2077,9254,22.444348
+504,2022,ProcessingMethod,504 Refinancing Program,820,9254,8.861033
+504,2022,ProcessingMethod,ALP Express,162,9254,1.750594
+504,2022,ProcessingMethod,Accredited Lenders Program,6043,9254,65.301491
+504,2022,ProcessingMethod,PCLP Debt Refinance,9,9254,0.097255
+504,2022,ProcessingMethod,Premier Certified Lenders Program,143,9254,1.545278
+504,2023,BusinessAge,Change of Ownership,240,5924,4.051317
+504,2023,BusinessAge,Existing or more than 2 years old,4715,5924,79.591492
+504,2023,BusinessAge,New Business or 2 years or less,134,5924,2.261985
+504,2023,BusinessAge,"Startup, Loan Funds will Open Business",835,5924,14.095206
+504,2023,BusinessType,<MISSING>,1,5924,0.01688
+504,2023,BusinessType,CORPORATION,5546,5924,93.619176
+504,2023,BusinessType,INDIVIDUAL,247,5924,4.16948
+504,2023,BusinessType,PARTNERSHIP,130,5924,2.194463
+504,2023,CollateralInd,Y,5924,5924,100.0
+504,2023,ProcessingMethod,504 Basic,1129,5924,19.058069
+504,2023,ProcessingMethod,504 Refinancing Program,343,5924,5.790007
+504,2023,ProcessingMethod,ALP Express,1014,5924,17.116813
+504,2023,ProcessingMethod,ALP Express Debt Refi,46,5924,0.776502
+504,2023,ProcessingMethod,Accredited Lenders Program,3336,5924,56.313302
+504,2023,ProcessingMethod,PCLP Debt Refinance,3,5924,0.050641
+504,2023,ProcessingMethod,Premier Certified Lenders Program,53,5924,0.894666
+504,2024,BusinessAge,Change of Ownership,224,5993,3.737694
+504,2024,BusinessAge,Existing or more than 2 years old,4699,5993,78.408143
+504,2024,BusinessAge,New Business or 2 years or less,110,5993,1.835475
+504,2024,BusinessAge,"Startup, Loan Funds will Open Business",960,5993,16.018688
+504,2024,BusinessType,CORPORATION,5647,5993,94.226598
+504,2024,BusinessType,INDIVIDUAL,238,5993,3.9713
+504,2024,BusinessType,PARTNERSHIP,108,5993,1.802102
+504,2024,CollateralInd,N,1,5993,0.016686
+504,2024,CollateralInd,Y,5992,5993,99.983314
+504,2024,ProcessingMethod,504 Basic,961,5993,16.035375
+504,2024,ProcessingMethod,504 Refinancing Program,433,5993,7.225096
+504,2024,ProcessingMethod,ALP Express,921,5993,15.367929
+504,2024,ProcessingMethod,ALP Express Debt Refi,40,5993,0.667445
+504,2024,ProcessingMethod,Accredited Lenders Program,3617,5993,60.353746
+504,2024,ProcessingMethod,Premier Certified Lenders Program,21,5993,0.350409
+504,2025,BusinessAge,Change of Ownership,252,6762,3.726708
+504,2025,BusinessAge,Existing or more than 2 years old,5393,6762,79.75451
+504,2025,BusinessAge,New Business or 2 years or less,143,6762,2.114759
+504,2025,BusinessAge,"Startup, Loan Funds will Open Business",974,6762,14.404022
+504,2025,BusinessType,CORPORATION,6358,6762,94.025436
+504,2025,BusinessType,INDIVIDUAL,280,6762,4.140787
+504,2025,BusinessType,PARTNERSHIP,124,6762,1.833777
+504,2025,CollateralInd,Y,6762,6762,100.0
+504,2025,ProcessingMethod,504 Basic,947,6762,14.004732
+504,2025,ProcessingMethod,504 Refinancing Program,502,6762,7.423839
+504,2025,ProcessingMethod,ALP Express,1116,6762,16.503993
+504,2025,ProcessingMethod,ALP Express Debt Refi,50,6762,0.739426
+504,2025,ProcessingMethod,Accredited Lenders Program,4088,6762,60.455487
+504,2025,ProcessingMethod,PCLP Debt Refinance,2,6762,0.029577
+504,2025,ProcessingMethod,Premier Certified Lenders Program,57,6762,0.842946
+504,2026,BusinessAge,Change of Ownership,171,6075,2.814815
+504,2026,BusinessAge,Existing or more than 2 years old,4990,6075,82.139918
+504,2026,BusinessAge,New Business or 2 years or less,111,6075,1.82716
+504,2026,BusinessAge,"Startup, Loan Funds will Open Business",803,6075,13.218107
+504,2026,BusinessType,CORPORATION,5682,6075,93.530864
+504,2026,BusinessType,INDIVIDUAL,276,6075,4.54321
+504,2026,BusinessType,PARTNERSHIP,117,6075,1.925926
+504,2026,CollateralInd,Y,6075,6075,100.0
+504,2026,ProcessingMethod,504 Basic,790,6075,13.004115
+504,2026,ProcessingMethod,504 Refinancing Program,421,6075,6.930041
+504,2026,ProcessingMethod,ALP Express,1037,6075,17.069959
+504,2026,ProcessingMethod,ALP Express Debt Refi,41,6075,0.674897
+504,2026,ProcessingMethod,Accredited Lenders Program,3557,6075,58.55144
+504,2026,ProcessingMethod,PCLP Debt Refinance,2,6075,0.032922
+504,2026,ProcessingMethod,Premier Certified Lenders Program,227,6075,3.736626
+7A,1991,BusinessAge,"Existing, 5 or more years",17,18444,0.092171
+7A,1991,BusinessAge,Less than 4 years old but at least 3,13946,18444,75.612665
+7A,1991,BusinessAge,"New, Less than 1 Year old",4480,18444,24.289742
+7A,1991,BusinessAge,"Startup, Loan Funds will Open Business",1,18444,0.005422
+7A,1991,BusinessType,<MISSING>,614,18444,3.328996
+7A,1991,BusinessType,CORPORATION,9986,18444,54.142268
+7A,1991,BusinessType,INDIVIDUAL,6259,18444,33.935155
+7A,1991,BusinessType,PARTNERSHIP,1585,18444,8.593581
+7A,1991,CollateralInd,<MISSING>,18444,18444,100.0
+7A,1991,ProcessingMethod,7a General,11206,18444,60.756886
+7A,1991,ProcessingMethod,7a with EWCP,68,18444,0.368684
+7A,1991,ProcessingMethod,Builders CAPLine,5,18444,0.027109
+7A,1991,ProcessingMethod,Certified Lenders Program,4376,18444,23.725873
+7A,1991,ProcessingMethod,Certified Lenders Program with EWCP,1,18444,0.005422
+7A,1991,ProcessingMethod,Contract CAPLine,23,18444,0.124702
+7A,1991,ProcessingMethod,International Trade Loans,12,18444,0.065062
+7A,1991,ProcessingMethod,Low Documentation Program,27,18444,0.146389
+7A,1991,ProcessingMethod,Preferred Lenders Program,2722,18444,14.758187
+7A,1991,ProcessingMethod,Seasonal CAPLine,4,18444,0.021687
+7A,1992,BusinessAge,"Existing, 5 or more years",31,23655,0.131051
+7A,1992,BusinessAge,Less than 4 years old but at least 3,18649,23655,78.837455
+7A,1992,BusinessAge,"New, Less than 1 Year old",4975,23655,21.031494
+7A,1992,BusinessType,<MISSING>,461,23655,1.948848
+7A,1992,BusinessType,CORPORATION,13505,23655,57.091524
+7A,1992,BusinessType,INDIVIDUAL,7891,23655,33.358698
+7A,1992,BusinessType,PARTNERSHIP,1798,23655,7.60093
+7A,1992,CollateralInd,N,22032,23655,93.138871
+7A,1992,CollateralInd,Y,1623,23655,6.861129
+7A,1992,ProcessingMethod,7a General,14730,23655,62.270133
+7A,1992,ProcessingMethod,7a with EWCP,77,23655,0.325513
+7A,1992,ProcessingMethod,Builders CAPLine,7,23655,0.029592
+7A,1992,ProcessingMethod,Certified Lenders Program,5621,23655,23.762418
+7A,1992,ProcessingMethod,Certified Lenders Program with EWCP,4,23655,0.01691
+7A,1992,ProcessingMethod,Contract CAPLine,22,23655,0.093004
+7A,1992,ProcessingMethod,International Trade Loans,16,23655,0.067639
+7A,1992,ProcessingMethod,Low Documentation Program,41,23655,0.173325
+7A,1992,ProcessingMethod,Preferred Lenders Program,3127,23655,13.219193
+7A,1992,ProcessingMethod,Seasonal CAPLine,10,23655,0.042274
+7A,1993,BusinessAge,"Existing, 5 or more years",32,26291,0.121715
+7A,1993,BusinessAge,Less than 4 years old but at least 3,20826,26291,79.213419
+7A,1993,BusinessAge,"New, Less than 1 Year old",5433,26291,20.664866
+7A,1993,BusinessType,<MISSING>,420,26291,1.597505
+7A,1993,BusinessType,CORPORATION,15622,26291,59.419573
+7A,1993,BusinessType,INDIVIDUAL,8321,26291,31.649614
+7A,1993,BusinessType,PARTNERSHIP,1928,26291,7.333308
+7A,1993,CollateralInd,N,24786,26291,94.275608
+7A,1993,CollateralInd,Y,1505,26291,5.724392
+7A,1993,ProcessingMethod,7a General,16349,26291,62.184778
+7A,1993,ProcessingMethod,7a with EWCP,51,26291,0.193983
+7A,1993,ProcessingMethod,Builders CAPLine,8,26291,0.030429
+7A,1993,ProcessingMethod,Certified Lenders Program,6548,26291,24.905861
+7A,1993,ProcessingMethod,Certified Lenders Program with EWCP,6,26291,0.022821
+7A,1993,ProcessingMethod,Contract CAPLine,15,26291,0.057054
+7A,1993,ProcessingMethod,Domestic Revolving Line of Credit,1,26291,0.003804
+7A,1993,ProcessingMethod,International Trade Loans,13,26291,0.049447
+7A,1993,ProcessingMethod,Low Documentation Program,38,26291,0.144536
+7A,1993,ProcessingMethod,Preferred Lenders Program,3256,26291,12.384466
+7A,1993,ProcessingMethod,Seasonal CAPLine,6,26291,0.022821
+7A,1994,BusinessAge,"Existing, 5 or more years",51,36049,0.141474
+7A,1994,BusinessAge,Less than 4 years old but at least 3,27408,36049,76.029848
+7A,1994,BusinessAge,"New, Less than 1 Year old",8589,36049,23.825904
+7A,1994,BusinessAge,"Startup, Loan Funds will Open Business",1,36049,0.002774
+7A,1994,BusinessType,<MISSING>,435,36049,1.206691
+7A,1994,BusinessType,CORPORATION,20636,36049,57.244306
+7A,1994,BusinessType,INDIVIDUAL,12078,36049,33.504397
+7A,1994,BusinessType,PARTNERSHIP,2900,36049,8.044606
+7A,1994,CollateralInd,N,33781,36049,93.708563
+7A,1994,CollateralInd,Y,2268,36049,6.291437
+7A,1994,ProcessingMethod,7a General,17507,36049,48.564454
+7A,1994,ProcessingMethod,7a with EWCP,66,36049,0.183084
+7A,1994,ProcessingMethod,Builders CAPLine,32,36049,0.088768
+7A,1994,ProcessingMethod,Certified Lenders Program,8009,36049,22.216982
+7A,1994,ProcessingMethod,Certified Lenders Program with EWCP,12,36049,0.033288
+7A,1994,ProcessingMethod,Contract CAPLine,16,36049,0.044384
+7A,1994,ProcessingMethod,International Trade Loans,30,36049,0.08322
+7A,1994,ProcessingMethod,Low Documentation Program,6825,36049,18.932564
+7A,1994,ProcessingMethod,Preferred Lenders Program,3543,36049,9.828289
+7A,1994,ProcessingMethod,Seasonal CAPLine,8,36049,0.022192
+7A,1994,ProcessingMethod,Working Capital CAPLine,1,36049,0.002774
+7A,1995,BusinessAge,"Existing, 5 or more years",80,55548,0.14402
+7A,1995,BusinessAge,Less than 4 years old but at least 3,37780,55548,68.01325
+7A,1995,BusinessAge,"New, Less than 1 Year old",17684,55548,31.83553
+7A,1995,BusinessAge,"Startup, Loan Funds will Open Business",4,55548,0.007201
+7A,1995,BusinessType,<MISSING>,706,55548,1.270973
+7A,1995,BusinessType,CORPORATION,29791,55548,53.631094
+7A,1995,BusinessType,INDIVIDUAL,21080,55548,37.949161
+7A,1995,BusinessType,PARTNERSHIP,3971,55548,7.148772
+7A,1995,CollateralInd,N,51499,55548,92.710809
+7A,1995,CollateralInd,Y,4049,55548,7.289191
+7A,1995,ProcessingMethod,7a General,12474,55548,22.456254
+7A,1995,ProcessingMethod,7a with EWCP,200,55548,0.360049
+7A,1995,ProcessingMethod,Builders CAPLine,82,55548,0.14762
+7A,1995,ProcessingMethod,Certified Lenders Program,6986,55548,12.57651
+7A,1995,ProcessingMethod,Certified Lenders Program with EWCP,6,55548,0.010801
+7A,1995,ProcessingMethod,Contract CAPLine,13,55548,0.023403
+7A,1995,ProcessingMethod,International Trade Loans,30,55548,0.054007
+7A,1995,ProcessingMethod,Low Documentation Program,30923,55548,55.668971
+7A,1995,ProcessingMethod,Preferred Lenders Program,4287,55548,7.71765
+7A,1995,ProcessingMethod,SBA Express Program,493,55548,0.887521
+7A,1995,ProcessingMethod,Seasonal CAPLine,11,55548,0.019803
+7A,1995,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),43,55548,0.077411
+7A,1996,BusinessAge,"Existing, 5 or more years",51,45853,0.111225
+7A,1996,BusinessAge,Less than 4 years old but at least 3,30610,45853,66.75681
+7A,1996,BusinessAge,"New, Less than 1 Year old",15191,45853,33.129784
+7A,1996,BusinessAge,"Startup, Loan Funds will Open Business",1,45853,0.002181
+7A,1996,BusinessType,<MISSING>,471,45853,1.027196
+7A,1996,BusinessType,CORPORATION,25972,45853,56.641877
+7A,1996,BusinessType,INDIVIDUAL,16548,45853,36.089242
+7A,1996,BusinessType,PARTNERSHIP,2862,45853,6.241685
+7A,1996,CollateralInd,N,42515,45853,92.720215
+7A,1996,CollateralInd,Y,3338,45853,7.279785
+7A,1996,ProcessingMethod,7a General,7732,45853,16.862583
+7A,1996,ProcessingMethod,7a with EWCP,258,45853,0.562668
+7A,1996,ProcessingMethod,Builders CAPLine,53,45853,0.115587
+7A,1996,ProcessingMethod,Certified Lenders Program,4495,45853,9.803066
+7A,1996,ProcessingMethod,Certified Lenders Program with EWCP,12,45853,0.026171
+7A,1996,ProcessingMethod,Contract CAPLine,26,45853,0.056703
+7A,1996,ProcessingMethod,International Trade Loans,24,45853,0.052341
+7A,1996,ProcessingMethod,Low Documentation Program,20735,45853,45.220596
+7A,1996,ProcessingMethod,Preferred Lenders Program,9602,45853,20.940833
+7A,1996,ProcessingMethod,Preferred Lenders with EWCP,5,45853,0.010904
+7A,1996,ProcessingMethod,SBA Express Program,2733,45853,5.960352
+7A,1996,ProcessingMethod,Seasonal CAPLine,63,45853,0.137396
+7A,1996,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),114,45853,0.248621
+7A,1996,ProcessingMethod,Working Capital CAPLine,1,45853,0.002181
+7A,1997,BusinessAge,<MISSING>,2,45288,0.004416
+7A,1997,BusinessAge,Existing or more than 2 years old,1,45288,0.002208
+7A,1997,BusinessAge,"Existing, 5 or more years",74,45288,0.163399
+7A,1997,BusinessAge,Less than 4 years old but at least 3,29946,45288,66.123476
+7A,1997,BusinessAge,"New, Less than 1 Year old",15263,45288,33.702084
+7A,1997,BusinessAge,"Startup, Loan Funds will Open Business",2,45288,0.004416
+7A,1997,BusinessType,<MISSING>,391,45288,0.863363
+7A,1997,BusinessType,CORPORATION,27616,45288,60.978626
+7A,1997,BusinessType,INDIVIDUAL,14979,45288,33.074987
+7A,1997,BusinessType,PARTNERSHIP,2302,45288,5.083024
+7A,1997,CollateralInd,N,42091,45288,92.940735
+7A,1997,CollateralInd,Y,3197,45288,7.059265
+7A,1997,ProcessingMethod,7a General,7708,45288,17.019961
+7A,1997,ProcessingMethod,7a with EWCP,385,45288,0.850115
+7A,1997,ProcessingMethod,Builders CAPLine,27,45288,0.059618
+7A,1997,ProcessingMethod,Certified Lenders Program,3995,45288,8.821321
+7A,1997,ProcessingMethod,Certified Lenders Program with EWCP,6,45288,0.013249
+7A,1997,ProcessingMethod,Contract CAPLine,21,45288,0.04637
+7A,1997,ProcessingMethod,Export Express,1,45288,0.002208
+7A,1997,ProcessingMethod,International Trade Loans,41,45288,0.090532
+7A,1997,ProcessingMethod,Low Documentation Program,14765,45288,32.602455
+7A,1997,ProcessingMethod,Preferred Lenders Program,14082,45288,31.09433
+7A,1997,ProcessingMethod,Preferred Lenders with EWCP,10,45288,0.022081
+7A,1997,ProcessingMethod,SBA Express Program,4103,45288,9.059795
+7A,1997,ProcessingMethod,Seasonal CAPLine,15,45288,0.033121
+7A,1997,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),128,45288,0.282636
+7A,1997,ProcessingMethod,Working Capital CAPLine,1,45288,0.002208
+7A,1998,BusinessAge,<MISSING>,3,42271,0.007097
+7A,1998,BusinessAge,"Existing, 5 or more years",88,42271,0.208181
+7A,1998,BusinessAge,Less than 4 years old but at least 3,27889,42271,65.976674
+7A,1998,BusinessAge,"New, Less than 1 Year old",14287,42271,33.798585
+7A,1998,BusinessAge,"Startup, Loan Funds will Open Business",4,42271,0.009463
+7A,1998,BusinessType,<MISSING>,276,42271,0.65293
+7A,1998,BusinessType,CORPORATION,26340,42271,62.312224
+7A,1998,BusinessType,INDIVIDUAL,13566,42271,32.092924
+7A,1998,BusinessType,PARTNERSHIP,2089,42271,4.941922
+7A,1998,CollateralInd,N,39336,42271,93.056706
+7A,1998,CollateralInd,Y,2935,42271,6.943294
+7A,1998,ProcessingMethod,7a General,6982,42271,16.517234
+7A,1998,ProcessingMethod,7a with EWCP,383,42271,0.906059
+7A,1998,ProcessingMethod,Builders CAPLine,14,42271,0.03312
+7A,1998,ProcessingMethod,Certified Lenders Program,3323,42271,7.861181
+7A,1998,ProcessingMethod,Certified Lenders Program with EWCP,4,42271,0.009463
+7A,1998,ProcessingMethod,Contract CAPLine,14,42271,0.03312
+7A,1998,ProcessingMethod,Export Express,1,42271,0.002366
+7A,1998,ProcessingMethod,International Trade Loans,65,42271,0.15377
+7A,1998,ProcessingMethod,Low Documentation Program,11090,42271,26.235481
+7A,1998,ProcessingMethod,Preferred Lenders Program,14483,42271,34.26226
+7A,1998,ProcessingMethod,Preferred Lenders with EWCP,25,42271,0.059142
+7A,1998,ProcessingMethod,SBA Express Program,5763,42271,13.63346
+7A,1998,ProcessingMethod,Seasonal CAPLine,8,42271,0.018926
+7A,1998,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),115,42271,0.272054
+7A,1998,ProcessingMethod,Working Capital CAPLine,1,42271,0.002366
+7A,1999,BusinessAge,<MISSING>,2,43634,0.004584
+7A,1999,BusinessAge,"Existing, 5 or more years",64,43634,0.146675
+7A,1999,BusinessAge,Less than 4 years old but at least 3,29599,43634,67.834716
+7A,1999,BusinessAge,"New, Less than 1 Year old",13965,43634,32.004859
+7A,1999,BusinessAge,"Startup, Loan Funds will Open Business",4,43634,0.009167
+7A,1999,BusinessType,<MISSING>,191,43634,0.437732
+7A,1999,BusinessType,CORPORATION,28278,43634,64.80726
+7A,1999,BusinessType,INDIVIDUAL,13159,43634,30.157675
+7A,1999,BusinessType,PARTNERSHIP,2006,43634,4.597332
+7A,1999,CollateralInd,N,40807,43634,93.521107
+7A,1999,CollateralInd,Y,2827,43634,6.478893
+7A,1999,ProcessingMethod,7a General,7411,43634,16.984462
+7A,1999,ProcessingMethod,7a with EWCP,290,43634,0.664619
+7A,1999,ProcessingMethod,Builders CAPLine,27,43634,0.061878
+7A,1999,ProcessingMethod,Certified Lenders Program,2878,43634,6.595774
+7A,1999,ProcessingMethod,Certified Lenders Program with EWCP,7,43634,0.016043
+7A,1999,ProcessingMethod,Community Express,23,43634,0.052711
+7A,1999,ProcessingMethod,Contract CAPLine,18,43634,0.041252
+7A,1999,ProcessingMethod,Export Express,23,43634,0.052711
+7A,1999,ProcessingMethod,International Trade Loans,128,43634,0.293349
+7A,1999,ProcessingMethod,Low Documentation Program,11208,43634,25.686391
+7A,1999,ProcessingMethod,Preferred Lenders Program,14457,43634,33.13242
+7A,1999,ProcessingMethod,Preferred Lenders with EWCP,32,43634,0.073337
+7A,1999,ProcessingMethod,SBA Express Program,7030,43634,16.111289
+7A,1999,ProcessingMethod,Seasonal CAPLine,5,43634,0.011459
+7A,1999,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),95,43634,0.21772
+7A,1999,ProcessingMethod,Working Capital CAPLine,2,43634,0.004584
+7A,2000,BusinessAge,<MISSING>,3,43748,0.006857
+7A,2000,BusinessAge,"Existing, 5 or more years",42,43748,0.096004
+7A,2000,BusinessAge,Less than 4 years old but at least 3,30152,43748,68.922008
+7A,2000,BusinessAge,"New, Less than 1 Year old",13546,43748,30.963701
+7A,2000,BusinessAge,"Startup, Loan Funds will Open Business",5,43748,0.011429
+7A,2000,BusinessType,<MISSING>,140,43748,0.320015
+7A,2000,BusinessType,CORPORATION,29713,43748,67.918533
+7A,2000,BusinessType,INDIVIDUAL,12179,43748,27.838987
+7A,2000,BusinessType,PARTNERSHIP,1716,43748,3.922465
+7A,2000,CollateralInd,N,41108,43748,93.965438
+7A,2000,CollateralInd,Y,2640,43748,6.034562
+7A,2000,ProcessingMethod,7a General,7009,43748,16.021304
+7A,2000,ProcessingMethod,7a with EWCP,279,43748,0.637743
+7A,2000,ProcessingMethod,Builders CAPLine,19,43748,0.043431
+7A,2000,ProcessingMethod,Certified Lenders Program,2353,43748,5.378532
+7A,2000,ProcessingMethod,Certified Lenders Program with EWCP,5,43748,0.011429
+7A,2000,ProcessingMethod,Community Express,130,43748,0.297156
+7A,2000,ProcessingMethod,Contract CAPLine,28,43748,0.064003
+7A,2000,ProcessingMethod,Export Express,54,43748,0.123434
+7A,2000,ProcessingMethod,International Trade Loans,167,43748,0.381732
+7A,2000,ProcessingMethod,Low Documentation Program,9393,43748,21.470696
+7A,2000,ProcessingMethod,Preferred Lenders Program,14923,43748,34.111274
+7A,2000,ProcessingMethod,Preferred Lenders with EWCP,25,43748,0.057145
+7A,2000,ProcessingMethod,SBA Express Program,9263,43748,21.173539
+7A,2000,ProcessingMethod,Seasonal CAPLine,6,43748,0.013715
+7A,2000,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),88,43748,0.201152
+7A,2000,ProcessingMethod,Working Capital CAPLine,6,43748,0.013715
+7A,2001,BusinessAge,<MISSING>,1,42958,0.002328
+7A,2001,BusinessAge,"Existing, 5 or more years",130,42958,0.302621
+7A,2001,BusinessAge,Less than 4 years old but at least 3,30430,42958,70.836631
+7A,2001,BusinessAge,Less than 5 years old but at least 4,1,42958,0.002328
+7A,2001,BusinessAge,"New, Less than 1 Year old",12393,42958,28.849108
+7A,2001,BusinessAge,"Startup, Loan Funds will Open Business",3,42958,0.006984
+7A,2001,BusinessType,<MISSING>,104,42958,0.242097
+7A,2001,BusinessType,CORPORATION,29840,42958,69.463197
+7A,2001,BusinessType,INDIVIDUAL,11368,42958,26.463057
+7A,2001,BusinessType,PARTNERSHIP,1646,42958,3.83165
+7A,2001,CollateralInd,N,41005,42958,95.453699
+7A,2001,CollateralInd,Y,1953,42958,4.546301
+7A,2001,ProcessingMethod,7a General,6658,42958,15.498859
+7A,2001,ProcessingMethod,7a with EWCP,260,42958,0.605242
+7A,2001,ProcessingMethod,Builders CAPLine,34,42958,0.079147
+7A,2001,ProcessingMethod,Certified Lenders Program,1625,42958,3.782765
+7A,2001,ProcessingMethod,Certified Lenders Program with EWCP,7,42958,0.016295
+7A,2001,ProcessingMethod,Community Express,325,42958,0.756553
+7A,2001,ProcessingMethod,Contract CAPLine,26,42958,0.060524
+7A,2001,ProcessingMethod,Export Express,43,42958,0.100098
+7A,2001,ProcessingMethod,International Trade Loans,217,42958,0.505145
+7A,2001,ProcessingMethod,Low Documentation Program,8554,42958,19.912473
+7A,2001,ProcessingMethod,Preferred Lenders Program,13331,42958,31.032637
+7A,2001,ProcessingMethod,Preferred Lenders with EWCP,14,42958,0.03259
+7A,2001,ProcessingMethod,SBA Express Program,11760,42958,27.375576
+7A,2001,ProcessingMethod,Seasonal CAPLine,7,42958,0.016295
+7A,2001,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),90,42958,0.209507
+7A,2001,ProcessingMethod,Working Capital CAPLine,7,42958,0.016295
+7A,2002,BusinessAge,"Existing, 5 or more years",130,51666,0.251616
+7A,2002,BusinessAge,Less than 4 years old but at least 3,37949,51666,73.450625
+7A,2002,BusinessAge,"New, Less than 1 Year old",13585,51666,26.293888
+7A,2002,BusinessAge,"Startup, Loan Funds will Open Business",1,51666,0.001936
+7A,2002,BusinessAge,Unanswered,1,51666,0.001936
+7A,2002,BusinessType,<MISSING>,70,51666,0.135486
+7A,2002,BusinessType,CORPORATION,35970,51666,69.620253
+7A,2002,BusinessType,INDIVIDUAL,13686,51666,26.489374
+7A,2002,BusinessType,PARTNERSHIP,1940,51666,3.754887
+7A,2002,CollateralInd,N,50283,51666,97.323191
+7A,2002,CollateralInd,Y,1383,51666,2.676809
+7A,2002,ProcessingMethod,7a General,6952,51666,13.455657
+7A,2002,ProcessingMethod,7a with EWCP,213,51666,0.412263
+7A,2002,ProcessingMethod,Builders CAPLine,16,51666,0.030968
+7A,2002,ProcessingMethod,Certified Lenders Program,1663,51666,3.218751
+7A,2002,ProcessingMethod,Certified Lenders Program with EWCP,14,51666,0.027097
+7A,2002,ProcessingMethod,Community Express,686,51666,1.327759
+7A,2002,ProcessingMethod,Contract CAPLine,27,51666,0.052259
+7A,2002,ProcessingMethod,Export Express,98,51666,0.18968
+7A,2002,ProcessingMethod,International Trade Loans,246,51666,0.476135
+7A,2002,ProcessingMethod,Low Documentation Program,8939,51666,17.301514
+7A,2002,ProcessingMethod,Preferred Lenders Program,15326,51666,29.663609
+7A,2002,ProcessingMethod,Preferred Lenders with EWCP,18,51666,0.034839
+7A,2002,ProcessingMethod,SBA Express Program,17403,51666,33.68366
+7A,2002,ProcessingMethod,Seasonal CAPLine,7,51666,0.013549
+7A,2002,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),57,51666,0.110324
+7A,2002,ProcessingMethod,Working Capital CAPLine,1,51666,0.001936
+7A,2003,BusinessAge,<MISSING>,2,67306,0.002972
+7A,2003,BusinessAge,"Existing, 5 or more years",261,67306,0.387781
+7A,2003,BusinessAge,Less than 3 years old but at least 2,27,67306,0.040115
+7A,2003,BusinessAge,Less than 4 years old but at least 3,51484,67306,76.492438
+7A,2003,BusinessAge,Less than 5 years old but at least 4,19,67306,0.028229
+7A,2003,BusinessAge,"New, Less than 1 Year old",15439,67306,22.93852
+7A,2003,BusinessAge,"Startup, Loan Funds will Open Business",50,67306,0.074288
+7A,2003,BusinessAge,Unanswered,24,67306,0.035658
+7A,2003,BusinessType,<MISSING>,64,67306,0.095088
+7A,2003,BusinessType,CORPORATION,46823,67306,69.567349
+7A,2003,BusinessType,INDIVIDUAL,18219,67306,27.068909
+7A,2003,BusinessType,PARTNERSHIP,2200,67306,3.268654
+7A,2003,CollateralInd,N,66360,67306,98.594479
+7A,2003,CollateralInd,Y,946,67306,1.405521
+7A,2003,ProcessingMethod,7a General,6806,67306,10.112026
+7A,2003,ProcessingMethod,7a with EWCP,167,67306,0.248121
+7A,2003,ProcessingMethod,Builders CAPLine,28,67306,0.041601
+7A,2003,ProcessingMethod,Certified Lenders Program,1226,67306,1.821532
+7A,2003,ProcessingMethod,Certified Lenders Program with EWCP,9,67306,0.013372
+7A,2003,ProcessingMethod,Community Express,2575,67306,3.82581
+7A,2003,ProcessingMethod,Contract CAPLine,58,67306,0.086174
+7A,2003,ProcessingMethod,Export Express,184,67306,0.273378
+7A,2003,ProcessingMethod,International Trade Loans,265,67306,0.393724
+7A,2003,ProcessingMethod,Low Documentation Program,8452,67306,12.557573
+7A,2003,ProcessingMethod,Preferred Lenders Program,14430,67306,21.439396
+7A,2003,ProcessingMethod,Preferred Lenders with EWCP,30,67306,0.044573
+7A,2003,ProcessingMethod,SBA Express Program,33021,67306,49.061005
+7A,2003,ProcessingMethod,Seasonal CAPLine,11,67306,0.016343
+7A,2003,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),44,67306,0.065373
+7A,2004,BusinessAge,<MISSING>,2,81133,0.002465
+7A,2004,BusinessAge,Existing or more than 2 years old,1,81133,0.001233
+7A,2004,BusinessAge,"Existing, 5 or more years",3259,81133,4.016861
+7A,2004,BusinessAge,Less than 3 years old but at least 2,621,81133,0.76541
+7A,2004,BusinessAge,Less than 4 years old but at least 3,58745,81133,72.405803
+7A,2004,BusinessAge,Less than 5 years old but at least 4,373,81133,0.459739
+7A,2004,BusinessAge,"New, Less than 1 Year old",16963,81133,20.907645
+7A,2004,BusinessAge,"Startup, Loan Funds will Open Business",592,81133,0.729666
+7A,2004,BusinessAge,Unanswered,577,81133,0.711178
+7A,2004,BusinessType,<MISSING>,68,81133,0.083813
+7A,2004,BusinessType,CORPORATION,58285,81133,71.838833
+7A,2004,BusinessType,INDIVIDUAL,20486,81133,25.249898
+7A,2004,BusinessType,PARTNERSHIP,2294,81133,2.827456
+7A,2004,CollateralInd,N,79807,81133,98.365647
+7A,2004,CollateralInd,Y,1326,81133,1.634353
+7A,2004,ProcessingMethod,7a General,6657,81133,8.205046
+7A,2004,ProcessingMethod,7a with EWCP,167,81133,0.205835
+7A,2004,ProcessingMethod,Builders CAPLine,41,81133,0.050534
+7A,2004,ProcessingMethod,Certified Lenders Program,799,81133,0.984803
+7A,2004,ProcessingMethod,Certified Lenders Program with EWCP,4,81133,0.00493
+7A,2004,ProcessingMethod,Community Express,4125,81133,5.084244
+7A,2004,ProcessingMethod,Contract CAPLine,55,81133,0.06779
+7A,2004,ProcessingMethod,Export Express,123,81133,0.151603
+7A,2004,ProcessingMethod,Export Import Harmonization  (EXIM),2,81133,0.002465
+7A,2004,ProcessingMethod,International Trade Loans,416,81133,0.512738
+7A,2004,ProcessingMethod,Low Documentation Program,7689,81133,9.477032
+7A,2004,ProcessingMethod,Preferred Lenders Program,15781,81133,19.450778
+7A,2004,ProcessingMethod,Preferred Lenders with EWCP,22,81133,0.027116
+7A,2004,ProcessingMethod,SBA Express Program,45192,81133,55.701133
+7A,2004,ProcessingMethod,Seasonal CAPLine,29,81133,0.035744
+7A,2004,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),30,81133,0.036976
+7A,2004,ProcessingMethod,Working Capital CAPLine,1,81133,0.001233
+7A,2005,BusinessAge,<MISSING>,3,95900,0.003128
+7A,2005,BusinessAge,Existing or more than 2 years old,2,95900,0.002086
+7A,2005,BusinessAge,"Existing, 5 or more years",20912,95900,21.806048
+7A,2005,BusinessAge,Less than 3 years old but at least 2,3424,95900,3.570386
+7A,2005,BusinessAge,Less than 4 years old but at least 3,40314,95900,42.037539
+7A,2005,BusinessAge,Less than 5 years old but at least 4,2047,95900,2.134515
+7A,2005,BusinessAge,"New, Less than 1 Year old",22431,95900,23.38999
+7A,2005,BusinessAge,"Startup, Loan Funds will Open Business",2692,95900,2.807091
+7A,2005,BusinessAge,Unanswered,4075,95900,4.249218
+7A,2005,BusinessType,<MISSING>,14,95900,0.014599
+7A,2005,BusinessType,CORPORATION,70467,95900,73.479666
+7A,2005,BusinessType,INDIVIDUAL,22842,95900,23.818561
+7A,2005,BusinessType,PARTNERSHIP,2577,95900,2.687174
+7A,2005,CollateralInd,N,87963,95900,91.72367
+7A,2005,CollateralInd,Y,7937,95900,8.27633
+7A,2005,ProcessingMethod,7a General,6096,95900,6.356621
+7A,2005,ProcessingMethod,7a with EWCP,150,95900,0.156413
+7A,2005,ProcessingMethod,Builders CAPLine,51,95900,0.05318
+7A,2005,ProcessingMethod,Certified Lenders Program,507,95900,0.528676
+7A,2005,ProcessingMethod,Certified Lenders Program with EWCP,3,95900,0.003128
+7A,2005,ProcessingMethod,Community Express,6210,95900,6.475495
+7A,2005,ProcessingMethod,Contract CAPLine,84,95900,0.087591
+7A,2005,ProcessingMethod,Export Express,189,95900,0.19708
+7A,2005,ProcessingMethod,Export Import Harmonization  (EXIM),11,95900,0.01147
+7A,2005,ProcessingMethod,International Trade Loans,473,95900,0.493222
+7A,2005,ProcessingMethod,Low Documentation Program,6078,95900,6.337852
+7A,2005,ProcessingMethod,Preferred Lenders Program,16767,95900,17.483837
+7A,2005,ProcessingMethod,Preferred Lenders with EWCP,22,95900,0.022941
+7A,2005,ProcessingMethod,SBA Express Program,59212,95900,61.743483
+7A,2005,ProcessingMethod,Seasonal CAPLine,36,95900,0.037539
+7A,2005,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),11,95900,0.01147
+7A,2006,BusinessAge,<MISSING>,13,97291,0.013362
+7A,2006,BusinessAge,"Existing, 5 or more years",24832,97291,25.52343
+7A,2006,BusinessAge,Less than 3 years old but at least 2,5134,97291,5.276953
+7A,2006,BusinessAge,Less than 4 years old but at least 3,32073,97291,32.96605
+7A,2006,BusinessAge,Less than 5 years old but at least 4,3120,97291,3.206874
+7A,2006,BusinessAge,"New, Less than 1 Year old",21077,97291,21.663874
+7A,2006,BusinessAge,"Startup, Loan Funds will Open Business",4781,97291,4.914124
+7A,2006,BusinessAge,Unanswered,6261,97291,6.435333
+7A,2006,BusinessType,<MISSING>,19,97291,0.019529
+7A,2006,BusinessType,CORPORATION,70824,97291,72.796045
+7A,2006,BusinessType,INDIVIDUAL,24081,97291,24.751519
+7A,2006,BusinessType,PARTNERSHIP,2367,97291,2.432907
+7A,2006,CollateralInd,N,80513,97291,82.754828
+7A,2006,CollateralInd,Y,16778,97291,17.245172
+7A,2006,ProcessingMethod,7a General,5028,97291,5.168001
+7A,2006,ProcessingMethod,7a with EWCP,101,97291,0.103812
+7A,2006,ProcessingMethod,Builders CAPLine,35,97291,0.035975
+7A,2006,ProcessingMethod,Certified Lenders Program,310,97291,0.318632
+7A,2006,ProcessingMethod,Certified Lenders Program with EWCP,6,97291,0.006167
+7A,2006,ProcessingMethod,Community Express,6336,97291,6.512421
+7A,2006,ProcessingMethod,Contract CAPLine,65,97291,0.06681
+7A,2006,ProcessingMethod,Export Express,130,97291,0.13362
+7A,2006,ProcessingMethod,Export Import Harmonization  (EXIM),17,97291,0.017473
+7A,2006,ProcessingMethod,Gulf Opportunity Pilot Loan Program,421,97291,0.432722
+7A,2006,ProcessingMethod,International Trade Loans,546,97291,0.561203
+7A,2006,ProcessingMethod,Preferred Lenders Program,18029,97291,18.531005
+7A,2006,ProcessingMethod,Preferred Lenders with EWCP,56,97291,0.057559
+7A,2006,ProcessingMethod,SBA Express Program,66173,97291,68.015541
+7A,2006,ProcessingMethod,Seasonal CAPLine,24,97291,0.024668
+7A,2006,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),13,97291,0.013362
+7A,2006,ProcessingMethod,Working Capital CAPLine,1,97291,0.001028
+7A,2007,BusinessAge,<MISSING>,17,99606,0.017067
+7A,2007,BusinessAge,"Existing, 5 or more years",28140,99606,28.25131
+7A,2007,BusinessAge,Less than 3 years old but at least 2,6814,99606,6.840953
+7A,2007,BusinessAge,Less than 4 years old but at least 3,27859,99606,27.969199
+7A,2007,BusinessAge,Less than 5 years old but at least 4,3821,99606,3.836114
+7A,2007,BusinessAge,"New, Less than 1 Year old",19581,99606,19.658454
+7A,2007,BusinessAge,"Startup, Loan Funds will Open Business",6371,99606,6.396201
+7A,2007,BusinessAge,Unanswered,7003,99606,7.030701
+7A,2007,BusinessType,<MISSING>,10,99606,0.01004
+7A,2007,BusinessType,CORPORATION,73723,99606,74.014618
+7A,2007,BusinessType,INDIVIDUAL,23852,99606,23.946349
+7A,2007,BusinessType,PARTNERSHIP,2021,99606,2.028994
+7A,2007,CollateralInd,N,75218,99606,75.515531
+7A,2007,CollateralInd,Y,24388,99606,24.484469
+7A,2007,ProcessingMethod,7a General,3973,99606,3.988716
+7A,2007,ProcessingMethod,7a with EWCP,20,99606,0.020079
+7A,2007,ProcessingMethod,Builders CAPLine,8,99606,0.008032
+7A,2007,ProcessingMethod,Certified Lenders Program,117,99606,0.117463
+7A,2007,ProcessingMethod,Certified Lenders Program with EWCP,1,99606,0.001004
+7A,2007,ProcessingMethod,Community Express,8438,99606,8.471377
+7A,2007,ProcessingMethod,Contract CAPLine,46,99606,0.046182
+7A,2007,ProcessingMethod,Export Express,100,99606,0.100396
+7A,2007,ProcessingMethod,Export Import Harmonization  (EXIM),14,99606,0.014055
+7A,2007,ProcessingMethod,Gulf Opportunity Pilot Loan Program,279,99606,0.280104
+7A,2007,ProcessingMethod,International Trade Loans,528,99606,0.530089
+7A,2007,ProcessingMethod,Patriot Express Loans,322,99606,0.323274
+7A,2007,ProcessingMethod,Preferred Lenders Program,17948,99606,18.018995
+7A,2007,ProcessingMethod,Preferred Lenders with EWCP,144,99606,0.14457
+7A,2007,ProcessingMethod,SBA Express Program,67639,99606,67.906552
+7A,2007,ProcessingMethod,Seasonal CAPLine,22,99606,0.022087
+7A,2007,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),5,99606,0.00502
+7A,2007,ProcessingMethod,Working Capital CAPLine,2,99606,0.002008
+7A,2008,BusinessAge,<MISSING>,12,69437,0.017282
+7A,2008,BusinessAge,Existing or more than 2 years old,2,69437,0.00288
+7A,2008,BusinessAge,"Existing, 5 or more years",19772,69437,28.474732
+7A,2008,BusinessAge,Less than 3 years old but at least 2,5022,69437,7.232455
+7A,2008,BusinessAge,Less than 4 years old but at least 3,16302,69437,23.477397
+7A,2008,BusinessAge,Less than 5 years old but at least 4,2692,69437,3.876896
+7A,2008,BusinessAge,"New, Less than 1 Year old",15937,69437,22.95174
+7A,2008,BusinessAge,"Startup, Loan Funds will Open Business",5160,69437,7.431197
+7A,2008,BusinessAge,Unanswered,4538,69437,6.535421
+7A,2008,BusinessType,<MISSING>,28,69437,0.040324
+7A,2008,BusinessType,CORPORATION,54620,69437,78.661232
+7A,2008,BusinessType,INDIVIDUAL,13270,69437,19.110849
+7A,2008,BusinessType,PARTNERSHIP,1519,69437,2.187595
+7A,2008,CollateralInd,N,47366,69437,68.214353
+7A,2008,CollateralInd,Y,22071,69437,31.785647
+7A,2008,ProcessingMethod,7a General,3905,69437,5.623803
+7A,2008,ProcessingMethod,Builders CAPLine,1,69437,0.00144
+7A,2008,ProcessingMethod,Community Express,7044,69437,10.144447
+7A,2008,ProcessingMethod,Contract CAPLine,27,69437,0.038884
+7A,2008,ProcessingMethod,Export Express,110,69437,0.158417
+7A,2008,ProcessingMethod,Export Import Harmonization  (EXIM),12,69437,0.017282
+7A,2008,ProcessingMethod,Gulf Opportunity Pilot Loan Program,301,69437,0.433486
+7A,2008,ProcessingMethod,International Trade Loans,212,69437,0.305313
+7A,2008,ProcessingMethod,Patriot Express Loans,1880,69437,2.70749
+7A,2008,ProcessingMethod,Preferred Lenders Program,15787,69437,22.735717
+7A,2008,ProcessingMethod,Preferred Lenders with EWCP,153,69437,0.220344
+7A,2008,ProcessingMethod,Rural Loan Initiative,205,69437,0.295232
+7A,2008,ProcessingMethod,SBA Express Program,39789,69437,57.302303
+7A,2008,ProcessingMethod,Seasonal CAPLine,8,69437,0.011521
+7A,2008,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),1,69437,0.00144
+7A,2008,ProcessingMethod,Working Capital CAPLine,2,69437,0.00288
+7A,2009,BusinessAge,<MISSING>,23,41288,0.055706
+7A,2009,BusinessAge,Existing or more than 2 years old,2,41288,0.004844
+7A,2009,BusinessAge,"Existing, 5 or more years",14885,41288,36.051637
+7A,2009,BusinessAge,Less than 3 years old but at least 2,2278,41288,5.517342
+7A,2009,BusinessAge,Less than 4 years old but at least 3,8907,41288,21.572854
+7A,2009,BusinessAge,Less than 5 years old but at least 4,1755,41288,4.25063
+7A,2009,BusinessAge,"New, Less than 1 Year old",5625,41288,13.623813
+7A,2009,BusinessAge,"Startup, Loan Funds will Open Business",4065,41288,9.845476
+7A,2009,BusinessAge,Unanswered,3748,41288,9.077698
+7A,2009,BusinessType,<MISSING>,10,41288,0.02422
+7A,2009,BusinessType,CORPORATION,33938,41288,82.198217
+7A,2009,BusinessType,INDIVIDUAL,6375,41288,15.440322
+7A,2009,BusinessType,PARTNERSHIP,965,41288,2.337241
+7A,2009,CollateralInd,N,20353,41288,49.295195
+7A,2009,CollateralInd,Y,20935,41288,50.704805
+7A,2009,ProcessingMethod,7a General,4127,41288,9.99564
+7A,2009,ProcessingMethod,7a with EWCP,58,41288,0.140477
+7A,2009,ProcessingMethod,Builders CAPLine,10,41288,0.02422
+7A,2009,ProcessingMethod,Certified Lenders Program,91,41288,0.220403
+7A,2009,ProcessingMethod,Community Express,3583,41288,8.678066
+7A,2009,ProcessingMethod,Contract CAPLine,24,41288,0.058128
+7A,2009,ProcessingMethod,Dealer Floor Plan Loans,14,41288,0.033908
+7A,2009,ProcessingMethod,Export Express,222,41288,0.537686
+7A,2009,ProcessingMethod,Export Import Harmonization  (EXIM),5,41288,0.01211
+7A,2009,ProcessingMethod,Gulf Opportunity Pilot Loan Program,564,41288,1.366014
+7A,2009,ProcessingMethod,International Trade Loans,8,41288,0.019376
+7A,2009,ProcessingMethod,Patriot Express Loans,2252,41288,5.454369
+7A,2009,ProcessingMethod,Preferred Lenders Program,10642,41288,25.775044
+7A,2009,ProcessingMethod,Preferred Lenders with EWCP,87,41288,0.210715
+7A,2009,ProcessingMethod,Rural Loan Initiative,923,41288,2.235516
+7A,2009,ProcessingMethod,SBA Express Program,18640,41288,45.146289
+7A,2009,ProcessingMethod,Seasonal CAPLine,12,41288,0.029064
+7A,2009,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),13,41288,0.031486
+7A,2009,ProcessingMethod,Working Capital CAPLine,13,41288,0.031486
+7A,2010,BusinessAge,<MISSING>,20,47000,0.042553
+7A,2010,BusinessAge,Existing or more than 2 years old,3,47000,0.006383
+7A,2010,BusinessAge,"Existing, 5 or more years",19981,47000,42.512766
+7A,2010,BusinessAge,Less than 3 years old but at least 2,2895,47000,6.159574
+7A,2010,BusinessAge,Less than 4 years old but at least 3,7562,47000,16.089362
+7A,2010,BusinessAge,Less than 5 years old but at least 4,2205,47000,4.691489
+7A,2010,BusinessAge,"New, Less than 1 Year old",4237,47000,9.014894
+7A,2010,BusinessAge,"Startup, Loan Funds will Open Business",5874,47000,12.497872
+7A,2010,BusinessAge,Unanswered,4223,47000,8.985106
+7A,2010,BusinessType,<MISSING>,4,47000,0.008511
+7A,2010,BusinessType,CORPORATION,39093,47000,83.176596
+7A,2010,BusinessType,INDIVIDUAL,6783,47000,14.431915
+7A,2010,BusinessType,PARTNERSHIP,1120,47000,2.382979
+7A,2010,CollateralInd,N,15957,47000,33.951064
+7A,2010,CollateralInd,Y,31043,47000,66.048936
+7A,2010,ProcessingMethod,7a General,5440,47000,11.574468
+7A,2010,ProcessingMethod,7a with EWCP,104,47000,0.221277
+7A,2010,ProcessingMethod,Builders CAPLine,15,47000,0.031915
+7A,2010,ProcessingMethod,Certified Lenders Program,244,47000,0.519149
+7A,2010,ProcessingMethod,Community Express,3770,47000,8.021277
+7A,2010,ProcessingMethod,Contract CAPLine,36,47000,0.076596
+7A,2010,ProcessingMethod,Dealer Floor Plan Loans,79,47000,0.168085
+7A,2010,ProcessingMethod,Export Express,242,47000,0.514894
+7A,2010,ProcessingMethod,Export Import Harmonization  (EXIM),11,47000,0.023404
+7A,2010,ProcessingMethod,Gulf Opportunity Pilot Loan Program,558,47000,1.187234
+7A,2010,ProcessingMethod,International Trade Loans,5,47000,0.010638
+7A,2010,ProcessingMethod,Patriot Express Loans,2054,47000,4.370213
+7A,2010,ProcessingMethod,Preferred Lenders Program,13109,47000,27.891489
+7A,2010,ProcessingMethod,Preferred Lenders with EWCP,35,47000,0.074468
+7A,2010,ProcessingMethod,Rural Loan Initiative,1027,47000,2.185106
+7A,2010,ProcessingMethod,SBA Express Program,20213,47000,43.006383
+7A,2010,ProcessingMethod,Seasonal CAPLine,14,47000,0.029787
+7A,2010,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),24,47000,0.051064
+7A,2010,ProcessingMethod,Working Capital CAPLine,20,47000,0.042553
+7A,2011,BusinessAge,<MISSING>,19,53710,0.035375
+7A,2011,BusinessAge,Existing or more than 2 years old,1,53710,0.001862
+7A,2011,BusinessAge,"Existing, 5 or more years",25093,53710,46.719419
+7A,2011,BusinessAge,Less than 3 years old but at least 2,3088,53710,5.749395
+7A,2011,BusinessAge,Less than 4 years old but at least 3,7717,53710,14.367902
+7A,2011,BusinessAge,Less than 5 years old but at least 4,2238,53710,4.166822
+7A,2011,BusinessAge,"New, Less than 1 Year old",4556,53710,8.482592
+7A,2011,BusinessAge,"Startup, Loan Funds will Open Business",6473,53710,12.051759
+7A,2011,BusinessAge,Unanswered,4525,53710,8.424874
+7A,2011,BusinessType,<MISSING>,7,53710,0.013033
+7A,2011,BusinessType,CORPORATION,45572,53710,84.848259
+7A,2011,BusinessType,INDIVIDUAL,6844,53710,12.742506
+7A,2011,BusinessType,PARTNERSHIP,1287,53710,2.396202
+7A,2011,CollateralInd,N,16263,53710,30.279278
+7A,2011,CollateralInd,Y,37447,53710,69.720722
+7A,2011,ProcessingMethod,7a General,6216,53710,11.573264
+7A,2011,ProcessingMethod,7a with EWCP,105,53710,0.195494
+7A,2011,ProcessingMethod,Builders CAPLine,7,53710,0.013033
+7A,2011,ProcessingMethod,Certified Lenders Program,388,53710,0.722398
+7A,2011,ProcessingMethod,Community Advantage Initiative,15,53710,0.027928
+7A,2011,ProcessingMethod,Community Express,1698,53710,3.161422
+7A,2011,ProcessingMethod,Contract CAPLine,25,53710,0.046546
+7A,2011,ProcessingMethod,Dealer Floor Plan Loans,18,53710,0.033513
+7A,2011,ProcessingMethod,Export Express,287,53710,0.534351
+7A,2011,ProcessingMethod,Gulf Opportunity Pilot Loan Program,523,53710,0.973748
+7A,2011,ProcessingMethod,International Trade Loans,27,53710,0.05027
+7A,2011,ProcessingMethod,Patriot Express Loans,1565,53710,2.913796
+7A,2011,ProcessingMethod,Preferred Lenders Program,15160,53710,28.225656
+7A,2011,ProcessingMethod,Preferred Lenders with EWCP,66,53710,0.122882
+7A,2011,ProcessingMethod,Rural Loan Initiative,838,53710,1.560231
+7A,2011,ProcessingMethod,SBA Express Program,26563,53710,49.45634
+7A,2011,ProcessingMethod,Seasonal CAPLine,8,53710,0.014895
+7A,2011,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),20,53710,0.037237
+7A,2011,ProcessingMethod,Small Loan Advantage Initiative,133,53710,0.247626
+7A,2011,ProcessingMethod,Working Capital CAPLine,48,53710,0.089369
+7A,2012,BusinessAge,<MISSING>,23,44376,0.05183
+7A,2012,BusinessAge,Existing or more than 2 years old,3,44376,0.00676
+7A,2012,BusinessAge,"Existing, 5 or more years",23497,44376,52.949793
+7A,2012,BusinessAge,Less than 3 years old but at least 2,2648,44376,5.967189
+7A,2012,BusinessAge,Less than 4 years old but at least 3,2297,44376,5.176221
+7A,2012,BusinessAge,Less than 5 years old but at least 4,2183,44376,4.919326
+7A,2012,BusinessAge,"New, Less than 1 Year old",4654,44376,10.487651
+7A,2012,BusinessAge,"Startup, Loan Funds will Open Business",6411,44376,14.446998
+7A,2012,BusinessAge,Unanswered,2660,44376,5.994231
+7A,2012,BusinessType,<MISSING>,4,44376,0.009014
+7A,2012,BusinessType,CORPORATION,38194,44376,86.069046
+7A,2012,BusinessType,INDIVIDUAL,5249,44376,11.828466
+7A,2012,BusinessType,PARTNERSHIP,929,44376,2.093474
+7A,2012,CollateralInd,N,11699,44376,26.36335
+7A,2012,CollateralInd,Y,32677,44376,73.63665
+7A,2012,ProcessingMethod,7a General,4410,44376,9.937804
+7A,2012,ProcessingMethod,7a with EWCP,103,44376,0.232107
+7A,2012,ProcessingMethod,Builders CAPLine,19,44376,0.042816
+7A,2012,ProcessingMethod,Certified Lenders Program,389,44376,0.8766
+7A,2012,ProcessingMethod,Community Advantage Initiative,188,44376,0.423652
+7A,2012,ProcessingMethod,Contract CAPLine,82,44376,0.184785
+7A,2012,ProcessingMethod,Dealer Floor Plan Loans,19,44376,0.042816
+7A,2012,ProcessingMethod,Export Express,185,44376,0.416892
+7A,2012,ProcessingMethod,Gulf Opportunity Pilot Loan Program,315,44376,0.709843
+7A,2012,ProcessingMethod,International Trade Loans,61,44376,0.137462
+7A,2012,ProcessingMethod,Patriot Express Loans,1182,44376,2.663602
+7A,2012,ProcessingMethod,Preferred Lenders Program,12392,44376,27.925005
+7A,2012,ProcessingMethod,Preferred Lenders with EWCP,57,44376,0.128448
+7A,2012,ProcessingMethod,Rural Loan Initiative,719,44376,1.620245
+7A,2012,ProcessingMethod,SBA Express Program,22977,44376,51.777988
+7A,2012,ProcessingMethod,Seasonal CAPLine,26,44376,0.05859
+7A,2012,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),4,44376,0.009014
+7A,2012,ProcessingMethod,Small Loan Advantage Initiative,822,44376,1.852353
+7A,2012,ProcessingMethod,Working Capital CAPLine,426,44376,0.959978
+7A,2013,BusinessAge,<MISSING>,48,46395,0.103459
+7A,2013,BusinessAge,Existing or more than 2 years old,3,46395,0.006466
+7A,2013,BusinessAge,"Existing, 5 or more years",24758,46395,53.363509
+7A,2013,BusinessAge,Less than 3 years old but at least 2,2695,46395,5.808816
+7A,2013,BusinessAge,Less than 4 years old but at least 3,2250,46395,4.849661
+7A,2013,BusinessAge,Less than 5 years old but at least 4,2085,46395,4.494019
+7A,2013,BusinessAge,"New, Less than 1 Year old",4842,46395,10.436469
+7A,2013,BusinessAge,"Startup, Loan Funds will Open Business",7088,46395,15.277508
+7A,2013,BusinessAge,Unanswered,2626,46395,5.660093
+7A,2013,BusinessType,<MISSING>,2,46395,0.004311
+7A,2013,BusinessType,CORPORATION,40104,46395,86.440349
+7A,2013,BusinessType,INDIVIDUAL,5301,46395,11.4258
+7A,2013,BusinessType,PARTNERSHIP,988,46395,2.12954
+7A,2013,CollateralInd,N,11852,46395,25.545856
+7A,2013,CollateralInd,Y,34543,46395,74.454144
+7A,2013,ProcessingMethod,7a General,3723,46395,8.024572
+7A,2013,ProcessingMethod,7a with EWCP,116,46395,0.250027
+7A,2013,ProcessingMethod,Builders CAPLine,13,46395,0.02802
+7A,2013,ProcessingMethod,Certified Lenders Program,409,46395,0.881561
+7A,2013,ProcessingMethod,Community Advantage Initiative,273,46395,0.588425
+7A,2013,ProcessingMethod,Contract CAPLine,80,46395,0.172432
+7A,2013,ProcessingMethod,Dealer Floor Plan Loans,9,46395,0.019399
+7A,2013,ProcessingMethod,Export Express,160,46395,0.344865
+7A,2013,ProcessingMethod,Gulf Opportunity Pilot Loan Program,264,46395,0.569027
+7A,2013,ProcessingMethod,International Trade Loans,154,46395,0.331932
+7A,2013,ProcessingMethod,Patriot Express Loans,1120,46395,2.414053
+7A,2013,ProcessingMethod,Preferred Lenders Program,13354,46395,28.783274
+7A,2013,ProcessingMethod,Preferred Lenders with EWCP,72,46395,0.155189
+7A,2013,ProcessingMethod,Rural Loan Initiative,412,46395,0.888027
+7A,2013,ProcessingMethod,SBA Express Program,21613,46395,46.584761
+7A,2013,ProcessingMethod,Seasonal CAPLine,24,46395,0.05173
+7A,2013,ProcessingMethod,Small Loan Advantage Initiative,4018,46395,8.660416
+7A,2013,ProcessingMethod,Working Capital CAPLine,581,46395,1.25229
+7A,2014,BusinessAge,<MISSING>,101,52044,0.194067
+7A,2014,BusinessAge,Existing or more than 2 years old,2,52044,0.003843
+7A,2014,BusinessAge,"Existing, 5 or more years",27460,52044,52.763047
+7A,2014,BusinessAge,Less than 3 years old but at least 2,3195,52044,6.139036
+7A,2014,BusinessAge,Less than 4 years old but at least 3,2740,52044,5.264776
+7A,2014,BusinessAge,Less than 5 years old but at least 4,2318,52044,4.453924
+7A,2014,BusinessAge,"New, Less than 1 Year old",5509,52044,10.585274
+7A,2014,BusinessAge,"Startup, Loan Funds will Open Business",7582,52044,14.568442
+7A,2014,BusinessAge,Unanswered,3137,52044,6.027592
+7A,2014,BusinessType,<MISSING>,3,52044,0.005764
+7A,2014,BusinessType,CORPORATION,44884,52044,86.24241
+7A,2014,BusinessType,INDIVIDUAL,6189,52044,11.891861
+7A,2014,BusinessType,PARTNERSHIP,968,52044,1.859965
+7A,2014,CollateralInd,N,13712,52044,26.346937
+7A,2014,CollateralInd,Y,38332,52044,73.653063
+7A,2014,ProcessingMethod,7a General,3096,52044,5.948813
+7A,2014,ProcessingMethod,7a with EWCP,112,52044,0.215203
+7A,2014,ProcessingMethod,Builders CAPLine,16,52044,0.030743
+7A,2014,ProcessingMethod,Certified Lenders Program,294,52044,0.564907
+7A,2014,ProcessingMethod,Community Advantage Initiative,453,52044,0.870417
+7A,2014,ProcessingMethod,Contract CAPLine,68,52044,0.130659
+7A,2014,ProcessingMethod,Export Express,124,52044,0.23826
+7A,2014,ProcessingMethod,Gulf Opportunity Pilot Loan Program,60,52044,0.115287
+7A,2014,ProcessingMethod,International Trade Loans,190,52044,0.365076
+7A,2014,ProcessingMethod,Patriot Express Loans,326,52044,0.626393
+7A,2014,ProcessingMethod,Preferred Lenders Program,12555,52044,24.123818
+7A,2014,ProcessingMethod,Preferred Lenders with EWCP,73,52044,0.140266
+7A,2014,ProcessingMethod,Rural Loan Initiative,89,52044,0.171009
+7A,2014,ProcessingMethod,SBA Express Program,26557,52044,51.027976
+7A,2014,ProcessingMethod,Seasonal CAPLine,20,52044,0.038429
+7A,2014,ProcessingMethod,Small Loan Advantage Initiative,7551,52044,14.508877
+7A,2014,ProcessingMethod,Working Capital CAPLine,460,52044,0.883867
+7A,2015,BusinessAge,<MISSING>,173,63461,0.272608
+7A,2015,BusinessAge,Existing or more than 2 years old,8,63461,0.012606
+7A,2015,BusinessAge,"Existing, 5 or more years",31004,63461,48.855202
+7A,2015,BusinessAge,Less than 3 years old but at least 2,4115,63461,6.484297
+7A,2015,BusinessAge,Less than 4 years old but at least 3,3139,63461,4.946345
+7A,2015,BusinessAge,Less than 5 years old but at least 4,3159,63461,4.97786
+7A,2015,BusinessAge,"New, Less than 1 Year old",7807,63461,12.302044
+7A,2015,BusinessAge,"Startup, Loan Funds will Open Business",10080,63461,15.883771
+7A,2015,BusinessAge,Unanswered,3976,63461,6.265265
+7A,2015,BusinessType,<MISSING>,1,63461,0.001576
+7A,2015,BusinessType,CORPORATION,54815,63461,86.375884
+7A,2015,BusinessType,INDIVIDUAL,7575,63461,11.936465
+7A,2015,BusinessType,PARTNERSHIP,1070,63461,1.686075
+7A,2015,CollateralInd,N,16943,63461,26.698287
+7A,2015,CollateralInd,Y,46518,63461,73.301713
+7A,2015,ProcessingMethod,7a General,3473,63461,5.472652
+7A,2015,ProcessingMethod,7a with EWCP,118,63461,0.185941
+7A,2015,ProcessingMethod,Builders CAPLine,36,63461,0.056728
+7A,2015,ProcessingMethod,Certified Lenders Program,266,63461,0.419155
+7A,2015,ProcessingMethod,Community Advantage Initiative,828,63461,1.304738
+7A,2015,ProcessingMethod,Contract CAPLine,55,63461,0.086667
+7A,2015,ProcessingMethod,Export Express,155,63461,0.244244
+7A,2015,ProcessingMethod,International Trade Loans,216,63461,0.340367
+7A,2015,ProcessingMethod,Preferred Lenders Program,16528,63461,26.044342
+7A,2015,ProcessingMethod,Preferred Lenders with EWCP,58,63461,0.091395
+7A,2015,ProcessingMethod,Rural Loan Initiative,10,63461,0.015758
+7A,2015,ProcessingMethod,SBA Express Program,32272,63461,50.85328
+7A,2015,ProcessingMethod,Seasonal CAPLine,30,63461,0.047273
+7A,2015,ProcessingMethod,Small Loan Advantage Initiative,8909,63461,14.038543
+7A,2015,ProcessingMethod,Working Capital CAPLine,507,63461,0.798916
+7A,2016,BusinessAge,<MISSING>,194,64074,0.302775
+7A,2016,BusinessAge,Existing or more than 2 years old,5,64074,0.007803
+7A,2016,BusinessAge,"Existing, 5 or more years",29013,64074,45.280457
+7A,2016,BusinessAge,Less than 3 years old but at least 2,4115,64074,6.422262
+7A,2016,BusinessAge,Less than 4 years old but at least 3,3293,64074,5.13937
+7A,2016,BusinessAge,Less than 5 years old but at least 4,2990,64074,4.666479
+7A,2016,BusinessAge,"New, Less than 1 Year old",10186,64074,15.897244
+7A,2016,BusinessAge,"Startup, Loan Funds will Open Business",9735,64074,15.19337
+7A,2016,BusinessAge,Unanswered,4543,64074,7.090239
+7A,2016,BusinessType,<MISSING>,3,64074,0.004682
+7A,2016,BusinessType,CORPORATION,55893,64074,87.231951
+7A,2016,BusinessType,INDIVIDUAL,7076,64074,11.043481
+7A,2016,BusinessType,PARTNERSHIP,1102,64074,1.719886
+7A,2016,CollateralInd,N,18812,64074,29.359803
+7A,2016,CollateralInd,Y,45262,64074,70.640197
+7A,2016,ProcessingMethod,7a General,3529,64074,5.507694
+7A,2016,ProcessingMethod,7a with EWCP,93,64074,0.145145
+7A,2016,ProcessingMethod,Builders CAPLine,32,64074,0.049942
+7A,2016,ProcessingMethod,Certified Lenders Program,349,64074,0.544683
+7A,2016,ProcessingMethod,Community Advantage Initiative,988,64074,1.541967
+7A,2016,ProcessingMethod,Contract CAPLine,54,64074,0.084278
+7A,2016,ProcessingMethod,Export Express,101,64074,0.15763
+7A,2016,ProcessingMethod,International Trade Loans,213,64074,0.332428
+7A,2016,ProcessingMethod,Preferred Lenders Program,17233,64074,26.895465
+7A,2016,ProcessingMethod,Preferred Lenders with EWCP,73,64074,0.113931
+7A,2016,ProcessingMethod,Rural Loan Initiative,1,64074,0.001561
+7A,2016,ProcessingMethod,SBA Express Program,32582,64074,50.850579
+7A,2016,ProcessingMethod,Seasonal CAPLine,38,64074,0.059306
+7A,2016,ProcessingMethod,Small Loan Advantage Initiative,8445,64074,13.180073
+7A,2016,ProcessingMethod,Working Capital CAPLine,343,64074,0.535319
+7A,2017,BusinessAge,<MISSING>,219,62430,0.350793
+7A,2017,BusinessAge,Existing or more than 2 years old,4,62430,0.006407
+7A,2017,BusinessAge,"Existing, 5 or more years",28527,62430,45.694378
+7A,2017,BusinessAge,Less than 3 years old but at least 2,4334,62430,6.942175
+7A,2017,BusinessAge,Less than 4 years old but at least 3,3523,62430,5.64312
+7A,2017,BusinessAge,Less than 5 years old but at least 4,2932,62430,4.69646
+7A,2017,BusinessAge,"New, Less than 1 Year old",8627,62430,13.818677
+7A,2017,BusinessAge,"Startup, Loan Funds will Open Business",9968,62430,15.966683
+7A,2017,BusinessAge,Unanswered,4296,62430,6.881307
+7A,2017,BusinessType,<MISSING>,3,62430,0.004805
+7A,2017,BusinessType,CORPORATION,55798,62430,89.376902
+7A,2017,BusinessType,INDIVIDUAL,5629,62430,9.016498
+7A,2017,BusinessType,PARTNERSHIP,1000,62430,1.601794
+7A,2017,CollateralInd,N,17305,62430,27.719045
+7A,2017,CollateralInd,Y,45125,62430,72.280955
+7A,2017,ProcessingMethod,7a General,4142,62430,6.634631
+7A,2017,ProcessingMethod,7a with EWCP,93,62430,0.148967
+7A,2017,ProcessingMethod,Builders CAPLine,9,62430,0.014416
+7A,2017,ProcessingMethod,Certified Lenders Program,314,62430,0.502963
+7A,2017,ProcessingMethod,Certified Lenders Program with EWCP,3,62430,0.004805
+7A,2017,ProcessingMethod,Community Advantage Initiative,1043,62430,1.670671
+7A,2017,ProcessingMethod,Community Advantage International Trade,1,62430,0.001602
+7A,2017,ProcessingMethod,Contract CAPLine,53,62430,0.084895
+7A,2017,ProcessingMethod,Export Express,53,62430,0.084895
+7A,2017,ProcessingMethod,International Trade Loans,189,62430,0.302739
+7A,2017,ProcessingMethod,Preferred Lenders Program,25020,62430,40.076886
+7A,2017,ProcessingMethod,Preferred Lenders with EWCP,73,62430,0.116931
+7A,2017,ProcessingMethod,SBA Express Program,29469,62430,47.203268
+7A,2017,ProcessingMethod,Seasonal CAPLine,32,62430,0.051257
+7A,2017,ProcessingMethod,Small Loan Advantage Initiative,1644,62430,2.633349
+7A,2017,ProcessingMethod,Working Capital CAPLine,292,62430,0.467724
+7A,2018,BusinessAge,<MISSING>,528,60354,0.874838
+7A,2018,BusinessAge,Change of Ownership,4246,60354,7.035159
+7A,2018,BusinessAge,Existing or more than 2 years old,24443,60354,40.499387
+7A,2018,BusinessAge,"Existing, 5 or more years",7186,60354,11.906419
+7A,2018,BusinessAge,Less than 3 years old but at least 2,1169,60354,1.936906
+7A,2018,BusinessAge,Less than 4 years old but at least 3,927,60354,1.535938
+7A,2018,BusinessAge,Less than 5 years old but at least 4,808,60354,1.338768
+7A,2018,BusinessAge,New Business or 2 years or less,10,60354,0.016569
+7A,2018,BusinessAge,"New, Less than 1 Year old",2383,60354,3.948371
+7A,2018,BusinessAge,"Startup, Loan Funds will Open Business",9887,60354,16.381681
+7A,2018,BusinessAge,Unanswered,8767,60354,14.525963
+7A,2018,BusinessType,<MISSING>,4,60354,0.006628
+7A,2018,BusinessType,CORPORATION,54501,60354,90.302217
+7A,2018,BusinessType,INDIVIDUAL,4883,60354,8.090599
+7A,2018,BusinessType,PARTNERSHIP,966,60354,1.600557
+7A,2018,CollateralInd,N,16802,60354,27.839083
+7A,2018,CollateralInd,Y,43552,60354,72.160917
+7A,2018,ProcessingMethod,7a General,4105,60354,6.801538
+7A,2018,ProcessingMethod,7a with EWCP,81,60354,0.134208
+7A,2018,ProcessingMethod,Builders CAPLine,4,60354,0.006628
+7A,2018,ProcessingMethod,Community Advantage Initiative,1118,60354,1.852404
+7A,2018,ProcessingMethod,Community Advantage International Trade,2,60354,0.003314
+7A,2018,ProcessingMethod,Contract CAPLine,68,60354,0.112669
+7A,2018,ProcessingMethod,Export Express,59,60354,0.097757
+7A,2018,ProcessingMethod,International Trade Loans,256,60354,0.424164
+7A,2018,ProcessingMethod,Preferred Lenders Program,26476,60354,43.867846
+7A,2018,ProcessingMethod,Preferred Lenders with EWCP,81,60354,0.134208
+7A,2018,ProcessingMethod,SBA Express Program,27813,60354,46.08311
+7A,2018,ProcessingMethod,Seasonal CAPLine,11,60354,0.018226
+7A,2018,ProcessingMethod,Working Capital CAPLine,280,60354,0.463929
+7A,2019,BusinessAge,<MISSING>,536,51907,1.032616
+7A,2019,BusinessAge,Change of Ownership,6141,51907,11.830774
+7A,2019,BusinessAge,Existing or more than 2 years old,27417,51907,52.819466
+7A,2019,BusinessAge,New Business or 2 years or less,16,51907,0.030824
+7A,2019,BusinessAge,"Startup, Loan Funds will Open Business",8623,51907,16.612403
+7A,2019,BusinessAge,Unanswered,9174,51907,17.673917
+7A,2019,BusinessType,<MISSING>,1,51907,0.001927
+7A,2019,BusinessType,CORPORATION,47566,51907,91.636966
+7A,2019,BusinessType,INDIVIDUAL,3557,51907,6.85264
+7A,2019,BusinessType,PARTNERSHIP,783,51907,1.508467
+7A,2019,CollateralInd,N,13493,51907,25.994567
+7A,2019,CollateralInd,Y,38414,51907,74.005433
+7A,2019,ProcessingMethod,7a General,3563,51907,6.864199
+7A,2019,ProcessingMethod,7a with EWCP,77,51907,0.148342
+7A,2019,ProcessingMethod,Builders CAPLine,3,51907,0.00578
+7A,2019,ProcessingMethod,Community Advantage Initiative,947,51907,1.824417
+7A,2019,ProcessingMethod,Community Advantage International Trade,2,51907,0.003853
+7A,2019,ProcessingMethod,Contract CAPLine,51,51907,0.098253
+7A,2019,ProcessingMethod,Export Express,53,51907,0.102106
+7A,2019,ProcessingMethod,International Trade Loans,219,51907,0.421908
+7A,2019,ProcessingMethod,Preferred Lenders Program,23866,51907,45.978384
+7A,2019,ProcessingMethod,Preferred Lenders with EWCP,70,51907,0.134857
+7A,2019,ProcessingMethod,SBA Express Bridge Loan,2,51907,0.003853
+7A,2019,ProcessingMethod,SBA Express Program,22788,51907,43.901593
+7A,2019,ProcessingMethod,Seasonal CAPLine,18,51907,0.034677
+7A,2019,ProcessingMethod,Working Capital CAPLine,248,51907,0.477778
+7A,2020,BusinessAge,<MISSING>,191,42298,0.451558
+7A,2020,BusinessAge,Change of Ownership,5551,42298,13.123552
+7A,2020,BusinessAge,Existing or more than 2 years old,23011,42298,54.402099
+7A,2020,BusinessAge,New Business or 2 years or less,3172,42298,7.499173
+7A,2020,BusinessAge,"Startup, Loan Funds will Open Business",6460,42298,15.27259
+7A,2020,BusinessAge,Unanswered,3913,42298,9.251028
+7A,2020,BusinessType,CORPORATION,38891,42298,91.945246
+7A,2020,BusinessType,INDIVIDUAL,2830,42298,6.690624
+7A,2020,BusinessType,PARTNERSHIP,577,42298,1.364131
+7A,2020,CollateralInd,N,8759,42298,20.707835
+7A,2020,CollateralInd,Y,33539,42298,79.292165
+7A,2020,ProcessingMethod,7a General,3403,42298,8.045298
+7A,2020,ProcessingMethod,7a with EWCP,59,42298,0.139487
+7A,2020,ProcessingMethod,Builders CAPLine,4,42298,0.009457
+7A,2020,ProcessingMethod,Community Advantage Initiative,538,42298,1.271928
+7A,2020,ProcessingMethod,Community Advantage International Trade,1,42298,0.002364
+7A,2020,ProcessingMethod,Community Advantage Recovery Loan,66,42298,0.156036
+7A,2020,ProcessingMethod,Contract CAPLine,41,42298,0.096931
+7A,2020,ProcessingMethod,Export Express,39,42298,0.092203
+7A,2020,ProcessingMethod,International Trade Loans,168,42298,0.397182
+7A,2020,ProcessingMethod,Preferred Lenders Program,19574,42298,46.27642
+7A,2020,ProcessingMethod,Preferred Lenders with EWCP,78,42298,0.184406
+7A,2020,ProcessingMethod,SBA Express Program,18114,42298,42.82472
+7A,2020,ProcessingMethod,Seasonal CAPLine,17,42298,0.040191
+7A,2020,ProcessingMethod,Working Capital CAPLine,196,42298,0.463379
+7A,2021,BusinessAge,Change of Ownership,6619,51856,12.764193
+7A,2021,BusinessAge,Existing or more than 2 years old,26708,51856,51.504165
+7A,2021,BusinessAge,New Business or 2 years or less,9508,51856,18.33539
+7A,2021,BusinessAge,"Startup, Loan Funds will Open Business",8991,51856,17.338399
+7A,2021,BusinessAge,Unanswered,30,51856,0.057853
+7A,2021,BusinessType,<MISSING>,1,51856,0.001928
+7A,2021,BusinessType,CORPORATION,48398,51856,93.331533
+7A,2021,BusinessType,INDIVIDUAL,2858,51856,5.511416
+7A,2021,BusinessType,PARTNERSHIP,599,51856,1.155122
+7A,2021,CollateralInd,N,8014,51856,15.454335
+7A,2021,CollateralInd,Y,43842,51856,84.545665
+7A,2021,ProcessingMethod,7a General,3718,51856,7.169855
+7A,2021,ProcessingMethod,7a with EWCP,60,51856,0.115705
+7A,2021,ProcessingMethod,Builders CAPLine,12,51856,0.023141
+7A,2021,ProcessingMethod,Community Advantage Initiative,565,51856,1.089556
+7A,2021,ProcessingMethod,Contract CAPLine,61,51856,0.117633
+7A,2021,ProcessingMethod,Export Express,34,51856,0.065566
+7A,2021,ProcessingMethod,International Trade Loans,95,51856,0.1832
+7A,2021,ProcessingMethod,Preferred Lenders Program,28815,51856,55.56734
+7A,2021,ProcessingMethod,Preferred Lenders with EWCP,83,51856,0.160059
+7A,2021,ProcessingMethod,SBA Express Program,18108,51856,34.919778
+7A,2021,ProcessingMethod,Seasonal CAPLine,41,51856,0.079065
+7A,2021,ProcessingMethod,Working Capital CAPLine,264,51856,0.509102
+7A,2022,BusinessAge,<MISSING>,1,47678,0.002097
+7A,2022,BusinessAge,Change of Ownership,4983,47678,10.451361
+7A,2022,BusinessAge,Existing or more than 2 years old,24184,47678,50.723604
+7A,2022,BusinessAge,New Business or 2 years or less,10127,47678,21.240404
+7A,2022,BusinessAge,"Startup, Loan Funds will Open Business",8357,47678,17.528
+7A,2022,BusinessAge,Unanswered,26,47678,0.054532
+7A,2022,BusinessType,<MISSING>,1,47678,0.002097
+7A,2022,BusinessType,CORPORATION,44421,47678,93.168757
+7A,2022,BusinessType,INDIVIDUAL,2715,47678,5.69445
+7A,2022,BusinessType,PARTNERSHIP,541,47678,1.134695
+7A,2022,CollateralInd,N,9840,47678,20.63845
+7A,2022,CollateralInd,Y,37838,47678,79.36155
+7A,2022,ProcessingMethod,7a General,3498,47678,7.336717
+7A,2022,ProcessingMethod,7a with EWCP,24,47678,0.050338
+7A,2022,ProcessingMethod,Builders CAPLine,14,47678,0.029364
+7A,2022,ProcessingMethod,Community Advantage Initiative,717,47678,1.503838
+7A,2022,ProcessingMethod,Community Advantage International Trade,4,47678,0.00839
+7A,2022,ProcessingMethod,Community Advantage Recovery Loan,1,47678,0.002097
+7A,2022,ProcessingMethod,Contract CAPLine,29,47678,0.060825
+7A,2022,ProcessingMethod,Export Express,41,47678,0.085994
+7A,2022,ProcessingMethod,International Trade Loans,125,47678,0.262175
+7A,2022,ProcessingMethod,Preferred Lenders Program,22739,47678,47.692856
+7A,2022,ProcessingMethod,Preferred Lenders with EWCP,42,47678,0.088091
+7A,2022,ProcessingMethod,SBA Express Program,20255,47678,42.482906
+7A,2022,ProcessingMethod,Seasonal CAPLine,17,47678,0.035656
+7A,2022,ProcessingMethod,Working Capital CAPLine,172,47678,0.360753
+7A,2023,BusinessAge,Change of Ownership,5043,57362,8.791534
+7A,2023,BusinessAge,Existing or more than 2 years old,30434,57362,53.05603
+7A,2023,BusinessAge,New Business or 2 years or less,11666,57362,20.337506
+7A,2023,BusinessAge,"Startup, Loan Funds will Open Business",10195,57362,17.77309
+7A,2023,BusinessAge,Unanswered,24,57362,0.04184
+7A,2023,BusinessType,<MISSING>,3,57362,0.00523
+7A,2023,BusinessType,CORPORATION,54125,57362,94.356891
+7A,2023,BusinessType,INDIVIDUAL,2630,57362,4.584917
+7A,2023,BusinessType,PARTNERSHIP,604,57362,1.052962
+7A,2023,CollateralInd,N,12624,57362,22.007601
+7A,2023,CollateralInd,Y,44738,57362,77.992399
+7A,2023,ProcessingMethod,7a General,3030,57362,5.282243
+7A,2023,ProcessingMethod,7a with EWCP,16,57362,0.027893
+7A,2023,ProcessingMethod,Builders CAPLine,26,57362,0.045326
+7A,2023,ProcessingMethod,Community Advantage Initiative,791,57362,1.378962
+7A,2023,ProcessingMethod,Community Advantage International Trade,4,57362,0.006973
+7A,2023,ProcessingMethod,Community Advantage RLOC,5,57362,0.008717
+7A,2023,ProcessingMethod,Contract CAPLine,19,57362,0.033123
+7A,2023,ProcessingMethod,Export Express,29,57362,0.050556
+7A,2023,ProcessingMethod,International Trade Loans,159,57362,0.277187
+7A,2023,ProcessingMethod,Preferred Lenders Program,27770,57362,48.411841
+7A,2023,ProcessingMethod,Preferred Lenders with EWCP,39,57362,0.067989
+7A,2023,ProcessingMethod,SBA Express Program,25291,57362,44.090164
+7A,2023,ProcessingMethod,Seasonal CAPLine,8,57362,0.013947
+7A,2023,ProcessingMethod,Working Capital CAPLine,175,57362,0.30508
+7A,2024,BusinessAge,Change of Ownership,6055,70242,8.620199
+7A,2024,BusinessAge,Existing or more than 2 years old,41382,70242,58.913471
+7A,2024,BusinessAge,New Business or 2 years or less,11735,70242,16.706529
+7A,2024,BusinessAge,"Startup, Loan Funds will Open Business",10915,70242,15.539136
+7A,2024,BusinessAge,Unanswered,155,70242,0.220666
+7A,2024,BusinessType,<MISSING>,4,70242,0.005695
+7A,2024,BusinessType,CORPORATION,66315,70242,94.409328
+7A,2024,BusinessType,INDIVIDUAL,3198,70242,4.552832
+7A,2024,BusinessType,PARTNERSHIP,725,70242,1.032146
+7A,2024,CollateralInd,N,13439,70242,19.132428
+7A,2024,CollateralInd,Y,56803,70242,80.867572
+7A,2024,ProcessingMethod,7(a) WCP,6,70242,0.008542
+7A,2024,ProcessingMethod,7a General,3679,70242,5.237607
+7A,2024,ProcessingMethod,7a with EWCP,25,70242,0.035591
+7A,2024,ProcessingMethod,Builders CAPLine,34,70242,0.048404
+7A,2024,ProcessingMethod,Community Advantage Initiative,3,70242,0.004271
+7A,2024,ProcessingMethod,Contract CAPLine,33,70242,0.04698
+7A,2024,ProcessingMethod,Export Express,21,70242,0.029897
+7A,2024,ProcessingMethod,International Trade Loans,192,70242,0.273341
+7A,2024,ProcessingMethod,Preferred Lenders Program,39654,70242,56.453404
+7A,2024,ProcessingMethod,Preferred Lenders with EWCP,38,70242,0.054099
+7A,2024,ProcessingMethod,Preferred Lenders with WCP,4,70242,0.005695
+7A,2024,ProcessingMethod,SBA Express Program,26394,70242,37.575809
+7A,2024,ProcessingMethod,Seasonal CAPLine,22,70242,0.03132
+7A,2024,ProcessingMethod,Working Capital CAPLine,137,70242,0.19504
+7A,2025,BusinessAge,Change of Ownership,7533,78078,9.648044
+7A,2025,BusinessAge,Existing or more than 2 years old,47192,78078,60.442122
+7A,2025,BusinessAge,New Business or 2 years or less,11835,78078,15.157919
+7A,2025,BusinessAge,"Startup, Loan Funds will Open Business",11414,78078,14.618715
+7A,2025,BusinessAge,Unanswered,104,78078,0.1332
+7A,2025,BusinessType,<MISSING>,22,78078,0.028177
+7A,2025,BusinessType,CORPORATION,74127,78078,94.939676
+7A,2025,BusinessType,INDIVIDUAL,3159,78078,4.045954
+7A,2025,BusinessType,PARTNERSHIP,770,78078,0.986193
+7A,2025,CollateralInd,N,12764,78078,16.347755
+7A,2025,CollateralInd,Y,65314,78078,83.652245
+7A,2025,ProcessingMethod,7(a) WCP,96,78078,0.122954
+7A,2025,ProcessingMethod,7a General,3299,78078,4.225262
+7A,2025,ProcessingMethod,7a with EWCP,11,78078,0.014088
+7A,2025,ProcessingMethod,Builders CAPLine,29,78078,0.037142
+7A,2025,ProcessingMethod,Contract CAPLine,28,78078,0.035862
+7A,2025,ProcessingMethod,Export Express,21,78078,0.026896
+7A,2025,ProcessingMethod,International Trade Loans,177,78078,0.226696
+7A,2025,ProcessingMethod,Preferred Lenders Program,50072,78078,64.130741
+7A,2025,ProcessingMethod,Preferred Lenders with EWCP,37,78078,0.047389
+7A,2025,ProcessingMethod,Preferred Lenders with WCP,30,78078,0.038423
+7A,2025,ProcessingMethod,SBA Express Program,24160,78078,30.943416
+7A,2025,ProcessingMethod,Seasonal CAPLine,5,78078,0.006404
+7A,2025,ProcessingMethod,Working Capital CAPLine,113,78078,0.144727
+7A,2026,BusinessAge,Change of Ownership,7184,56130,12.79886
+7A,2026,BusinessAge,Existing or more than 2 years old,31804,56130,56.661322
+7A,2026,BusinessAge,New Business or 2 years or less,8162,56130,14.541244
+7A,2026,BusinessAge,"Startup, Loan Funds will Open Business",8959,56130,15.961162
+7A,2026,BusinessAge,Unanswered,21,56130,0.037413
+7A,2026,BusinessType,<MISSING>,14,56130,0.024942
+7A,2026,BusinessType,CORPORATION,53641,56130,95.565651
+7A,2026,BusinessType,INDIVIDUAL,1976,56130,3.520399
+7A,2026,BusinessType,PARTNERSHIP,499,56130,0.889008
+7A,2026,CollateralInd,N,6904,56130,12.300018
+7A,2026,CollateralInd,Y,49226,56130,87.699982
+7A,2026,ProcessingMethod,7(a) WCP,53,56130,0.094424
+7A,2026,ProcessingMethod,7a General,2100,56130,3.741315
+7A,2026,ProcessingMethod,7a with EWCP,4,56130,0.007126
+7A,2026,ProcessingMethod,Builders CAPLine,21,56130,0.037413
+7A,2026,ProcessingMethod,Contract CAPLine,10,56130,0.017816
+7A,2026,ProcessingMethod,Export Express,11,56130,0.019597
+7A,2026,ProcessingMethod,International Trade Loans,337,56130,0.600392
+7A,2026,ProcessingMethod,MARC 7a General,12,56130,0.021379
+7A,2026,ProcessingMethod,PLP MARC,47,56130,0.083734
+7A,2026,ProcessingMethod,Preferred Lenders Program,34191,56130,60.91395
+7A,2026,ProcessingMethod,Preferred Lenders with EWCP,20,56130,0.035632
+7A,2026,ProcessingMethod,Preferred Lenders with WCP,31,56130,0.055229
+7A,2026,ProcessingMethod,SBA Express Program,19226,56130,34.252628
+7A,2026,ProcessingMethod,Seasonal CAPLine,3,56130,0.005345
+7A,2026,ProcessingMethod,Working Capital CAPLine,64,56130,0.114021

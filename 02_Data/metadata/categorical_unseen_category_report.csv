@@ -1,0 +1,9 @@
+﻿Program,Feature,ReferencePeriod,ComparisonPeriod,ReferenceCategoryCount,ComparisonCategoryCount,UnseenCategoryCount,UnseenCategories,ReferenceOnlyCategoryCount,ReferenceOnlyCategories
+504,BusinessAge,1991-2019,2020-2026,10,5,0,,5,"Existing, 5 or more years | Less than 3 years old but at least 2 | Less than 4 years old but at least 3 | Less than 5 years old but at least 4 | New, Less than 1 Year old"
+504,BusinessType,1991-2019,2020-2026,3,3,0,,0,
+504,CollateralInd,1991-2019,2020-2026,2,2,0,,0,
+504,ProcessingMethod,1991-2019,2020-2026,5,7,3,ALP Express | ALP Express Debt Refi | PCLP Debt Refinance,1,504 Commercial Real Estate Refinance Program
+7A,BusinessAge,1991-2019,2020-2026,10,5,0,,5,"Existing, 5 or more years | Less than 3 years old but at least 2 | Less than 4 years old but at least 3 | Less than 5 years old but at least 4 | New, Less than 1 Year old"
+7A,BusinessType,1991-2019,2020-2026,3,3,0,,0,
+7A,CollateralInd,1991-2019,2020-2026,2,2,0,,0,
+7A,ProcessingMethod,1991-2019,2020-2026,26,19,6,7(a) WCP | Community Advantage RLOC | Community Advantage Recovery Loan | MARC 7a General | PLP MARC | Preferred Lenders with WCP,13,Certified Lenders Program | Certified Lenders Program with EWCP | Community Express | Dealer Floor Plan Loans | Domestic Revolving Line of Credit | Export Import Harmonization  (EXIM) | Gulf Opportunity Pilot Loan Program | Low Documentation Program | Patriot Express Loans | Rural Loan Initiative | SBA Express Bridge Loan | Small Asset Base Line of Credit (CAPLine) | Small Loan Advantage Initiative

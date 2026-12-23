@@ -1,0 +1,49 @@
+﻿dataset_name,field_name,column_available,availability_status,total_rows,populated_count,missing_count,populated_percentage,missing_percentage,initial_interpretation
+FOIA_504_FY1991_FY2009_asof_260930,ApprovalDate,True,AVAILABLE,111066,111066,0,100.0,0.0,Approval event date; candidate reference point
+FOIA_504_FY1991_FY2009_asof_260930,FirstDisbursementDate,True,AVAILABLE,111066,93160,17906,83.88,16.12,Potentially post-approval event
+FOIA_504_FY1991_FY2009_asof_260930,InitialInterestRate,False,NOT_APPLICABLE,111066,,,,,Rate recorded at approval; timing requires verification
+FOIA_504_FY1991_FY2009_asof_260930,JobsSupported,True,AVAILABLE,111066,111066,0,100.0,0.0,Lender-reported; measurement timing unknown
+FOIA_504_FY1991_FY2009_asof_260930,LoanStatus,True,AVAILABLE,111066,111066,0,100.0,0.0,Current outcome/status; target-related field
+FOIA_504_FY1991_FY2009_asof_260930,PaidInFullDate,True,AVAILABLE,111066,78515,32551,70.69,29.31,Post-approval outcome date
+FOIA_504_FY1991_FY2009_asof_260930,ChargeOffDate,True,AVAILABLE,111066,10853,100213,9.77,90.23,Post-approval adverse outcome date
+FOIA_504_FY1991_FY2009_asof_260930,GrossChargeOffAmount,True,AVAILABLE,111066,111066,0,100.0,0.0,Outcome-related amount
+FOIA_504_FY2010_Present_asof_260930,ApprovalDate,True,AVAILABLE,119599,119599,0,100.0,0.0,Approval event date; candidate reference point
+FOIA_504_FY2010_Present_asof_260930,FirstDisbursementDate,True,AVAILABLE,119599,96434,23165,80.63,19.37,Potentially post-approval event
+FOIA_504_FY2010_Present_asof_260930,InitialInterestRate,False,NOT_APPLICABLE,119599,,,,,Rate recorded at approval; timing requires verification
+FOIA_504_FY2010_Present_asof_260930,JobsSupported,True,AVAILABLE,119599,119599,0,100.0,0.0,Lender-reported; measurement timing unknown
+FOIA_504_FY2010_Present_asof_260930,LoanStatus,True,AVAILABLE,119599,119599,0,100.0,0.0,Current outcome/status; target-related field
+FOIA_504_FY2010_Present_asof_260930,PaidInFullDate,True,AVAILABLE,119599,37415,82184,31.28,68.72,Post-approval outcome date
+FOIA_504_FY2010_Present_asof_260930,ChargeOffDate,True,AVAILABLE,119599,935,118664,0.78,99.22,Post-approval adverse outcome date
+FOIA_504_FY2010_Present_asof_260930,GrossChargeOffAmount,True,AVAILABLE,119599,119599,0,100.0,0.0,Outcome-related amount
+FOIA_7a_FY1991_FY1999_asof_260930,ApprovalDate,True,AVAILABLE,337033,337033,0,100.0,0.0,Approval event date; candidate reference point
+FOIA_7a_FY1991_FY1999_asof_260930,FirstDisbursementDate,True,AVAILABLE,337033,293118,43915,86.97,13.03,Potentially post-approval event
+FOIA_7a_FY1991_FY1999_asof_260930,InitialInterestRate,True,AVAILABLE,337033,0,337033,0.0,100.0,Rate recorded at approval; timing requires verification
+FOIA_7a_FY1991_FY1999_asof_260930,JobsSupported,True,AVAILABLE,337033,337033,0,100.0,0.0,Lender-reported; measurement timing unknown
+FOIA_7a_FY1991_FY1999_asof_260930,LoanStatus,True,AVAILABLE,337033,337033,0,100.0,0.0,Current outcome/status; target-related field
+FOIA_7a_FY1991_FY1999_asof_260930,PaidInFullDate,True,AVAILABLE,337033,256221,80812,76.02,23.98,Post-approval outcome date
+FOIA_7a_FY1991_FY1999_asof_260930,ChargeOffDate,True,AVAILABLE,337033,35250,301783,10.46,89.54,Post-approval adverse outcome date
+FOIA_7a_FY1991_FY1999_asof_260930,GrossChargeOffAmount,True,AVAILABLE,337033,337033,0,100.0,0.0,Outcome-related amount
+FOIA_7a_FY2000_FY2009_asof_260930,ApprovalDate,True,AVAILABLE,690333,690333,0,100.0,0.0,Approval event date; candidate reference point
+FOIA_7a_FY2000_FY2009_asof_260930,FirstDisbursementDate,True,AVAILABLE,690333,606777,83556,87.9,12.1,Potentially post-approval event
+FOIA_7a_FY2000_FY2009_asof_260930,InitialInterestRate,True,AVAILABLE,690333,36633,653700,5.31,94.69,Rate recorded at approval; timing requires verification
+FOIA_7a_FY2000_FY2009_asof_260930,JobsSupported,True,AVAILABLE,690333,690333,0,100.0,0.0,Lender-reported; measurement timing unknown
+FOIA_7a_FY2000_FY2009_asof_260930,LoanStatus,True,AVAILABLE,690333,690333,0,100.0,0.0,Current outcome/status; target-related field
+FOIA_7a_FY2000_FY2009_asof_260930,PaidInFullDate,True,AVAILABLE,690333,460536,229797,66.71,33.29,Post-approval outcome date
+FOIA_7a_FY2000_FY2009_asof_260930,ChargeOffDate,True,AVAILABLE,690333,144245,546088,20.89,79.11,Post-approval adverse outcome date
+FOIA_7a_FY2000_FY2009_asof_260930,GrossChargeOffAmount,True,AVAILABLE,690333,690333,0,100.0,0.0,Outcome-related amount
+FOIA_7a_FY2010_FY2019_asof_260930,ApprovalDate,True,AVAILABLE,545751,545751,0,100.0,0.0,Approval event date; candidate reference point
+FOIA_7a_FY2010_FY2019_asof_260930,FirstDisbursementDate,True,AVAILABLE,545751,478700,67051,87.71,12.29,Potentially post-approval event
+FOIA_7a_FY2010_FY2019_asof_260930,InitialInterestRate,True,AVAILABLE,545751,545751,0,100.0,0.0,Rate recorded at approval; timing requires verification
+FOIA_7a_FY2010_FY2019_asof_260930,JobsSupported,True,AVAILABLE,545751,545749,2,100.0,0.0,Lender-reported; measurement timing unknown
+FOIA_7a_FY2010_FY2019_asof_260930,LoanStatus,True,AVAILABLE,545751,545751,0,100.0,0.0,Current outcome/status; target-related field
+FOIA_7a_FY2010_FY2019_asof_260930,PaidInFullDate,True,AVAILABLE,545751,397721,148030,72.88,27.12,Post-approval outcome date
+FOIA_7a_FY2010_FY2019_asof_260930,ChargeOffDate,True,AVAILABLE,545751,34544,511207,6.33,93.67,Post-approval adverse outcome date
+FOIA_7a_FY2010_FY2019_asof_260930,GrossChargeOffAmount,True,AVAILABLE,545751,545751,0,100.0,0.0,Outcome-related amount
+FOIA_7a_FY2020_Present_asof_260930,ApprovalDate,True,AVAILABLE,403644,403644,0,100.0,0.0,Approval event date; candidate reference point
+FOIA_7a_FY2020_Present_asof_260930,FirstDisbursementDate,True,AVAILABLE,403644,329221,74423,81.56,18.44,Potentially post-approval event
+FOIA_7a_FY2020_Present_asof_260930,InitialInterestRate,True,AVAILABLE,403644,403636,8,100.0,0.0,Rate recorded at approval; timing requires verification
+FOIA_7a_FY2020_Present_asof_260930,JobsSupported,True,AVAILABLE,403644,403583,61,99.98,0.02,Lender-reported; measurement timing unknown
+FOIA_7a_FY2020_Present_asof_260930,LoanStatus,True,AVAILABLE,403644,403644,0,100.0,0.0,Current outcome/status; target-related field
+FOIA_7a_FY2020_Present_asof_260930,PaidInFullDate,True,AVAILABLE,403644,74601,329043,18.48,81.52,Post-approval outcome date
+FOIA_7a_FY2020_Present_asof_260930,ChargeOffDate,True,AVAILABLE,403644,8191,395453,2.03,97.97,Post-approval adverse outcome date
+FOIA_7a_FY2020_Present_asof_260930,GrossChargeOffAmount,True,AVAILABLE,403644,403644,0,100.0,0.0,Outcome-related amount

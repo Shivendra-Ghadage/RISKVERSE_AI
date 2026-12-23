@@ -1,0 +1,3 @@
+﻿Program,TotalCohorts,CohortsWithResolvedOutcomes,MinimumObservedRatePct,MaximumObservedRatePct,MeanCohortRatePct,MedianCohortRatePct,StdDevCohortRatePct,MeanAbsoluteYearlyChangePP
+504,36,35,0.0,26.1119,6.1071,3.4444,6.6393,1.6802
+7A,36,36,1.2658,36.9534,12.973,12.1491,7.6701,3.0152

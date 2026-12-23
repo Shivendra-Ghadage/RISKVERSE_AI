@@ -1,0 +1,77 @@
+﻿Program,Feature,NormalizedComparisonKey,OriginalCategoryLabels,OriginalLabelCount,TotalRecords,CHGOFF,PIF,ResolvedRecords,ObservedCHGOFFPct,SourceFileCount,SourceFiles
+504,BusinessAge,<missing>,<MISSING>,1,562,0,175,175,0.0,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,BusinessAge,change of ownership,Change of Ownership,1,1470,3,97,100,3.0,1,FOIA_504_FY2010_Present_asof_260930.csv
+504,BusinessAge,existing or more than 2 years old,Existing or more than 2 years old,1,50241,52,4668,4720,1.101695,1,FOIA_504_FY2010_Present_asof_260930.csv
+504,BusinessAge,"existing, 5 or more years","Existing, 5 or more years",1,2199,33,804,837,3.942652,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,BusinessAge,less than 3 years old but at least 2,Less than 3 years old but at least 2,1,148,1,48,49,2.040816,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,BusinessAge,less than 4 years old but at least 3,Less than 4 years old but at least 3,1,140245,8846,93355,102201,8.655493,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,BusinessAge,less than 5 years old but at least 4,Less than 5 years old but at least 4,1,134,0,53,53,0.0,1,FOIA_504_FY2010_Present_asof_260930.csv
+504,BusinessAge,new business or 2 years or less,New Business or 2 years or less,1,891,3,67,70,4.285714,1,FOIA_504_FY2010_Present_asof_260930.csv
+504,BusinessAge,"new, less than 1 year old","New, Less than 1 Year old",1,18567,2584,11585,14169,18.236996,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,BusinessAge,"startup, loan funds will open business","Startup, Loan Funds will Open Business",1,8029,14,854,868,1.612903,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,BusinessAge,unanswered,Unanswered,1,8179,252,4226,4478,5.627512,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,BusinessType,<missing>,<MISSING>,1,672,37,496,533,6.941839,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,BusinessType,corporation,CORPORATION,1,202287,10289,99017,109306,9.413024,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,BusinessType,individual,INDIVIDUAL,1,21016,1144,12621,13765,8.310934,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,BusinessType,partnership,PARTNERSHIP,1,6690,318,3798,4116,7.725948,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,CollateralInd,<missing>,<MISSING>,1,1464,48,1238,1286,3.732504,1,FOIA_504_FY1991_FY2009_asof_260930.csv
+504,CollateralInd,n,N,1,103435,10442,74585,85027,12.280805,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,CollateralInd,y,Y,1,125766,1298,40109,41407,3.134736,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,ProcessingMethod,504 basic,504 Basic,1,96380,6002,57924,63926,9.388981,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,ProcessingMethod,504 commercial real estate refinance program,504 Commercial Real Estate Refinance Program,1,2731,60,1780,1840,3.26087,1,FOIA_504_FY2010_Present_asof_260930.csv
+504,ProcessingMethod,504 refinancing program,504 Refinancing Program,1,4256,10,504,514,1.945525,1,FOIA_504_FY2010_Present_asof_260930.csv
+504,ProcessingMethod,accredited lenders program,Accredited Lenders Program,1,110953,4445,47630,52075,8.535766,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+504,ProcessingMethod,alp express,ALP Express,1,4250,1,90,91,1.098901,1,FOIA_504_FY2010_Present_asof_260930.csv
+504,ProcessingMethod,alp express debt refi,ALP Express Debt Refi,1,177,0,9,9,0.0,1,FOIA_504_FY2010_Present_asof_260930.csv
+504,ProcessingMethod,pclp debt refinance,PCLP Debt Refinance,1,16,0,0,0,,1,FOIA_504_FY2010_Present_asof_260930.csv
+504,ProcessingMethod,premier certified lenders program,Premier Certified Lenders Program,1,11902,1270,7995,9265,13.707501,2,FOIA_504_FY1991_FY2009_asof_260930.csv; FOIA_504_FY2010_Present_asof_260930.csv
+7A,BusinessAge,<missing>,<MISSING>,1,2136,632,833,1465,43.139932,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,BusinessAge,change of ownership,Change of Ownership,1,53355,884,13666,14550,6.075601,2,FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,BusinessAge,existing or more than 2 years old,Existing or more than 2 years old,1,276612,7603,71476,79079,9.614436,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,BusinessAge,"existing, 5 or more years","Existing, 5 or more years",1,329370,41146,232668,273814,15.026989,3,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,BusinessAge,less than 3 years old but at least 2,Less than 3 years old but at least 2,1,51574,9874,34838,44712,22.083557,2,FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,BusinessAge,less than 4 years old but at least 3,Less than 4 years old but at least 3,1,604316,82166,444726,526892,15.594467,3,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,BusinessAge,less than 5 years old but at least 4,Less than 5 years old but at least 4,1,34746,6094,23848,29942,20.352682,2,FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,BusinessAge,new business or 2 years or less,New Business or 2 years or less,1,66231,2113,12250,14363,14.711411,2,FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,BusinessAge,"new, less than 1 year old","New, Less than 1 Year old",1,309245,48403,216048,264451,18.303202,3,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,BusinessAge,"startup, loan funds will open business","Startup, Loan Funds will Open Business",1,170749,13302,84381,97683,13.617518,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,BusinessAge,unanswered,Unanswered,1,78427,10077,54344,64421,15.642415,3,FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,BusinessType,<missing>,<MISSING>,1,4569,1461,2459,3920,37.270408,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,BusinessType,corporation,CORPORATION,1,1558287,161250,901779,1063029,15.168918,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,BusinessType,individual,INDIVIDUAL,1,358691,54491,245424,299915,18.168814,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,BusinessType,partnership,PARTNERSHIP,1,55214,5092,39416,44508,11.44064,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,CollateralInd,<missing>,<MISSING>,1,18444,2073,14119,16192,12.802619,1,FOIA_7a_FY1991_FY1999_asof_260930.csv
+7A,CollateralInd,n,N,1,1112005,144678,766427,911105,15.879399,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,CollateralInd,y,Y,1,846312,75543,408532,484075,15.60564,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,7(a) wcp,7(a) WCP,1,155,0,15,15,0.0,1,FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,7a general,7a General,1,223734,22209,152855,175064,12.686218,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,7a with ewcp,7a with EWCP,1,4394,130,3355,3485,3.730273,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,builders capline,Builders CAPLine,1,792,20,565,585,3.418803,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,certified lenders program,Certified Lenders Program,1,57575,4770,45478,50248,9.492915,3,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,ProcessingMethod,certified lenders program with ewcp,Certified Lenders Program with EWCP,1,110,5,92,97,5.154639,3,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,ProcessingMethod,community advantage initiative,Community Advantage Initiative,1,8467,979,4083,5062,19.340182,2,FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,community advantage international trade,Community Advantage International Trade,1,14,4,5,9,44.444444,2,FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,community advantage recovery loan,Community Advantage Recovery Loan,1,67,4,30,34,11.764706,1,FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,community advantage rloc,Community Advantage RLOC,1,5,0,2,2,0.0,1,FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,community express,Community Express,1,44943,17144,25980,43124,39.755125,3,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,ProcessingMethod,contract capline,Contract CAPLine,1,1401,226,847,1073,21.062442,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,dealer floor plan loans,Dealer Floor Plan Loans,1,139,3,105,108,2.777778,2,FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,ProcessingMethod,domestic revolving line of credit,Domestic Revolving Line of Credit,1,1,0,1,1,0.0,1,FOIA_7a_FY1991_FY1999_asof_260930.csv
+7A,ProcessingMethod,export express,Export Express,1,2893,334,2058,2392,13.963211,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,export import harmonization (exim),Export Import Harmonization  (EXIM),1,72,1,57,58,1.724138,2,FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,ProcessingMethod,gulf opportunity pilot loan program,Gulf Opportunity Pilot Loan Program,1,3285,367,2466,2833,12.954465,2,FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,ProcessingMethod,international trade loans,International Trade Loans,1,6220,1239,3382,4621,26.812378,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,low documentation program,Low Documentation Program,1,144757,19761,104828,124589,15.860951,2,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv
+7A,ProcessingMethod,marc 7a general,MARC 7a General,1,12,0,0,0,,1,FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,patriot express loans,Patriot Express Loans,1,10701,1901,7727,9628,19.744495,2,FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,ProcessingMethod,plp marc,PLP MARC,1,47,0,0,0,,1,FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,preferred lenders program,Preferred Lenders Program,1,621031,45741,304774,350515,13.049656,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,preferred lenders with ewcp,Preferred Lenders with EWCP,1,1638,26,1337,1363,1.907557,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,preferred lenders with wcp,Preferred Lenders with WCP,1,65,0,6,6,0.0,1,FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,rural loan initiative,Rural Loan Initiative,1,4224,372,3312,3684,10.09772,2,FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,ProcessingMethod,sba express bridge loan,SBA Express Bridge Loan,1,2,0,2,2,0.0,1,FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,ProcessingMethod,sba express program,SBA Express Program,1,802609,104217,498381,602598,17.294614,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,seasonal capline,Seasonal CAPLine,1,626,121,370,491,24.643585,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv
+7A,ProcessingMethod,small asset base line of credit (capline),Small Asset Base Line of Credit (CAPLine),1,895,10,739,749,1.335113,3,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,ProcessingMethod,small loan advantage initiative,Small Loan Advantage Initiative,1,31522,2584,23354,25938,9.962218,1,FOIA_7a_FY2010_FY2019_asof_260930.csv
+7A,ProcessingMethod,working capital capline,Working Capital CAPLine,1,4365,126,2872,2998,4.202802,4,FOIA_7a_FY1991_FY1999_asof_260930.csv; FOIA_7a_FY2000_FY2009_asof_260930.csv; FOIA_7a_FY2010_FY2019_asof_260930.csv; FOIA_7a_FY2020_Present_asof_260930.csv

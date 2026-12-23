@@ -1,0 +1,996 @@
+[
+    {
+        "dataset_name": "504_FY1991_2009",
+        "file_name": "FOIA_504_FY1991_FY2009_asof_260930.csv",
+        "total_rows": 111066,
+        "total_columns": 39,
+        "duplicate_rows": 11,
+        "missing_values": {
+            "BusinessAge": {
+                "missing_count": 24,
+                "missing_percentage": 0.02
+            },
+            "BusinessType": {
+                "missing_count": 635,
+                "missing_percentage": 0.57
+            },
+            "ChargeOffDate": {
+                "missing_count": 100213,
+                "missing_percentage": 90.23
+            },
+            "CollateralInd": {
+                "missing_count": 1464,
+                "missing_percentage": 1.32
+            },
+            "CongressionalDistrict": {
+                "missing_count": 684,
+                "missing_percentage": 0.62
+            },
+            "FirstDisbursementDate": {
+                "missing_count": 17906,
+                "missing_percentage": 16.12
+            },
+            "FranchiseCode": {
+                "missing_count": 102185,
+                "missing_percentage": 92.0
+            },
+            "FranchiseName": {
+                "missing_count": 102187,
+                "missing_percentage": 92.01
+            },
+            "NaicsCode": {
+                "missing_count": 21489,
+                "missing_percentage": 19.35
+            },
+            "NaicsDescription": {
+                "missing_count": 21490,
+                "missing_percentage": 19.35
+            },
+            "PaidInFullDate": {
+                "missing_count": 32551,
+                "missing_percentage": 29.31
+            },
+            "ProjectCounty": {
+                "missing_count": 37,
+                "missing_percentage": 0.03
+            },
+            "ThirdPartyDollars": {
+                "missing_count": 9505,
+                "missing_percentage": 8.56
+            },
+            "ThirdPartyLender_City": {
+                "missing_count": 15585,
+                "missing_percentage": 14.03
+            },
+            "ThirdPartyLender_Name": {
+                "missing_count": 9491,
+                "missing_percentage": 8.55
+            },
+            "ThirdPartyLender_State": {
+                "missing_count": 15658,
+                "missing_percentage": 14.1
+            }
+        },
+        "numeric_invalid_values": {},
+        "categorical_summary": {
+            "BusinessType": {
+                "distinct_values": 4,
+                "top_values": {
+                    "CORPORATION": 93312,
+                    "INDIVIDUAL": 13127,
+                    "PARTNERSHIP": 3992,
+                    "<BLANK>": 635
+                }
+            },
+            "CollateralInd": {
+                "distinct_values": 3,
+                "top_values": {
+                    "N": 101601,
+                    "Y": 8001,
+                    "<BLANK>": 1464
+                }
+            },
+            "ProcessingMethod": {
+                "distinct_values": 3,
+                "top_values": {
+                    "504 Basic": 65735,
+                    "Accredited Lenders Program": 34447,
+                    "Premier Certified Lenders Program": 10884
+                }
+            },
+            "BusinessAge": {
+                "distinct_values": 7,
+                "top_values": {
+                    "Less than 4 years old but at least 3": 91752,
+                    "New, Less than 1 Year old": 18208,
+                    "Unanswered": 770,
+                    "Existing, 5 or more years": 301,
+                    "<BLANK>": 24,
+                    "Startup, Loan Funds will Open Business": 9,
+                    "Less than 3 years old but at least 2": 2
+                }
+            },
+            "Program": {
+                "distinct_values": 1,
+                "top_values": {
+                    "504": 111066
+                }
+            },
+            "FixedorVariableInterestInd": {
+                "distinct_values": 0,
+                "top_values": {}
+            },
+            "LoanStatus": {
+                "distinct_values": 5,
+                "top_values": {
+                    "PIF": 78516,
+                    "CANCLD": 17845,
+                    "CHGOFF": 10853,
+                    "EXEMPT": 3572,
+                    "CLOSED": 280
+                }
+            },
+            "SoldSecMrktInd": {
+                "distinct_values": 0,
+                "top_values": {}
+            },
+            "RevolverStatus": {
+                "distinct_values": 0,
+                "top_values": {}
+            }
+        },
+        "status": "SUCCESS"
+    },
+    {
+        "dataset_name": "504_FY2010_PRESENT",
+        "file_name": "FOIA_504_FY2010_Present_asof_260930.csv",
+        "total_rows": 119599,
+        "total_columns": 39,
+        "duplicate_rows": 58,
+        "missing_values": {
+            "BusinessAge": {
+                "missing_count": 538,
+                "missing_percentage": 0.45
+            },
+            "BusinessType": {
+                "missing_count": 37,
+                "missing_percentage": 0.03
+            },
+            "ChargeOffDate": {
+                "missing_count": 118664,
+                "missing_percentage": 99.22
+            },
+            "CongressionalDistrict": {
+                "missing_count": 8,
+                "missing_percentage": 0.01
+            },
+            "FirstDisbursementDate": {
+                "missing_count": 23165,
+                "missing_percentage": 19.37
+            },
+            "FranchiseCode": {
+                "missing_count": 107900,
+                "missing_percentage": 90.22
+            },
+            "FranchiseName": {
+                "missing_count": 107913,
+                "missing_percentage": 90.23
+            },
+            "NaicsCode": {
+                "missing_count": 433,
+                "missing_percentage": 0.36
+            },
+            "NaicsDescription": {
+                "missing_count": 439,
+                "missing_percentage": 0.37
+            },
+            "PaidInFullDate": {
+                "missing_count": 82184,
+                "missing_percentage": 68.72
+            },
+            "SBADistrictOffice": {
+                "missing_count": 1,
+                "missing_percentage": 0.0
+            },
+            "ThirdPartyDollars": {
+                "missing_count": 421,
+                "missing_percentage": 0.35
+            },
+            "ThirdPartyLender_City": {
+                "missing_count": 176,
+                "missing_percentage": 0.15
+            },
+            "ThirdPartyLender_Name": {
+                "missing_count": 114,
+                "missing_percentage": 0.1
+            },
+            "ThirdPartyLender_State": {
+                "missing_count": 185,
+                "missing_percentage": 0.15
+            }
+        },
+        "numeric_invalid_values": {},
+        "categorical_summary": {
+            "BusinessType": {
+                "distinct_values": 4,
+                "top_values": {
+                    "CORPORATION": 108975,
+                    "INDIVIDUAL": 7889,
+                    "PARTNERSHIP": 2698,
+                    "<BLANK>": 37
+                }
+            },
+            "CollateralInd": {
+                "distinct_values": 2,
+                "top_values": {
+                    "Y": 117765,
+                    "N": 1834
+                }
+            },
+            "ProcessingMethod": {
+                "distinct_values": 8,
+                "top_values": {
+                    "Accredited Lenders Program": 76506,
+                    "504 Basic": 30645,
+                    "504 Refinancing Program": 4256,
+                    "ALP Express": 4250,
+                    "504 Commercial Real Estate Refinance Program": 2731,
+                    "Premier Certified Lenders Program": 1018,
+                    "ALP Express Debt Refi": 177,
+                    "PCLP Debt Refinance": 16
+                }
+            },
+            "BusinessAge": {
+                "distinct_values": 11,
+                "top_values": {
+                    "Existing or more than 2 years old": 50241,
+                    "Less than 4 years old but at least 3": 48493,
+                    "Startup, Loan Funds will Open Business": 8020,
+                    "Unanswered": 7409,
+                    "Existing, 5 or more years": 1898,
+                    "Change of Ownership": 1470,
+                    "New Business or 2 years or less": 891,
+                    "<BLANK>": 538,
+                    "New, Less than 1 Year old": 359,
+                    "Less than 3 years old but at least 2": 146
+                }
+            },
+            "Program": {
+                "distinct_values": 1,
+                "top_values": {
+                    "504": 119599
+                }
+            },
+            "FixedorVariableInterestInd": {
+                "distinct_values": 0,
+                "top_values": {}
+            },
+            "LoanStatus": {
+                "distinct_values": 6,
+                "top_values": {
+                    "EXEMPT": 58081,
+                    "PIF": 37416,
+                    "CANCLD": 15324,
+                    "NOT FUNDED": 7841,
+                    "CHGOFF": 935,
+                    "CLOSED": 2
+                }
+            },
+            "SoldSecMrktInd": {
+                "distinct_values": 0,
+                "top_values": {}
+            },
+            "RevolverStatus": {
+                "distinct_values": 0,
+                "top_values": {}
+            }
+        },
+        "status": "SUCCESS"
+    },
+    {
+        "dataset_name": "7A_FY1991_1999",
+        "file_name": "FOIA_7a_FY1991_FY1999_asof_260930.csv",
+        "total_rows": 337033,
+        "total_columns": 42,
+        "duplicate_rows": 113,
+        "missing_values": {
+            "BankCity": {
+                "missing_count": 2214,
+                "missing_percentage": 0.66
+            },
+            "BankFDICNumber": {
+                "missing_count": 44472,
+                "missing_percentage": 13.2
+            },
+            "BankNCUANumber": {
+                "missing_count": 335963,
+                "missing_percentage": 99.68
+            },
+            "BankName": {
+                "missing_count": 2213,
+                "missing_percentage": 0.66
+            },
+            "BankState": {
+                "missing_count": 2251,
+                "missing_percentage": 0.67
+            },
+            "BankStreet": {
+                "missing_count": 2214,
+                "missing_percentage": 0.66
+            },
+            "BankZip": {
+                "missing_count": 2225,
+                "missing_percentage": 0.66
+            },
+            "BorrState": {
+                "missing_count": 5,
+                "missing_percentage": 0.0
+            },
+            "BusinessAge": {
+                "missing_count": 7,
+                "missing_percentage": 0.0
+            },
+            "BusinessType": {
+                "missing_count": 3965,
+                "missing_percentage": 1.18
+            },
+            "ChargeOffDate": {
+                "missing_count": 301783,
+                "missing_percentage": 89.54
+            },
+            "CollateralInd": {
+                "missing_count": 18444,
+                "missing_percentage": 5.47
+            },
+            "CongressionalDistrict": {
+                "missing_count": 993,
+                "missing_percentage": 0.29
+            },
+            "FirstDisbursementDate": {
+                "missing_count": 43915,
+                "missing_percentage": 13.03
+            },
+            "FixedorVariableInterestInd": {
+                "missing_count": 337033,
+                "missing_percentage": 100.0
+            },
+            "FranchiseCode": {
+                "missing_count": 315465,
+                "missing_percentage": 93.6
+            },
+            "FranchiseName": {
+                "missing_count": 315465,
+                "missing_percentage": 93.6
+            },
+            "InitialInterestRate": {
+                "missing_count": 337033,
+                "missing_percentage": 100.0
+            },
+            "LocationID": {
+                "missing_count": 2213,
+                "missing_percentage": 0.66
+            },
+            "NaicsCode": {
+                "missing_count": 184071,
+                "missing_percentage": 54.62
+            },
+            "NaicsDescription": {
+                "missing_count": 184071,
+                "missing_percentage": 54.62
+            },
+            "PaidInFullDate": {
+                "missing_count": 80812,
+                "missing_percentage": 23.98
+            },
+            "ProjectCounty": {
+                "missing_count": 256,
+                "missing_percentage": 0.08
+            },
+            "ProjectState": {
+                "missing_count": 5,
+                "missing_percentage": 0.0
+            },
+            "SoldSecMrktInd": {
+                "missing_count": 234671,
+                "missing_percentage": 69.63
+            }
+        },
+        "numeric_invalid_values": {},
+        "categorical_summary": {
+            "BusinessType": {
+                "distinct_values": 4,
+                "top_values": {
+                    "CORPORATION": 197746,
+                    "INDIVIDUAL": 113881,
+                    "PARTNERSHIP": 21441,
+                    "<BLANK>": 3965
+                }
+            },
+            "CollateralInd": {
+                "distinct_values": 3,
+                "top_values": {
+                    "N": 296847,
+                    "Y": 21742,
+                    "<BLANK>": 18444
+                }
+            },
+            "ProcessingMethod": {
+                "distinct_values": 17,
+                "top_values": {
+                    "7a General": 102099,
+                    "Low Documentation Program": 95652,
+                    "Preferred Lenders Program": 69559,
+                    "Certified Lenders Program": 46231,
+                    "SBA Express Program": 20122,
+                    "7a with EWCP": 1778,
+                    "Small Asset Base Line of Credit (CAPLine)": 495,
+                    "International Trade Loans": 359,
+                    "Builders CAPLine": 255,
+                    "Contract CAPLine": 168
+                }
+            },
+            "BusinessAge": {
+                "distinct_values": 6,
+                "top_values": {
+                    "Less than 4 years old but at least 3": 236653,
+                    "New, Less than 1 Year old": 99867,
+                    "Existing, 5 or more years": 488,
+                    "Startup, Loan Funds will Open Business": 17,
+                    "<BLANK>": 7,
+                    "Existing or more than 2 years old": 1
+                }
+            },
+            "Program": {
+                "distinct_values": 1,
+                "top_values": {
+                    "7A": 337033
+                }
+            },
+            "FixedorVariableInterestInd": {
+                "distinct_values": 1,
+                "top_values": {
+                    "<BLANK>": 337033
+                }
+            },
+            "LoanStatus": {
+                "distinct_values": 4,
+                "top_values": {
+                    "P I F": 256221,
+                    "CANCLD": 43666,
+                    "CHGOFF": 35288,
+                    "EXEMPT": 1858
+                }
+            },
+            "SoldSecMrktInd": {
+                "distinct_values": 3,
+                "top_values": {
+                    "<BLANK>": 234671,
+                    "Y": 95402,
+                    "N": 6960
+                }
+            },
+            "RevolverStatus": {
+                "distinct_values": 2,
+                "top_values": {
+                    "N": 335630,
+                    "Y": 1403
+                }
+            }
+        },
+        "status": "SUCCESS"
+    },
+    {
+        "dataset_name": "7A_FY2000_2009",
+        "file_name": "FOIA_7a_FY2000_FY2009_asof_260930.csv",
+        "total_rows": 690333,
+        "total_columns": 42,
+        "duplicate_rows": 278,
+        "missing_values": {
+            "BankCity": {
+                "missing_count": 16,
+                "missing_percentage": 0.0
+            },
+            "BankFDICNumber": {
+                "missing_count": 70286,
+                "missing_percentage": 10.18
+            },
+            "BankNCUANumber": {
+                "missing_count": 679643,
+                "missing_percentage": 98.45
+            },
+            "BankName": {
+                "missing_count": 16,
+                "missing_percentage": 0.0
+            },
+            "BankState": {
+                "missing_count": 20,
+                "missing_percentage": 0.0
+            },
+            "BankStreet": {
+                "missing_count": 16,
+                "missing_percentage": 0.0
+            },
+            "BankZip": {
+                "missing_count": 16,
+                "missing_percentage": 0.0
+            },
+            "BusinessAge": {
+                "missing_count": 76,
+                "missing_percentage": 0.01
+            },
+            "BusinessType": {
+                "missing_count": 527,
+                "missing_percentage": 0.08
+            },
+            "ChargeOffDate": {
+                "missing_count": 546088,
+                "missing_percentage": 79.11
+            },
+            "CongressionalDistrict": {
+                "missing_count": 2357,
+                "missing_percentage": 0.34
+            },
+            "FirstDisbursementDate": {
+                "missing_count": 83556,
+                "missing_percentage": 12.1
+            },
+            "FixedorVariableInterestInd": {
+                "missing_count": 653699,
+                "missing_percentage": 94.69
+            },
+            "FranchiseCode": {
+                "missing_count": 650698,
+                "missing_percentage": 94.26
+            },
+            "FranchiseName": {
+                "missing_count": 650699,
+                "missing_percentage": 94.26
+            },
+            "InitialInterestRate": {
+                "missing_count": 653700,
+                "missing_percentage": 94.69
+            },
+            "LocationID": {
+                "missing_count": 16,
+                "missing_percentage": 0.0
+            },
+            "NaicsCode": {
+                "missing_count": 19777,
+                "missing_percentage": 2.86
+            },
+            "NaicsDescription": {
+                "missing_count": 19777,
+                "missing_percentage": 2.86
+            },
+            "PaidInFullDate": {
+                "missing_count": 229797,
+                "missing_percentage": 33.29
+            },
+            "ProjectCounty": {
+                "missing_count": 351,
+                "missing_percentage": 0.05
+            },
+            "SoldSecMrktInd": {
+                "missing_count": 548850,
+                "missing_percentage": 79.51
+            }
+        },
+        "numeric_invalid_values": {},
+        "categorical_summary": {
+            "BusinessType": {
+                "distinct_values": 4,
+                "top_values": {
+                    "CORPORATION": 504203,
+                    "INDIVIDUAL": 166358,
+                    "PARTNERSHIP": 19245,
+                    "<BLANK>": 527
+                }
+            },
+            "CollateralInd": {
+                "distinct_values": 2,
+                "top_values": {
+                    "N": 589976,
+                    "Y": 100357
+                }
+            },
+            "ProcessingMethod": {
+                "distinct_values": 21,
+                "top_values": {
+                    "SBA Express Program": 368092,
+                    "Preferred Lenders Program": 152964,
+                    "7a General": 57211,
+                    "Low Documentation Program": 49105,
+                    "Community Express": 39452,
+                    "Certified Lenders Program": 8691,
+                    "Patriot Express Loans": 4454,
+                    "International Trade Loans": 3078,
+                    "Gulf Opportunity Pilot Loan Program": 1565,
+                    "7a with EWCP": 1415
+                }
+            },
+            "BusinessAge": {
+                "distinct_values": 9,
+                "top_values": {
+                    "Less than 4 years old but at least 3": 334215,
+                    "New, Less than 1 Year old": 156577,
+                    "Existing, 5 or more years": 112363,
+                    "Unanswered": 26227,
+                    "Startup, Loan Funds will Open Business": 23720,
+                    "Less than 3 years old but at least 2": 23320,
+                    "Less than 5 years old but at least 4": 13828,
+                    "<BLANK>": 76,
+                    "Existing or more than 2 years old": 7
+                }
+            },
+            "Program": {
+                "distinct_values": 1,
+                "top_values": {
+                    "7A": 690333
+                }
+            },
+            "FixedorVariableInterestInd": {
+                "distinct_values": 3,
+                "top_values": {
+                    "<BLANK>": 653699,
+                    "V": 32091,
+                    "F": 4543
+                }
+            },
+            "LoanStatus": {
+                "distinct_values": 4,
+                "top_values": {
+                    "P I F": 460536,
+                    "CHGOFF": 144250,
+                    "CANCLD": 82276,
+                    "EXEMPT": 3271
+                }
+            },
+            "SoldSecMrktInd": {
+                "distinct_values": 3,
+                "top_values": {
+                    "<BLANK>": 548850,
+                    "Y": 137508,
+                    "N": 3975
+                }
+            },
+            "RevolverStatus": {
+                "distinct_values": 2,
+                "top_values": {
+                    "N": 487496,
+                    "Y": 202837
+                }
+            }
+        },
+        "status": "SUCCESS"
+    },
+    {
+        "dataset_name": "7A_FY2010_2019",
+        "file_name": "FOIA_7a_FY2010_FY2019_asof_260930.csv",
+        "total_rows": 545751,
+        "total_columns": 42,
+        "duplicate_rows": 1136,
+        "missing_values": {
+            "BankCity": {
+                "missing_count": 1,
+                "missing_percentage": 0.0
+            },
+            "BankFDICNumber": {
+                "missing_count": 39309,
+                "missing_percentage": 7.2
+            },
+            "BankNCUANumber": {
+                "missing_count": 528060,
+                "missing_percentage": 96.76
+            },
+            "BankName": {
+                "missing_count": 1,
+                "missing_percentage": 0.0
+            },
+            "BankState": {
+                "missing_count": 1,
+                "missing_percentage": 0.0
+            },
+            "BankStreet": {
+                "missing_count": 1,
+                "missing_percentage": 0.0
+            },
+            "BankZip": {
+                "missing_count": 1,
+                "missing_percentage": 0.0
+            },
+            "BusinessAge": {
+                "missing_count": 1861,
+                "missing_percentage": 0.34
+            },
+            "BusinessType": {
+                "missing_count": 32,
+                "missing_percentage": 0.01
+            },
+            "ChargeOffDate": {
+                "missing_count": 511207,
+                "missing_percentage": 93.67
+            },
+            "CongressionalDistrict": {
+                "missing_count": 29,
+                "missing_percentage": 0.01
+            },
+            "FirstDisbursementDate": {
+                "missing_count": 67051,
+                "missing_percentage": 12.29
+            },
+            "FranchiseCode": {
+                "missing_count": 498201,
+                "missing_percentage": 91.29
+            },
+            "FranchiseName": {
+                "missing_count": 498307,
+                "missing_percentage": 91.31
+            },
+            "JobsSupported": {
+                "missing_count": 2,
+                "missing_percentage": 0.0
+            },
+            "LocationID": {
+                "missing_count": 1,
+                "missing_percentage": 0.0
+            },
+            "NaicsCode": {
+                "missing_count": 2,
+                "missing_percentage": 0.0
+            },
+            "NaicsDescription": {
+                "missing_count": 3,
+                "missing_percentage": 0.0
+            },
+            "PaidInFullDate": {
+                "missing_count": 148030,
+                "missing_percentage": 27.12
+            },
+            "SoldSecMrktInd": {
+                "missing_count": 417762,
+                "missing_percentage": 76.55
+            }
+        },
+        "numeric_invalid_values": {},
+        "categorical_summary": {
+            "BusinessType": {
+                "distinct_values": 4,
+                "top_values": {
+                    "CORPORATION": 476420,
+                    "INDIVIDUAL": 59086,
+                    "PARTNERSHIP": 10213,
+                    "<BLANK>": 32
+                }
+            },
+            "CollateralInd": {
+                "distinct_values": 2,
+                "top_values": {
+                    "Y": 392913,
+                    "N": 152838
+                }
+            },
+            "ProcessingMethod": {
+                "distinct_values": 24,
+                "top_values": {
+                    "SBA Express Program": 262847,
+                    "Preferred Lenders Program": 175693,
+                    "7a General": 41697,
+                    "Small Loan Advantage Initiative": 31522,
+                    "Patriot Express Loans": 6247,
+                    "Community Advantage Initiative": 5853,
+                    "Community Express": 5468,
+                    "Working Capital CAPLine": 3205,
+                    "Rural Loan Initiative": 3096,
+                    "Certified Lenders Program": 2653
+                }
+            },
+            "BusinessAge": {
+                "distinct_values": 11,
+                "top_values": {
+                    "Existing, 5 or more years": 216519,
+                    "Startup, Loan Funds will Open Business": 81721,
+                    "New, Less than 1 Year old": 52801,
+                    "Existing or more than 2 years old": 51889,
+                    "Unanswered": 47927,
+                    "Less than 4 years old but at least 3": 33448,
+                    "Less than 3 years old but at least 2": 28254,
+                    "Less than 5 years old but at least 4": 20918,
+                    "Change of Ownership": 10387,
+                    "<BLANK>": 1861
+                }
+            },
+            "Program": {
+                "distinct_values": 1,
+                "top_values": {
+                    "7A": 545751
+                }
+            },
+            "FixedorVariableInterestInd": {
+                "distinct_values": 2,
+                "top_values": {
+                    "V": 430002,
+                    "F": 115749
+                }
+            },
+            "LoanStatus": {
+                "distinct_values": 5,
+                "top_values": {
+                    "P I F": 397721,
+                    "CANCLD": 66746,
+                    "EXEMPT": 46688,
+                    "CHGOFF": 34554,
+                    "COMMIT": 42
+                }
+            },
+            "SoldSecMrktInd": {
+                "distinct_values": 3,
+                "top_values": {
+                    "<BLANK>": 417762,
+                    "Y": 127878,
+                    "N": 111
+                }
+            },
+            "RevolverStatus": {
+                "distinct_values": 2,
+                "top_values": {
+                    "N": 377567,
+                    "Y": 168184
+                }
+            }
+        },
+        "status": "SUCCESS"
+    },
+    {
+        "dataset_name": "7A_FY2020_PRESENT",
+        "file_name": "FOIA_7a_FY2020_Present_asof_260930.csv",
+        "total_rows": 403644,
+        "total_columns": 42,
+        "duplicate_rows": 396,
+        "missing_values": {
+            "BankFDICNumber": {
+                "missing_count": 42951,
+                "missing_percentage": 10.64
+            },
+            "BankNCUANumber": {
+                "missing_count": 391990,
+                "missing_percentage": 97.11
+            },
+            "BusinessAge": {
+                "missing_count": 192,
+                "missing_percentage": 0.05
+            },
+            "BusinessType": {
+                "missing_count": 45,
+                "missing_percentage": 0.01
+            },
+            "ChargeOffDate": {
+                "missing_count": 395453,
+                "missing_percentage": 97.97
+            },
+            "CongressionalDistrict": {
+                "missing_count": 30,
+                "missing_percentage": 0.01
+            },
+            "FirstDisbursementDate": {
+                "missing_count": 74423,
+                "missing_percentage": 18.44
+            },
+            "FixedorVariableInterestInd": {
+                "missing_count": 8,
+                "missing_percentage": 0.0
+            },
+            "FranchiseCode": {
+                "missing_count": 354926,
+                "missing_percentage": 87.93
+            },
+            "FranchiseName": {
+                "missing_count": 355101,
+                "missing_percentage": 87.97
+            },
+            "InitialInterestRate": {
+                "missing_count": 8,
+                "missing_percentage": 0.0
+            },
+            "JobsSupported": {
+                "missing_count": 61,
+                "missing_percentage": 0.02
+            },
+            "NaicsDescription": {
+                "missing_count": 1,
+                "missing_percentage": 0.0
+            },
+            "PaidInFullDate": {
+                "missing_count": 329043,
+                "missing_percentage": 81.52
+            },
+            "SoldSecMrktInd": {
+                "missing_count": 281994,
+                "missing_percentage": 69.86
+            }
+        },
+        "numeric_invalid_values": {},
+        "categorical_summary": {
+            "BusinessType": {
+                "distinct_values": 4,
+                "top_values": {
+                    "CORPORATION": 379918,
+                    "INDIVIDUAL": 19366,
+                    "PARTNERSHIP": 4315,
+                    "<BLANK>": 45
+                }
+            },
+            "CollateralInd": {
+                "distinct_values": 2,
+                "top_values": {
+                    "Y": 331300,
+                    "N": 72344
+                }
+            },
+            "ProcessingMethod": {
+                "distinct_values": 19,
+                "top_values": {
+                    "Preferred Lenders Program": 222815,
+                    "SBA Express Program": 151548,
+                    "7a General": 22727,
+                    "Community Advantage Initiative": 2614,
+                    "International Trade Loans": 1253,
+                    "Working Capital CAPLine": 1121,
+                    "Preferred Lenders with EWCP": 337,
+                    "Contract CAPLine": 221,
+                    "7a with EWCP": 199,
+                    "Export Express": 196
+                }
+            },
+            "BusinessAge": {
+                "distinct_values": 6,
+                "top_values": {
+                    "Existing or more than 2 years old": 224715,
+                    "New Business or 2 years or less": 66205,
+                    "Startup, Loan Funds will Open Business": 65291,
+                    "Change of Ownership": 42968,
+                    "Unanswered": 4273,
+                    "<BLANK>": 192
+                }
+            },
+            "Program": {
+                "distinct_values": 1,
+                "top_values": {
+                    "7A": 403644
+                }
+            },
+            "FixedorVariableInterestInd": {
+                "distinct_values": 3,
+                "top_values": {
+                    "V": 341387,
+                    "F": 62249,
+                    "<BLANK>": 8
+                }
+            },
+            "LoanStatus": {
+                "distinct_values": 5,
+                "top_values": {
+                    "EXEMPT": 246422,
+                    "P I F": 74600,
+                    "CANCLD": 52939,
+                    "COMMIT": 21481,
+                    "CHGOFF": 8202
+                }
+            },
+            "SoldSecMrktInd": {
+                "distinct_values": 2,
+                "top_values": {
+                    "<BLANK>": 281994,
+                    "Y": 121650
+                }
+            },
+            "RevolverStatus": {
+                "distinct_values": 2,
+                "top_values": {
+                    "N": 296990,
+                    "Y": 106654
+                }
+            }
+        },
+        "status": "SUCCESS"
+    }
+]

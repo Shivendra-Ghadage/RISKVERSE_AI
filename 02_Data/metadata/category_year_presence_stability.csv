@@ -1,0 +1,77 @@
+﻿Program,Feature,OriginalCategory,TotalRecords,ProgramFeatureTotal,OverallFrequencyPct,YearsPresent,TotalYearsObserved,YearPresencePct,MinimumYearlyCount,MaximumYearlyCount,AverageYearlyCountWhenPresent,RareInvestigationFlag
+504,BusinessAge,<MISSING>,562,230665,0.243643,20,36,55.555556,1,181,28.1,False
+504,BusinessAge,Change of Ownership,1470,230665,0.637288,10,36,27.777778,1,252,147.0,False
+504,BusinessAge,Existing or more than 2 years old,50241,230665,21.780938,14,36,38.888889,1,8416,3588.64,False
+504,BusinessAge,"Existing, 5 or more years",2199,230665,0.953331,21,36,58.333333,1,1010,104.71,False
+504,BusinessAge,Less than 3 years old but at least 2,148,230665,0.064162,6,36,16.666667,1,71,24.67,True
+504,BusinessAge,Less than 4 years old but at least 3,140245,230665,60.800295,28,36,77.777778,80,9181,5008.75,False
+504,BusinessAge,Less than 5 years old but at least 4,134,230665,0.058093,4,36,11.111111,1,71,33.5,True
+504,BusinessAge,New Business or 2 years or less,891,230665,0.386274,9,36,25.0,8,151,99.0,False
+504,BusinessAge,"New, Less than 1 Year old",18567,230665,8.049336,24,36,66.666667,1,1516,773.62,False
+504,BusinessAge,"Startup, Loan Funds will Open Business",8029,230665,3.480805,24,36,66.666667,1,1022,334.54,False
+504,BusinessAge,Unanswered,8179,230665,3.545835,12,36,33.333333,8,977,681.58,False
+504,BusinessType,<MISSING>,672,230665,0.291332,29,36,80.555556,1,95,23.17,False
+504,BusinessType,CORPORATION,202287,230665,87.69731,36,36,100.0,1108,9296,5619.08,False
+504,BusinessType,INDIVIDUAL,21016,230665,9.111048,36,36,100.0,213,1130,583.78,False
+504,BusinessType,PARTNERSHIP,6690,230665,2.90031,36,36,100.0,87,358,185.83,False
+504,CollateralInd,<MISSING>,1464,230665,0.634687,1,36,2.777778,1464,1464,1464.0,False
+504,CollateralInd,N,103435,230665,44.842087,29,36,80.555556,1,9916,3566.72,False
+504,CollateralInd,Y,125766,230665,54.523226,35,36,97.222222,2,9676,3593.31,False
+504,ProcessingMethod,504 Basic,96380,230665,41.783539,36,36,100.0,790,6853,2677.22,False
+504,ProcessingMethod,504 Commercial Real Estate Refinance Program,2731,230665,1.183968,2,36,5.555556,307,2424,1365.5,False
+504,ProcessingMethod,504 Refinancing Program,4256,230665,1.8451,11,36,30.555556,45,820,386.91,False
+504,ProcessingMethod,ALP Express,4250,230665,1.842499,5,36,13.888889,162,1116,850.0,False
+504,ProcessingMethod,ALP Express Debt Refi,177,230665,0.076735,4,36,11.111111,40,50,44.25,True
+504,ProcessingMethod,Accredited Lenders Program,110953,230665,48.101359,28,36,77.777778,1767,6445,3962.61,False
+504,ProcessingMethod,PCLP Debt Refinance,16,230665,0.006936,4,36,11.111111,2,9,4.0,True
+504,ProcessingMethod,Premier Certified Lenders Program,11902,230665,5.159864,30,36,83.333333,1,2040,396.73,False
+7A,BusinessAge,<MISSING>,2136,1976761,0.108056,24,36,66.666667,1,536,89.0,False
+7A,BusinessAge,Change of Ownership,53355,1976761,2.699112,9,36,25.0,4246,7533,5928.33,False
+7A,BusinessAge,Existing or more than 2 years old,276612,1976761,13.993194,22,36,61.111111,1,47192,12573.27,False
+7A,BusinessAge,"Existing, 5 or more years",329370,1976761,16.662105,28,36,77.777778,17,31004,11763.21,False
+7A,BusinessAge,Less than 3 years old but at least 2,51574,1976761,2.609015,16,36,44.444444,27,6814,3223.38,False
+7A,BusinessAge,Less than 4 years old but at least 3,604316,1976761,30.57102,28,36,77.777778,927,58745,21582.71,False
+7A,BusinessAge,Less than 5 years old but at least 4,34746,1976761,1.757724,17,36,47.222222,1,3821,2043.88,False
+7A,BusinessAge,New Business or 2 years or less,66231,1976761,3.350481,9,36,25.0,10,11835,7359.0,False
+7A,BusinessAge,"New, Less than 1 Year old",309245,1976761,15.644026,28,36,77.777778,2383,22431,11044.46,False
+7A,BusinessAge,"Startup, Loan Funds will Open Business",170749,1976761,8.637817,34,36,94.444444,1,11414,5022.03,False
+7A,BusinessAge,Unanswered,78427,1976761,3.96745,25,36,69.444444,1,9174,3137.08,False
+7A,BusinessType,<MISSING>,4569,1976761,0.231136,35,36,97.222222,1,706,130.54,False
+7A,BusinessType,CORPORATION,1558287,1976761,78.830319,36,36,100.0,9986,74127,43285.75,False
+7A,BusinessType,INDIVIDUAL,358691,1976761,18.14539,36,36,100.0,1976,24081,9963.64,False
+7A,BusinessType,PARTNERSHIP,55214,1976761,2.793155,36,36,100.0,499,3971,1533.72,False
+7A,CollateralInd,<MISSING>,18444,1976761,0.933041,1,36,2.777778,18444,18444,18444.0,False
+7A,CollateralInd,N,1112005,1976761,56.253892,35,36,97.222222,6904,87963,31771.57,False
+7A,CollateralInd,Y,846312,1976761,42.813066,35,36,97.222222,946,65314,24180.34,False
+7A,ProcessingMethod,7(a) WCP,155,1976761,0.007841,3,36,8.333333,6,96,51.67,True
+7A,ProcessingMethod,7a General,223734,1976761,11.318212,36,36,100.0,2100,17507,6214.83,False
+7A,ProcessingMethod,7a with EWCP,4394,1976761,0.222283,35,36,97.222222,4,385,125.54,False
+7A,ProcessingMethod,Builders CAPLine,792,1976761,0.040066,36,36,100.0,1,82,22.0,True
+7A,ProcessingMethod,Certified Lenders Program,57575,1976761,2.912593,26,36,72.222222,91,8009,2214.42,False
+7A,ProcessingMethod,Certified Lenders Program with EWCP,110,1976761,0.005565,18,36,50.0,1,14,6.11,True
+7A,ProcessingMethod,Community Advantage Initiative,8467,1976761,0.428327,14,36,38.888889,3,1118,604.79,False
+7A,ProcessingMethod,Community Advantage International Trade,14,1976761,0.000708,6,36,16.666667,1,4,2.33,True
+7A,ProcessingMethod,Community Advantage RLOC,5,1976761,0.000253,1,36,2.777778,5,5,5.0,True
+7A,ProcessingMethod,Community Advantage Recovery Loan,67,1976761,0.003389,2,36,5.555556,1,66,33.5,True
+7A,ProcessingMethod,Community Express,44943,1976761,2.273568,13,36,36.111111,23,8438,3457.15,False
+7A,ProcessingMethod,Contract CAPLine,1401,1976761,0.070874,36,36,100.0,10,84,38.92,True
+7A,ProcessingMethod,Dealer Floor Plan Loans,139,1976761,0.007032,5,36,13.888889,9,79,27.8,True
+7A,ProcessingMethod,Domestic Revolving Line of Credit,1,1976761,5.1e-05,1,36,2.777778,1,1,1.0,True
+7A,ProcessingMethod,Export Express,2893,1976761,0.146351,30,36,83.333333,1,287,96.43,False
+7A,ProcessingMethod,Export Import Harmonization  (EXIM),72,1976761,0.003642,7,36,19.444444,2,17,10.29,True
+7A,ProcessingMethod,Gulf Opportunity Pilot Loan Program,3285,1976761,0.166181,9,36,25.0,60,564,365.0,False
+7A,ProcessingMethod,International Trade Loans,6220,1976761,0.314656,36,36,100.0,5,546,172.78,False
+7A,ProcessingMethod,Low Documentation Program,144757,1976761,7.322939,15,36,41.666667,27,30923,9650.47,False
+7A,ProcessingMethod,MARC 7a General,12,1976761,0.000607,1,36,2.777778,12,12,12.0,True
+7A,ProcessingMethod,PLP MARC,47,1976761,0.002378,1,36,2.777778,47,47,47.0,True
+7A,ProcessingMethod,Patriot Express Loans,10701,1976761,0.54134,8,36,22.222222,322,2252,1337.62,False
+7A,ProcessingMethod,Preferred Lenders Program,621031,1976761,31.416595,36,36,100.0,2722,50072,17250.86,False
+7A,ProcessingMethod,Preferred Lenders with EWCP,1638,1976761,0.082863,31,36,86.111111,5,153,52.84,True
+7A,ProcessingMethod,Preferred Lenders with WCP,65,1976761,0.003288,3,36,8.333333,4,31,21.67,True
+7A,ProcessingMethod,Rural Loan Initiative,4224,1976761,0.213683,9,36,25.0,1,1027,469.33,False
+7A,ProcessingMethod,SBA Express Bridge Loan,2,1976761,0.000101,1,36,2.777778,2,2,2.0,True
+7A,ProcessingMethod,SBA Express Program,802609,1976761,40.602228,32,36,88.888889,493,67639,25081.53,False
+7A,ProcessingMethod,Seasonal CAPLine,626,1976761,0.031668,36,36,100.0,3,63,17.39,True
+7A,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),895,1976761,0.045276,18,36,50.0,1,128,49.72,True
+7A,ProcessingMethod,Small Loan Advantage Initiative,31522,1976761,1.594629,7,36,19.444444,133,8909,4503.14,False
+7A,ProcessingMethod,Working Capital CAPLine,4365,1976761,0.220816,30,36,83.333333,1,581,145.5,False

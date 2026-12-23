@@ -1,0 +1,13 @@
+﻿Program,Feature,Applicability,ApplicableRecords,NotApplicableRecords,Reason
+504,GrossApproval,APPLICABLE,230665,0,Field exists in source schema
+504,JobsSupported,APPLICABLE,230665,0,Field exists in source schema
+504,TermInMonths,APPLICABLE,230665,0,Field exists in source schema
+504,InitialInterestRate,NOT APPLICABLE,0,230665,Field absent from the program source schema
+504,SBAGuaranteedApproval,NOT APPLICABLE,0,230665,Field absent from the program source schema
+504,ThirdPartyDollars,APPLICABLE,230665,0,Field exists in source schema
+7A,GrossApproval,APPLICABLE,1976761,0,Field exists in source schema
+7A,JobsSupported,APPLICABLE,1976761,0,Field exists in source schema
+7A,TermInMonths,APPLICABLE,1976761,0,Field exists in source schema
+7A,InitialInterestRate,APPLICABLE,1976761,0,Field exists in source schema
+7A,SBAGuaranteedApproval,APPLICABLE,1976761,0,Field exists in source schema
+7A,ThirdPartyDollars,NOT APPLICABLE,0,1976761,Field absent from the program source schema

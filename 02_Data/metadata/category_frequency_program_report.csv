@@ -1,0 +1,77 @@
+﻿Program,Feature,OriginalCategory,RecordCount,ProgramFeatureTotal,FrequencyPct,RareByCount,RareByPercentage,RareInvestigationFlag
+504,BusinessAge,<MISSING>,562,230665,0.243643,False,False,False
+504,BusinessAge,Change of Ownership,1470,230665,0.637288,False,False,False
+504,BusinessAge,Existing or more than 2 years old,50241,230665,21.780938,False,False,False
+504,BusinessAge,"Existing, 5 or more years",2199,230665,0.953331,False,False,False
+504,BusinessAge,Less than 3 years old but at least 2,148,230665,0.064162,False,True,True
+504,BusinessAge,Less than 4 years old but at least 3,140245,230665,60.800295,False,False,False
+504,BusinessAge,Less than 5 years old but at least 4,134,230665,0.058093,False,True,True
+504,BusinessAge,New Business or 2 years or less,891,230665,0.386274,False,False,False
+504,BusinessAge,"New, Less than 1 Year old",18567,230665,8.049336,False,False,False
+504,BusinessAge,"Startup, Loan Funds will Open Business",8029,230665,3.480805,False,False,False
+504,BusinessAge,Unanswered,8179,230665,3.545835,False,False,False
+504,BusinessType,<MISSING>,672,230665,0.291332,False,False,False
+504,BusinessType,CORPORATION,202287,230665,87.69731,False,False,False
+504,BusinessType,INDIVIDUAL,21016,230665,9.111048,False,False,False
+504,BusinessType,PARTNERSHIP,6690,230665,2.90031,False,False,False
+504,CollateralInd,<MISSING>,1464,230665,0.634687,False,False,False
+504,CollateralInd,N,103435,230665,44.842087,False,False,False
+504,CollateralInd,Y,125766,230665,54.523226,False,False,False
+504,ProcessingMethod,504 Basic,96380,230665,41.783539,False,False,False
+504,ProcessingMethod,504 Commercial Real Estate Refinance Program,2731,230665,1.183968,False,False,False
+504,ProcessingMethod,504 Refinancing Program,4256,230665,1.8451,False,False,False
+504,ProcessingMethod,ALP Express,4250,230665,1.842499,False,False,False
+504,ProcessingMethod,ALP Express Debt Refi,177,230665,0.076735,False,True,True
+504,ProcessingMethod,Accredited Lenders Program,110953,230665,48.101359,False,False,False
+504,ProcessingMethod,PCLP Debt Refinance,16,230665,0.006936,True,True,True
+504,ProcessingMethod,Premier Certified Lenders Program,11902,230665,5.159864,False,False,False
+7A,BusinessAge,<MISSING>,2136,1976761,0.108056,False,False,False
+7A,BusinessAge,Change of Ownership,53355,1976761,2.699112,False,False,False
+7A,BusinessAge,Existing or more than 2 years old,276612,1976761,13.993194,False,False,False
+7A,BusinessAge,"Existing, 5 or more years",329370,1976761,16.662105,False,False,False
+7A,BusinessAge,Less than 3 years old but at least 2,51574,1976761,2.609015,False,False,False
+7A,BusinessAge,Less than 4 years old but at least 3,604316,1976761,30.57102,False,False,False
+7A,BusinessAge,Less than 5 years old but at least 4,34746,1976761,1.757724,False,False,False
+7A,BusinessAge,New Business or 2 years or less,66231,1976761,3.350481,False,False,False
+7A,BusinessAge,"New, Less than 1 Year old",309245,1976761,15.644026,False,False,False
+7A,BusinessAge,"Startup, Loan Funds will Open Business",170749,1976761,8.637817,False,False,False
+7A,BusinessAge,Unanswered,78427,1976761,3.96745,False,False,False
+7A,BusinessType,<MISSING>,4569,1976761,0.231136,False,False,False
+7A,BusinessType,CORPORATION,1558287,1976761,78.830319,False,False,False
+7A,BusinessType,INDIVIDUAL,358691,1976761,18.14539,False,False,False
+7A,BusinessType,PARTNERSHIP,55214,1976761,2.793155,False,False,False
+7A,CollateralInd,<MISSING>,18444,1976761,0.933041,False,False,False
+7A,CollateralInd,N,1112005,1976761,56.253892,False,False,False
+7A,CollateralInd,Y,846312,1976761,42.813066,False,False,False
+7A,ProcessingMethod,7(a) WCP,155,1976761,0.007841,False,True,True
+7A,ProcessingMethod,7a General,223734,1976761,11.318212,False,False,False
+7A,ProcessingMethod,7a with EWCP,4394,1976761,0.222283,False,False,False
+7A,ProcessingMethod,Builders CAPLine,792,1976761,0.040066,False,True,True
+7A,ProcessingMethod,Certified Lenders Program,57575,1976761,2.912593,False,False,False
+7A,ProcessingMethod,Certified Lenders Program with EWCP,110,1976761,0.005565,False,True,True
+7A,ProcessingMethod,Community Advantage Initiative,8467,1976761,0.428327,False,False,False
+7A,ProcessingMethod,Community Advantage International Trade,14,1976761,0.000708,True,True,True
+7A,ProcessingMethod,Community Advantage RLOC,5,1976761,0.000253,True,True,True
+7A,ProcessingMethod,Community Advantage Recovery Loan,67,1976761,0.003389,True,True,True
+7A,ProcessingMethod,Community Express,44943,1976761,2.273568,False,False,False
+7A,ProcessingMethod,Contract CAPLine,1401,1976761,0.070874,False,True,True
+7A,ProcessingMethod,Dealer Floor Plan Loans,139,1976761,0.007032,False,True,True
+7A,ProcessingMethod,Domestic Revolving Line of Credit,1,1976761,5.1e-05,True,True,True
+7A,ProcessingMethod,Export Express,2893,1976761,0.146351,False,False,False
+7A,ProcessingMethod,Export Import Harmonization  (EXIM),72,1976761,0.003642,True,True,True
+7A,ProcessingMethod,Gulf Opportunity Pilot Loan Program,3285,1976761,0.166181,False,False,False
+7A,ProcessingMethod,International Trade Loans,6220,1976761,0.314656,False,False,False
+7A,ProcessingMethod,Low Documentation Program,144757,1976761,7.322939,False,False,False
+7A,ProcessingMethod,MARC 7a General,12,1976761,0.000607,True,True,True
+7A,ProcessingMethod,PLP MARC,47,1976761,0.002378,True,True,True
+7A,ProcessingMethod,Patriot Express Loans,10701,1976761,0.54134,False,False,False
+7A,ProcessingMethod,Preferred Lenders Program,621031,1976761,31.416595,False,False,False
+7A,ProcessingMethod,Preferred Lenders with EWCP,1638,1976761,0.082863,False,True,True
+7A,ProcessingMethod,Preferred Lenders with WCP,65,1976761,0.003288,True,True,True
+7A,ProcessingMethod,Rural Loan Initiative,4224,1976761,0.213683,False,False,False
+7A,ProcessingMethod,SBA Express Bridge Loan,2,1976761,0.000101,True,True,True
+7A,ProcessingMethod,SBA Express Program,802609,1976761,40.602228,False,False,False
+7A,ProcessingMethod,Seasonal CAPLine,626,1976761,0.031668,False,True,True
+7A,ProcessingMethod,Small Asset Base Line of Credit (CAPLine),895,1976761,0.045276,False,True,True
+7A,ProcessingMethod,Small Loan Advantage Initiative,31522,1976761,1.594629,False,False,False
+7A,ProcessingMethod,Working Capital CAPLine,4365,1976761,0.220816,False,False,False
