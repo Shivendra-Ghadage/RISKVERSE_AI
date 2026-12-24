@@ -1,0 +1,7 @@
+dataset,total_records,missing_business_age,missing_business_age_percentage,missing_business_type,missing_business_type_percentage
+504_FY1991_2009,111066,24,0.02,635,0.57
+504_FY2010_PRESENT,119599,538,0.45,37,0.03
+7A_FY1991_1999,337033,7,0.0,3965,1.18
+7A_FY2000_2009,690333,76,0.01,527,0.08
+7A_FY2010_2019,545751,1861,0.34,32,0.01
+7A_FY2020_PRESENT,403644,192,0.05,45,0.01

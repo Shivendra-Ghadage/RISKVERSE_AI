@@ -1,4 +1,3 @@
-
 # RISKVERSE AI
 ## Data Quality Decision Register
 
@@ -29,9 +28,9 @@
 |---|---:|
 | 504 FY1991–FY2009 | 11 |
 | 504 FY2010–Present | 58 |
-| 7(a) FY1991–FY1999 | 113 |
-| 7(a) FY2000–FY2009 | 278 |
-| 7(a) FY2010–FY2019 | 1,136 |
+| 7(a) FY1991–1999 | 113 |
+| 7(a) FY2000–2009 | 278 |
+| 7(a) FY2010–2019 | 1,136 |
 | 7(a) FY2020–Present | 396 |
 | **Total** | **1,992** |
 
@@ -163,20 +162,18 @@ A valid prediction model must use only information available at its defined pred
 
 | ID | Investigation | Status |
 |---|---|---|
-| DQ-001 | Investigate exact duplicate patterns | Pending |
-| DQ-002 | Establish prediction timing | Pending |
-| DQ-003 | Review feature availability by historical cohort | Pending |
-| DQ-004 | Investigate date anomalies | Pending |
-| DQ-005 | Define missing-value treatment | Pending |
-| DQ-006 | Define 7(a) and 504 modeling strategy | Pending |
+| DQ-001 | Investigate exact duplicate patterns | Completed; deduplication decision pending |
+| DQ-002 | Establish prediction timing | Initial investigation completed; feature eligibility pending |
+| DQ-003 | Review feature availability by historical cohort | Investigation completed; feature selection pending |
+| DQ-004 | Investigate date anomalies | Investigation completed |
+| DQ-005 | Define missing-value treatment | Investigation completed; treatment strategy pending |
+| DQ-006 | Define 7(a) and 504 modeling strategy | Open; final modeling strategy pending |
 | DQ-007 | Validate candidate target population | Pending |
 | DQ-008 | Establish leakage-safe feature list | Pending |
+| DQ-009 | Investigate negative Gross Approval in historical 7(a) record | Investigated – Unresolved |
 
 ---
 
-**Current Decision:** Original data remains unchanged. No automatic deletion, imputation, or correction has been applied.
-
-**Next Phase:** Finalize data-quality decisions and prepare a reproducible data-cleaning pipeline.
 ## 11. Exact Duplicate Investigation Results
 
 Investigation completed across all six original SBA datasets.
@@ -299,7 +296,6 @@ Historical feature availability differs across cohorts. A single model using all
 Separate cohort evaluation and program-specific modeling strategies must be considered before final model design.
 
 **DQ-003 Status:** Investigation completed; feature selection pending.
-
 ## 14. Date Anomaly Investigation
 
 **Investigation ID:** DQ-004  
@@ -389,6 +385,7 @@ Note: Issue occurrences are not necessarily unique affected records.
 9. Evaluate whether missingness itself introduces historical cohort bias.
 
 **DQ-005 Status:** Investigation completed; field-specific treatment strategy pending.
+
 ## 16. Program Feature Distribution and Numeric Anomaly Investigation
 
 **Investigation ID:** DQ-006  
@@ -508,6 +505,7 @@ The programs share several populated fields, but their feature distributions, pr
 No final 7(a)/504 modeling strategy or leakage-safe feature list is approved by this investigation.
 
 **DQ-006 Status:** Feature availability, outcome maturity and feature-distribution investigations completed; final modeling strategy pending.
+
 ## 17. Temporal Stability Investigation
 
 **DQ-006 – Program Modeling Strategy Investigation**
@@ -650,7 +648,6 @@ Selected results:
 | BusinessType | 533 | 3,920 |
 | CollateralInd | 1,286 | 16,192 |
 | NaicsCode | 18,371 | 175,822 |
-
 Missing categories were retained as separate categories during this investigation.
 
 ### 18.6 Interpretation and Limitations
@@ -676,6 +673,7 @@ Missing categories were retained as separate categories during this investigatio
 - No final feature list or program modeling strategy is approved at this stage.
 
 **DQ-006 remains open pending final feature suitability, temporal validation and program modeling strategy assessment.**
+
 ## 19. Cohort-Wise Feature Relationship Investigation
 
 **DQ-006 – Program Modeling Strategy Investigation**
@@ -909,6 +907,7 @@ ProcessingMethod contains the largest concentration of rare and historically lim
 These findings support program-aware and time-aware categorical feature engineering. No category removal, merging, or final modeling strategy is approved at this stage.
 
 **Status:** Investigation completed. Feature-engineering decisions pending.
+
 ## 22. Categorical Missingness and Unseen Category Investigation
 
 ### Objective
@@ -951,6 +950,7 @@ The comparison identifies categories absent from the selected historical referen
 - BusinessType: 4,569 missing records (0.231136%).
 - CollateralInd: 18,444 missing records (0.933041%).
 - ProcessingMethod: No missing records.
+
 
 **2. Historical Concentration of CollateralInd Missingness**
 
@@ -1000,6 +1000,7 @@ The investigation identified a strong historical availability issue for Collater
 BusinessAge and BusinessType have comparatively low missingness and no newly observed categories in the later comparison period.
 
 **Status:** Investigation completed. Missing-value and unseen-category handling decisions pending feature-engineering validation.
+
 ## 23. Numerical Feature Missingness and Applicability Investigation
 
 ### Objective
@@ -1086,6 +1087,7 @@ The numerical investigation identified significant historical missingness in Ini
 The results support program-aware and time-aware numerical feature engineering. Additional anomaly and distribution investigations are required before final preprocessing decisions.
 
 **Status:** Investigation completed. Numerical preprocessing decisions pending further validation.
+
 ## 24. Numerical Distribution and Outlier Investigation (DQ-006 – Numerical Analysis)
 
 ### 24.1 Objective
@@ -1235,3 +1237,82 @@ No source records were deleted, capped, transformed or imputed during this inves
 The findings will be used as evidence for subsequent feature engineering, preprocessing and program-specific modelling decisions.
 
 **Status: Investigation completed. Numerical data-quality decisions documented; feature-level preprocessing decisions remain pending.**
+## 25. DQ-009: Negative Gross Approval in Historical 7(a) Record
+
+**Investigation ID:** DQ-009
+**Status:** Investigated – Unresolved
+**Dataset:** 7(a) FY1991–1999
+**Source file:** `FOIA_7a_FY1991_FY1999_asof_260930.csv`
+**Source row number:** 122762
+
+### 25.1 Observation
+
+One record contains negative financial approval values.
+
+| Field | Observed Value |
+|---|---:|
+| GrossApproval | -120,000 |
+| SBAGuaranteedApproval | -96,000 |
+| LoanStatus | PIF |
+| GrossChargeOffAmount | 0 |
+| ApprovalFY | 1995 |
+
+The record belongs to JOY ONE HOUR CLEANERS, Palatine, Illinois. Its approval date is 1995-01-30 and its paid-in-full date is 2005-05-31.
+
+### 25.2 Investigation Findings
+
+- Exactly one negative GrossApproval record was identified in the 7(a) FY1991–1999 dataset.
+- Both GrossApproval and SBAGuaranteedApproval contain negative values.
+- The record is marked PIF.
+- GrossChargeOffAmount is zero.
+- No ChargeOffDate is reported.
+- The preprocessing engine successfully parsed and preserved the negative numerical values.
+- Numeric parsing success does not establish business validity.
+- The record was not identified as an exact duplicate.
+
+### 25.3 Investigation Method
+
+The investigation included:
+
+1. Scanning the complete 7(a) FY1991–1999 interim dataset.
+2. Identifying records with GrossApproval below zero.
+3. Inspecting the original and parsed financial values.
+4. Reviewing the loan status and relevant outcome fields.
+5. Verifying the source file and source row reference.
+
+Exactly one matching record was identified.
+
+### 25.4 Data Quality Decision
+
+1. Preserve the original source record and corresponding interim record.
+2. Do not convert negative values to positive values or zero.
+3. Do not automatically delete the record.
+4. Exclude non-positive approval values from analyses that explicitly require positive loan amounts, while reporting the number of excluded records.
+5. Retain the record for further investigation if authoritative historical SBA documentation becomes available.
+6. Keep the original source values available for traceability and reproducibility.
+
+### 25.5 Limitation
+
+The available record does not establish why the approval values are negative.
+
+It may represent a historical reporting convention, adjustment, or source-data anomaly. However, none of these explanations can be confirmed using the available fields alone.
+
+Therefore, the record is classified as an **unresolved historical financial anomaly**, not a confirmed source-data error.
+
+### 25.6 Validation Evidence
+
+Investigation report:
+
+`10_Reports/analytics/eda_negative_gross_approval_records.csv`
+
+The report contains the identified record and its associated source and quality metadata.
+
+### 25.7 Final Conclusion
+
+The negative Gross Approval investigation was completed successfully.
+
+One historical 7(a) record with GrossApproval of -120,000 and SBAGuaranteedApproval of -96,000 was identified and inspected.
+
+The original values remain unchanged. No record deletion, value correction, or automatic imputation was performed.
+
+**DQ-009 Status:** Investigation completed; anomaly treatment documented; underlying cause unresolved.

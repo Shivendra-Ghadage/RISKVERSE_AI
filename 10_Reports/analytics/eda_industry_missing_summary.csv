@@ -1,0 +1,7 @@
+dataset,total_records,missing_naics_code,missing_naics_percentage,missing_naics_description,missing_description_percentage
+504_FY1991_2009,111066,21489,19.35,21490,19.35
+504_FY2010_PRESENT,119599,433,0.36,439,0.37
+7A_FY1991_1999,337033,184071,54.62,184071,54.62
+7A_FY2000_2009,690333,19777,2.86,19777,2.86
+7A_FY2010_2019,545751,2,0.0,3,0.0
+7A_FY2020_PRESENT,403644,0,0.0,1,0.0
